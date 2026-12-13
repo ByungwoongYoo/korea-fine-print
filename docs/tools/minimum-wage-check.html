@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Korea minimum wage check: is my monthly pay enough? | Korea Fine Print</title>
+<meta name="description" content="Check monthly pay against Korea&#x27;s minimum wage for any weekly schedule, in 2026 (₩10,320 an hour) or 2027 (₩10,700 an hour).">
+<link rel="canonical" href="https://byungwoongyoo.github.io/korea-fine-print/tools/minimum-wage-check.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Korea minimum wage check: is my monthly pay enough? | Korea Fine Print">
+<meta property="og:description" content="Check monthly pay against Korea&#x27;s minimum wage for any weekly schedule, in 2026 (₩10,320 an hour) or 2027 (₩10,700 an hour).">
+<meta property="og:url" content="https://byungwoongyoo.github.io/korea-fine-print/tools/minimum-wage-check.html">
+<meta property="og:site_name" content="Korea Fine Print">
+<meta name="theme-color" content="#d9381e">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Is my monthly pay above minimum wage?", "description": "Check monthly pay against Korea's minimum wage for any weekly schedule, in 2026 (₩10,320 an hour) or 2027 (₩10,700 an hour).", "dateModified": "2026-12-13", "datePublished": "2026-12-13", "inLanguage": "en", "publisher": {"@type": "Organization", "name": "Korea Fine Print"}, "mainEntityOfPage": "https://byungwoongyoo.github.io/korea-fine-print/tools/minimum-wage-check.html"}</script>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="../index.html"><span class="seal-mark" aria-hidden="true">법</span>Korea Fine Print</a><nav class="nav" aria-label="Main"><a href="../index.html#guides">Guides</a><a href="../index.html#calculators">Calculators</a><a href="../about.html">About</a></nav></div></header>
+<main class="wrap"><article class="article"><div class="crumb"><a href="../index.html">Korea Fine Print</a> / Calculators</div><h1>Is my monthly pay above minimum wage?</h1><p class="meta">Checked against the official text of Korean law on 13 December 2026. General information, not legal advice.</p>
+<p>Check whether your monthly pay meets the legal minimum for your schedule. The rules are in the <a href="../guides/minimum-wage.html">minimum wage guide</a>.</p>
+<form class="calc" id="f" onsubmit="return false">
+  <div class="fields">
+    <div class="field"><label for="yr">Year</label><select id="yr"><option value="10320">2026 · ₩10,320 an hour</option><option value="10700">2027 · ₩10,700 an hour</option></select></div>
+    <div class="field"><label for="hrs">Scheduled hours per week</label><input id="hrs" type="number" inputmode="decimal" min="1" max="52" step="0.5" value="40"></div>
+    <div class="field"><label for="pay">Monthly pay that counts (₩, before tax)</label><input id="pay" type="number" inputmode="numeric" min="0" step="1000" value="2200000"><small>Base pay plus bonuses and cash allowances paid every month. Leave out overtime, night and holiday premiums and benefits in kind.</small></div>
+  </div>
+  <div class="result" aria-live="polite" id="out"></div>
+</form>
+<p class="fine">Paid hours per month = (weekly hours + paid weekly holiday hours) × 365 ÷ 7 ÷ 12, rounded. Paid holiday hours follow the labor ministry's method, weekly hours ÷ 5 (up to 8); there are none below 15 hours a week. <a class="cite" href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95/%EC%A0%9C18%EC%A1%B0" target="_blank" rel="noopener" title="근로기준법 제18조"><span class="s" aria-hidden="true">§</span>Labor Standards Act, Art. 18</a> What counts: <a class="cite" href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%B5%9C%EC%A0%80%EC%9E%84%EA%B8%88%EB%B2%95/%EC%A0%9C6%EC%A1%B0" target="_blank" rel="noopener" title="최저임금법 제6조"><span class="s" aria-hidden="true">§</span>Minimum Wage Act, Art. 6</a> Probation can lower the minimum by 10% for the first 3 months on contracts of a year or more. <a class="cite" href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%B5%9C%EC%A0%80%EC%9E%84%EA%B8%88%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9/%EC%A0%9C3%EC%A1%B0" target="_blank" rel="noopener" title="최저임금법 시행령 제3조"><span class="s" aria-hidden="true">§</span>Minimum Wage Decree, Art. 3</a></p>
+<p class="checked">Every rule on this page links to the article it comes from on the Korean government's official law site, law.go.kr. Laws change; if something here no longer matches the official text, <a href="https://github.com/ByungwoongYoo/korea-fine-print/issues">tell us</a>. This is general information, not legal advice for your situation.</p><h2>Related</h2><div class="related"><a href="../guides/minimum-wage.html">Minimum wage in 2026 and 2027</a><a href="../tools/weekly-holiday-pay.html">Weekly holiday pay calculator</a></div></article></main>
+<footer><div class="wrap"><span>Korea Fine Print explains everyday Korean rules in plain English, straight from the official text of the law.</span><span><a href="../about.html">About and corrections</a></span></div></footer>
+<script>
+{
+const $=id=>document.getElementById(id), won=n=>'₩'+Math.round(n).toLocaleString('en-US');
+function run(){
+  const o=$('out'), rate=+$('yr').value, h=+$('hrs').value||0, pay=+$('pay').value||0;
+  if(h<=0){o.innerHTML='<span class="label">Enter your weekly hours.</span>';return;}
+  const hol=h>=15?Math.min(h,40)/5:0, mh=Math.round((h+hol)*365/7/12), min=mh*rate, eff=pay/mh;
+  const ok=pay>=min;
+  o.innerHTML='<span class="label">Minimum monthly pay for your schedule</span><div class="big">'+won(min)+'</div>'+
+   (ok?'<div class="rows">':'<div class="warn">Your pay is '+won(min-pay)+' below the minimum.</div><div class="rows">')+
+   '<div><span>Paid hours per month</span><span>'+mh+' h</span></div>'+
+   '<div><span>Your pay per paid hour</span><span>'+won(eff)+'</span></div>'+
+   '<div><span>Minimum per hour</span><span>'+won(rate)+'</span></div>'+
+   '<div><span>Result</span><span>'+(ok?'At or above minimum':'Below minimum')+'</span></div></div>';
+}
+document.querySelectorAll('#f input,#f select').forEach(e=>e.addEventListener('input',run)); run();
+}
+</script>
+</body>
+</html>

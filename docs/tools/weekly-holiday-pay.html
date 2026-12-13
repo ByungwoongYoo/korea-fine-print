@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weekly holiday pay calculator for Korea (주휴수당) | Korea Fine Print</title>
+<meta name="description" content="Do you earn a paid day off each week in Korea, and how much is it? Weekly holiday pay (juhyu sudang) for part-time and full-time schedules.">
+<link rel="canonical" href="https://byungwoongyoo.github.io/korea-fine-print/tools/weekly-holiday-pay.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Weekly holiday pay calculator for Korea (주휴수당) | Korea Fine Print">
+<meta property="og:description" content="Do you earn a paid day off each week in Korea, and how much is it? Weekly holiday pay (juhyu sudang) for part-time and full-time schedules.">
+<meta property="og:url" content="https://byungwoongyoo.github.io/korea-fine-print/tools/weekly-holiday-pay.html">
+<meta property="og:site_name" content="Korea Fine Print">
+<meta name="theme-color" content="#d9381e">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Weekly holiday pay calculator", "description": "Do you earn a paid day off each week in Korea, and how much is it? Weekly holiday pay (juhyu sudang) for part-time and full-time schedules.", "dateModified": "2026-12-13", "datePublished": "2026-12-13", "inLanguage": "en", "publisher": {"@type": "Organization", "name": "Korea Fine Print"}, "mainEntityOfPage": "https://byungwoongyoo.github.io/korea-fine-print/tools/weekly-holiday-pay.html"}</script>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="../index.html"><span class="seal-mark" aria-hidden="true">법</span>Korea Fine Print</a><nav class="nav" aria-label="Main"><a href="../index.html#guides">Guides</a><a href="../index.html#calculators">Calculators</a><a href="../about.html">About</a></nav></div></header>
+<main class="wrap"><article class="article"><div class="crumb"><a href="../index.html">Korea Fine Print</a> / Calculators</div><h1>Weekly holiday pay calculator</h1><p class="meta">Checked against the official text of Korean law on 13 December 2026. General information, not legal advice.</p>
+<p>Workers who complete all their scheduled days in a week get at least one <b>paid</b> day off that week (<span class="ko">주휴수당</span>, weekly holiday pay). <a class="cite" href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95/%EC%A0%9C55%EC%A1%B0" target="_blank" rel="noopener" title="근로기준법 제55조"><span class="s" aria-hidden="true">§</span>Labor Standards Act, Art. 55</a> <a class="cite" href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9/%EC%A0%9C30%EC%A1%B0" target="_blank" rel="noopener" title="근로기준법 시행령 제30조"><span class="s" aria-hidden="true">§</span>Labor Standards Decree, Art. 30</a> It doesn't apply if you average under 15 scheduled hours a week over four weeks. <a class="cite" href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95/%EC%A0%9C18%EC%A1%B0" target="_blank" rel="noopener" title="근로기준법 제18조"><span class="s" aria-hidden="true">§</span>Labor Standards Act, Art. 18</a></p>
+<form class="calc" id="f" onsubmit="return false">
+  <div class="fields">
+    <div class="field"><label for="wage">Hourly wage (₩)</label><input id="wage" type="number" inputmode="numeric" min="0" step="10" value="10320"><small>2026 minimum: ₩10,320. From 1 January 2027: ₩10,700.</small></div>
+    <div class="field"><label for="hrs">Scheduled hours per week</label><input id="hrs" type="number" inputmode="decimal" min="0" max="52" step="0.5" value="20"><small>Agreed hours in your contract, not overtime.</small></div>
+    <div class="field"><label for="full">Did you work every scheduled day this week?</label><select id="full"><option value="1">Yes</option><option value="0">No</option></select></div>
+  </div>
+  <div class="result" aria-live="polite" id="out"></div>
+</form>
+<h2>How it is worked out</h2>
+<p>This uses the labor ministry's usual method for weekly holiday pay: one paid day equals your scheduled weekly hours divided by 5, up to 8 hours, times your hourly wage. Someone on 40 hours gets 8 hours' pay; someone on 20 hours gets 4. A month averages about 4.345 weeks.</p>
+<p class="fine">Some Labor Standards Act rules apply differently at workplaces with 4 or fewer regular employees. <a class="cite" href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95/%EC%A0%9C11%EC%A1%B0" target="_blank" rel="noopener" title="근로기준법 제11조"><span class="s" aria-hidden="true">§</span>Labor Standards Act, Art. 11</a> Estimate only; your contract or company rules may give more.</p>
+<p class="checked">Every rule on this page links to the article it comes from on the Korean government's official law site, law.go.kr. Laws change; if something here no longer matches the official text, <a href="https://github.com/ByungwoongYoo/korea-fine-print/issues">tell us</a>. This is general information, not legal advice for your situation.</p><h2>Related</h2><div class="related"><a href="../guides/minimum-wage.html">Minimum wage in 2026 and 2027</a><a href="../tools/minimum-wage-check.html">Minimum wage check</a></div></article></main>
+<footer><div class="wrap"><span>Korea Fine Print explains everyday Korean rules in plain English, straight from the official text of the law.</span><span><a href="../about.html">About and corrections</a></span></div></footer>
+<script>
+{
+const $=id=>document.getElementById(id), won=n=>'₩'+Math.round(n).toLocaleString('en-US');
+function run(){
+  const o=$('out'), w=+$('wage').value||0, h=+$('hrs').value||0;
+  if(h<15){o.innerHTML='<span class="label">Weekly holiday pay</span><div class="big">₩0</div><div class="warn">Under 15 scheduled hours a week: no paid weekly holiday.</div>';return;}
+  if($('full').value==='0'){o.innerHTML='<span class="label">Weekly holiday pay</span><div class="big">₩0 this week</div><div class="warn">The paid day goes to those who worked all their scheduled days that week.</div>';return;}
+  const ph=Math.min(h,40)/5, wk=ph*w;
+  o.innerHTML='<span class="label">Weekly holiday pay, per week</span><div class="big">'+won(wk)+'</div><div class="rows">'+
+   '<div><span>Paid hours for the day off</span><span>'+ph.toFixed(1)+' h</span></div>'+
+   '<div><span>About per month</span><span>'+won(wk*365/7/12)+'</span></div>'+
+   '<div><span>Weekly pay including it</span><span>'+won(h*w+wk)+'</span></div></div>';
+}
+document.querySelectorAll('#f input,#f select').forEach(e=>e.addEventListener('input',run)); run();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Korea severance pay calculator (퇴직금 계산기) | Korea Fine Print</title>
+<meta name="description" content="Estimate Korean severance pay from your start date, last day and the last 3 months&#x27; pay. Uses the legal formula: average daily wage × 30 × years of service.">
+<link rel="canonical" href="https://byungwoongyoo.github.io/korea-fine-print/tools/severance-calculator.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Korea severance pay calculator (퇴직금 계산기) | Korea Fine Print">
+<meta property="og:description" content="Estimate Korean severance pay from your start date, last day and the last 3 months&#x27; pay. Uses the legal formula: average daily wage × 30 × years of service.">
+<meta property="og:url" content="https://byungwoongyoo.github.io/korea-fine-print/tools/severance-calculator.html">
+<meta property="og:site_name" content="Korea Fine Print">
+<meta name="theme-color" content="#d9381e">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Severance pay calculator", "description": "Estimate Korean severance pay from your start date, last day and the last 3 months' pay. Uses the legal formula: average daily wage × 30 × years of service.", "dateModified": "2026-12-13", "datePublished": "2026-12-13", "inLanguage": "en", "publisher": {"@type": "Organization", "name": "Korea Fine Print"}, "mainEntityOfPage": "https://byungwoongyoo.github.io/korea-fine-print/tools/severance-calculator.html"}</script>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="../index.html"><span class="seal-mark" aria-hidden="true">법</span>Korea Fine Print</a><nav class="nav" aria-label="Main"><a href="../index.html#guides">Guides</a><a href="../index.html#calculators">Calculators</a><a href="../about.html">About</a></nav></div></header>
+<main class="wrap"><article class="article"><div class="crumb"><a href="../index.html">Korea Fine Print</a> / Calculators</div><h1>Severance pay calculator</h1><p class="meta">Checked against the official text of Korean law on 13 December 2026. General information, not legal advice.</p>
+<p>Enter your dates and pay to estimate the severance (<span class="ko">퇴직금</span>) your employer owes. The rules behind it are in the <a href="../guides/severance-pay.html">severance guide</a>.</p>
+<form class="calc" id="f" onsubmit="return false">
+  <div class="fields">
+    <div class="field"><label for="start">First day of work</label><input id="start" type="date" value="2024-03-04"></div>
+    <div class="field"><label for="last">Last day of work</label><input id="last" type="date" value="2026-12-31"><small>Your leaving date is the day after this.</small></div>
+    <div class="field"><label for="pay3">Total pay in the last 3 months (₩, before tax)</label><input id="pay3" type="number" inputmode="numeric" min="0" step="1000" value="9000000"><small>Base pay plus allowances paid for those months.</small></div>
+    <div class="field"><label for="bonus">Bonuses paid in the last 12 months (₩, optional)</label><input id="bonus" type="number" inputmode="numeric" min="0" step="1000" value="0"><small>The labor ministry's method counts 3/12 of these in the 3‑month total.</small></div>
+    <div class="field"><label for="h15">Did you average 15 or more scheduled hours a week?</label><select id="h15"><option value="1">Yes</option><option value="0">No</option></select></div>
+  </div>
+  <div class="result" aria-live="polite" id="out"></div>
+</form>
+<p class="fine">Estimate only, before tax. It doesn't compare against your ordinary wage, which is used instead if it is higher than the average wage. <a class="cite" href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95/%EC%A0%9C2%EC%A1%B0" target="_blank" rel="noopener" title="근로기준법 제2조"><span class="s" aria-hidden="true">§</span>Labor Standards Act, Art. 2</a> Eligibility: <a class="cite" href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B7%BC%EB%A1%9C%EC%9E%90%ED%87%B4%EC%A7%81%EA%B8%89%EC%97%AC%20%EB%B3%B4%EC%9E%A5%EB%B2%95/%EC%A0%9C4%EC%A1%B0" target="_blank" rel="noopener" title="근로자퇴직급여 보장법 제4조"><span class="s" aria-hidden="true">§</span>Employee Retirement Benefit Security Act, Art. 4</a> Amount: <a class="cite" href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B7%BC%EB%A1%9C%EC%9E%90%ED%87%B4%EC%A7%81%EA%B8%89%EC%97%AC%20%EB%B3%B4%EC%9E%A5%EB%B2%95/%EC%A0%9C8%EC%A1%B0" target="_blank" rel="noopener" title="근로자퇴직급여 보장법 제8조"><span class="s" aria-hidden="true">§</span>Employee Retirement Benefit Security Act, Art. 8</a> Deadline: <a class="cite" href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B7%BC%EB%A1%9C%EC%9E%90%ED%87%B4%EC%A7%81%EA%B8%89%EC%97%AC%20%EB%B3%B4%EC%9E%A5%EB%B2%95/%EC%A0%9C9%EC%A1%B0" target="_blank" rel="noopener" title="근로자퇴직급여 보장법 제9조"><span class="s" aria-hidden="true">§</span>Employee Retirement Benefit Security Act, Art. 9</a></p>
+<p class="checked">Every rule on this page links to the article it comes from on the Korean government's official law site, law.go.kr. Laws change; if something here no longer matches the official text, <a href="https://github.com/ByungwoongYoo/korea-fine-print/issues">tell us</a>. This is general information, not legal advice for your situation.</p><h2>Related</h2><div class="related"><a href="../guides/severance-pay.html">Severance pay when you leave</a><a href="../tools/minimum-wage-check.html">Minimum wage check</a></div></article></main>
+<footer><div class="wrap"><span>Korea Fine Print explains everyday Korean rules in plain English, straight from the official text of the law.</span><span><a href="../about.html">About and corrections</a></span></div></footer>
+<script>
+{
+const $=id=>document.getElementById(id), won=n=>'₩'+Math.round(n).toLocaleString('en-US');
+const day=864e5, d=s=>{const [y,m,dd]=s.split('-').map(Number);return new Date(Date.UTC(y,m-1,dd));};
+function run(){
+  const o=$('out'); const s=$('start').value, l=$('last').value;
+  if(!s||!l){o.innerHTML='<span class="label">Enter both dates.</span>';return;}
+  const start=d(s), leave=new Date(d(l).getTime()+day);
+  const service=Math.round((leave-start)/day);
+  if(service<=0){o.innerHTML='<div class="warn">The last day must be after the first day.</div>';return;}
+  if($('h15').value==='0'){o.innerHTML='<span class="label">Severance</span><div class="big">Not required</div><div class="warn">Under 15 scheduled hours a week on average: the employer doesn\'t have to provide severance.</div>';return;}
+  if(service<365){o.innerHTML='<span class="label">Severance</span><div class="big">Not yet</div><div class="warn">'+service+' days of service. Severance starts at 1 year (365 days).</div>';return;}
+  const from=new Date(leave); from.setUTCMonth(from.getUTCMonth()-3);
+  const days3=Math.round((leave-from)/day);
+  const total=(+$('pay3').value||0)+(+$('bonus').value||0)*3/12;
+  const avg=total/days3, sev=avg*30*service/365;
+  o.innerHTML='<span class="label">Estimated severance</span><div class="big">'+won(sev)+'</div><div class="rows">'+
+   '<div><span>Days of service</span><span>'+service.toLocaleString('en-US')+' ('+(service/365).toFixed(2)+' years)</span></div>'+
+   '<div><span>Days in the 3-month period</span><span>'+days3+'</span></div>'+
+   '<div><span>Average daily wage</span><span>'+won(avg)+'</span></div>'+
+   '<div><span>Due by</span><span>14 days after leaving</span></div></div>';
+}
+document.querySelectorAll('#f input,#f select').forEach(e=>e.addEventListener('input',run)); run();
+}
+</script>
+</body>
+</html>
