@@ -8,7 +8,7 @@ a{color:inherit;text-underline-offset:3px}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--red);outline-offset:2px}
 h1,h2,h3{font-family:"Archivo","IBM Plex Sans",system-ui,sans-serif;text-wrap:balance;margin:0}
 p,li{text-wrap:pretty}
-.ko{font-family:"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;word-break:keep-all}
+.ko{font-family:"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;word-break:keep-all;white-space:nowrap}
 .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
 
 /* top bar */
@@ -21,7 +21,7 @@ p,li{text-wrap:pretty}
 .nav a:hover,.nav a[aria-current=page]{color:var(--ink)}
 
 /* home */
-.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px;align-items:center;padding:56px 0 44px}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px;align-items:center;padding:56px 20px 44px}
 .hero h1{font-weight:800;font-size:clamp(38px,6vw,66px);line-height:1.02;letter-spacing:-.025em}
 .hero h1 em{font-style:normal;color:var(--red)}
 .hero p{font-size:19px;color:var(--mute);max-width:58ch;margin:20px 0 0}
@@ -30,7 +30,7 @@ p,li{text-wrap:pretty}
 .doc .l.t{height:14px;width:55%;background:var(--line);margin-bottom:20px}
 .doc .hl{display:flex;align-items:center;min-height:34px;margin:14px -8px;padding:0 8px;border-radius:6px;background:rgba(217,56,30,.09);color:var(--red-ink);font:600 14px/1.3 "IBM Plex Sans",sans-serif}
 .doc .stamp{position:absolute;right:22px;bottom:-22px;display:grid;place-items:center;width:84px;height:84px;border-radius:50%;border:3px solid var(--red);color:var(--red);font:800 15px/1.1 "Archivo",sans-serif;text-align:center;transform:rotate(-14deg);background:var(--bg)}
-.band{padding:8px 0 56px}
+.band{padding:8px 20px 56px}
 .band h2{font-size:28px;margin:0 0 18px}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
 .card{display:flex;flex-direction:column;gap:10px;min-height:178px;padding:22px;border:1px solid var(--line);border-radius:14px;background:var(--card);text-decoration:none;transition:border-color .15s,transform .15s}

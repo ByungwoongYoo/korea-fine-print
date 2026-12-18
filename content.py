@@ -1,5 +1,5 @@
 # Page content for Korea Fine Print. Every legal statement cites its article: [[cite:LAW:ART]].
-# Statute text checked against law.go.kr (via the legalize-kr mirror) on CHECKED.
+# Statute text checked against law.go.kr (via the legalize-kr mirror) on CHECKED, unless a page sets its own checked date.
 CHECKED = "2026-12-13"
 
 HOME = """
@@ -7,7 +7,7 @@ HOME = """
 <section class="wrap hero">
   <div>
     <h1>Korea's everyday rules, read from <em>the law itself</em>.</h1>
-    <p>Deposits, wages, severance and refunds, explained in plain English for people living and working in Korea. Every rule links to the article it comes from, and every number is checked against the official text.</p>
+    <p>Deposits, contracts, wages, severance, annual leave, dismissal and refunds, explained in plain English for people living and working in Korea. Every rule links to the article it comes from, and every number is checked against the official text.</p>
   </div>
   <div class="doc" aria-hidden="true">
     <div class="l t"></div><div class="l"></div><div class="l" style="width:88%"></div>
@@ -27,6 +27,9 @@ HOME = """
     <a class="card" href="guides/rental-deposit.html"><span class="kind">Housing</span><h3>Getting your rental deposit back</h3><p>Move-in report, fixed date, the 2-year term, renewals and what to do when a landlord won't pay.</p></a>
     <a class="card" href="guides/minimum-wage.html"><span class="kind">Work</span><h3>Minimum wage in 2026 and 2027</h3><p>₩10,320 an hour now, ₩10,700 from 1 January 2027, and what counts toward it.</p></a>
     <a class="card" href="guides/severance-pay.html"><span class="kind">Work</span><h3>Severance pay when you leave a job</h3><p>Who qualifies, how it is worked out, and the 14-day deadline.</p></a>
+    <a class="card" href="guides/annual-leave.html"><span class="kind">Work</span><h3>Paid annual leave</h3><p>15 days after a year, 1 a month in your first year, up to 25, and when unused days lapse.</p></a>
+    <a class="card" href="guides/dismissal-notice.html"><span class="kind">Work</span><h3>Being dismissed: notice and your rights</h3><p>30 days' notice or 30 days' pay, the reason in writing, and 3 months to challenge it.</p></a>
+    <a class="card" href="guides/employment-contract.html"><span class="kind">Work</span><h3>Your employment contract</h3><p>What must be in writing, extra terms for fixed-term and part-time work, and clauses the law bans.</p></a>
     <a class="card" href="guides/online-refunds.html"><span class="kind">Shopping</span><h3>Returning things you bought online</h3><p>The 7-day rule, the exceptions, who pays shipping and when the refund is due.</p></a>
   </div>
 </section>
@@ -36,6 +39,7 @@ HOME = """
     <a class="card" href="tools/severance-calculator.html"><span class="kind">Calculator</span><h3>Severance pay estimate</h3><p>Dates and your last three months' pay in, an estimate out.</p></a>
     <a class="card" href="tools/weekly-holiday-pay.html"><span class="kind">Calculator</span><h3>Weekly holiday pay</h3><p>Check whether you earn a paid day off each week, and how much it is worth.</p></a>
     <a class="card" href="tools/minimum-wage-check.html"><span class="kind">Calculator</span><h3>Is my monthly pay above minimum wage?</h3><p>For any weekly schedule, in 2026 or 2027.</p></a>
+    <a class="card" href="tools/overtime-pay.html"><span class="kind">Calculator</span><h3>Overtime, night and holiday pay</h3><p>The 50% and 100% premiums, and what your extra hours are worth.</p></a>
   </div>
 </section>
 </main>
@@ -196,6 +200,196 @@ REFUND = """
 </ul>
 """
 
+LEAVE = """
+<div class="answer"><h2>Short answer</h2><ul>
+<li>After a year in which you came to work on at least 80% of working days, you get <b>15 days</b> of paid annual leave (<span class="ko">연차 유급휴가</span>).</li>
+<li>In your first year, you get <b>1 paid day</b> for each month you work without missing a day.</li>
+<li>After 3 years of service, 1 day is added for every 2 years, up to <b>25 days</b>. Unused leave lapses after a year, unless your employer kept you from using it.</li>
+</ul></div>
+
+<h2>Who gets annual leave</h2>
+<p>You need to average 15 or more scheduled hours a week over four weeks. Below that, the annual leave rules don't apply. [[cite:LSA:18]]</p>
+<p>The Labor Standards Act applies in full to workplaces with 5 or more regular employees. At workplaces with 4 or fewer, only the parts listed in Annex 1 of the decree apply. [[cite:LSA:11]] [[cite:LSA-D:7]]</p>
+<p>For the 15-day entitlement and the rules that go with it, the decree counts employees month by month. A workplace that had 5 or more employees in every month of the year before counts as covered. [[cite:LSA-D:7-2]]</p>
+<p>Employers may not discriminate in working conditions on the basis of nationality. [[cite:LSA:6]]</p>
+
+<h2>How many days</h2>
+<h3>Your first year</h3>
+<p>If you have worked for less than a year, your employer must give you 1 paid day off for each month in which you came to work on every working day. The same rule applies after a year in which you attended on less than 80% of working days. [[cite:LSA:60]]</p>
+<h3>After a full year</h3>
+<p>A worker who came to work on 80% or more of working days in a year gets 15 days of paid leave. [[cite:LSA:60]]</p>
+<h3>Longer service</h3>
+<p>Once you have worked 3 years or more, 1 day is added to the 15 for every 2 years of continuous service after the first year. The total, extra days included, is capped at 25. [[cite:LSA:60]]</p>
+<table class="stack">
+<thead><tr><th>Years of continuous service completed</th><th class="n">Paid annual leave</th></tr></thead>
+<tbody>
+<tr><td data-l="Years completed">1 or 2 years</td><td class="n" data-l="Paid leave">15 days</td></tr>
+<tr><td data-l="Years completed">3 or 4 years</td><td class="n" data-l="Paid leave">16 days</td></tr>
+<tr><td data-l="Years completed">5 or 6 years</td><td class="n" data-l="Paid leave">17 days</td></tr>
+<tr><td data-l="Years completed">11 or 12 years</td><td class="n" data-l="Paid leave">20 days</td></tr>
+<tr><td data-l="Years completed">21 years or more</td><td class="n" data-l="Paid leave">25 days (the cap)</td></tr>
+</tbody></table>
+<p class="fine">Each row assumes you came to work on at least 80% of working days in the year before. The pattern is 15 + 1 for every 2 full years after the first, so the count goes up by a day every second year until it reaches 25.</p>
+
+<h2>Time off that still counts as attendance</h2>
+<p>For the 80% test and the monthly days, these periods count as days you came to work: [[cite:LSA:60]]</p>
+<ul>
+<li>time off for an injury or illness caused by your work;</li>
+<li>maternity leave before and after giving birth, and leave after a miscarriage or stillbirth; [[cite:LSA:74]]</li>
+<li>parental leave under the Equal Employment Opportunity and Work-Family Balance Assistance Act;</li>
+<li>hours you didn't work because you took reduced working hours for childcare, or reduced hours during pregnancy.</li>
+</ul>
+
+<h2>Taking your leave</h2>
+<p>Your employer must give you leave at the time you ask for it, and pay you for those days at your ordinary or average wage, as set in the rules of employment. The employer can move the dates only if giving leave at the time you asked would cause a major disruption to the running of the business. [[cite:LSA:60]]</p>
+<p>Pay for the leave is due before the leave starts, or on the first payday after it. [[cite:LSA-D:33]]</p>
+<p>With a written agreement with the workers' representative, an employer can have staff take particular working days off in place of annual leave days. [[cite:LSA:62]]</p>
+
+<h2>When unused leave expires</h2>
+<p>Leave you don't use within a year lapses. For the monthly days of your first year, the period ends when your first year of work ends. If you couldn't use the leave because of your employer, it doesn't lapse. [[cite:LSA:60]]</p>
+<h3>The employer's reminder steps</h3>
+<p>The Act sets out two written steps an employer can take to get you to use your leave: [[cite:LSA:61]]</p>
+<ol>
+<li>Within the 10 days that start 6 months before your leave year ends, the employer tells you in writing how many days you have left and asks you to pick dates and tell them.</li>
+<li>If you don't name dates within 10 days of that notice, the employer picks the dates for the unused days and tells you in writing, at least 2 months before the leave year ends.</li>
+</ol>
+<p>If the employer took both steps and you still didn't use the leave, it lapses. The Act then says the employer has no duty to compensate you for those days, and the lapse doesn't count as the employer's fault. [[cite:LSA:61]]</p>
+<p>For the monthly days of your first year, the steps come earlier: a written notice within the 10 days that start 3 months before your first year ends, and dates set by the employer at least 1 month before it ends. For days you earned after that notice, the notice comes within the 5 days that start 1 month before the end, and the dates are set at least 10 days before. [[cite:LSA:61]]</p>
+
+<h2>If your employer doesn't give you leave</h2>
+<p>Breaking the rules on how many days you get, or on giving you leave when you ask and paying for it, is a criminal offense: up to 2 years in prison or a fine of up to ₩20,000,000. [[cite:LSA:110]]</p>
+<p>You can report a breach of the Act to the Ministry of Employment and Labor. Your employer may not dismiss you or treat you unfavorably because you reported it. [[cite:LSA:104]]</p>
+
+<h2>A change coming in 2027</h2>
+<p>An amendment promulgated on 9 June 2026 (Act No. 21784) takes effect one year later, in June 2027. It lets you ask to split your annual leave into time units, within limits set by decree, and the employer must grant it. It also bars dismissal or other unfavorable treatment for asking for or using annual leave. Until it takes effect, the rules above apply. [[cite:LSA:60]]</p>
+"""
+
+DISMISSAL = """
+<div class="answer"><h2>Short answer</h2><ul>
+<li>Your employer must tell you at least <b>30 days</b> before dismissing you, or pay you at least 30 days' ordinary wages instead.</li>
+<li>The reason and the date must be given to you <b>in writing</b>. A dismissal without that written notice has no effect.</li>
+<li>If you think the dismissal was unfair, you can apply to a Labor Relations Commission within <b>3 months</b>.</li>
+<li>At workplaces with 4 or fewer employees, only the parts of the Act listed in a decree annex apply, so some of this may not cover you.</li>
+</ul></div>
+
+<h2>Who these rules cover</h2>
+<p>The Labor Standards Act applies in full to workplaces that regularly employ 5 or more people. It doesn't cover businesses that employ only relatives living with the owner, or domestic workers. [[cite:LSA:11]] The count includes part-time and fixed-term workers, but not workers sent by a dispatch agency. [[cite:LSA-D:7-2]]</p>
+<p>At workplaces with 4 or fewer, only the parts listed in Annex&nbsp;1 of the decree apply, so check that list before relying on the rules below. [[cite:LSA-D:7]]</p>
+<p>Working few hours doesn't take you out of these rules. For people averaging under 15 scheduled hours a week over 4 weeks, the Act switches off only Articles 55 and 60, on paid holidays and annual leave. [[cite:LSA:18]]</p>
+<p>Employers may not discriminate in working conditions on the basis of nationality. [[cite:LSA:6]]</p>
+
+<h2>30 days' notice, or 30 days' pay</h2>
+<p>To dismiss you, including for business reasons, your employer must give you notice (<span class="ko">해고 예고</span>) at least 30 days in advance. If it doesn't, it must pay you at least 30 days' worth of ordinary wages instead. [[cite:LSA:26]]</p>
+<p>Ordinary wages (<span class="ko">통상임금</span>) are the hourly, daily, weekly, monthly or piece-rate pay agreed to be paid regularly and uniformly for your scheduled work or total work. A day's ordinary wage is your hourly ordinary wage times your scheduled hours for the day. [[cite:LSA-D:6]]</p>
+<p class="fine">Example: at an ordinary wage of ₩12,000 an hour and 8 scheduled hours a day, a day's ordinary wage is ₩96,000, so pay in place of notice is at least 30&nbsp;×&nbsp;₩96,000&nbsp;=&nbsp;₩2,880,000.</p>
+<h3>When no notice is needed</h3>
+<p>The 30-day rule doesn't apply in three cases: [[cite:LSA:26]]</p>
+<ul>
+<li>you had worked there continuously for less than 3 months;</li>
+<li>a natural disaster, an upheaval such as war, or another unavoidable cause made it impossible to keep the business going;</li>
+<li>you deliberately caused serious disruption to the business or financial loss, in one of the situations listed in Annex&nbsp;1 of the Enforcement Rule. [[cite:LSA-R:4]]</li>
+</ul>
+<p>Notice is a separate requirement from the reason. A dismissal with full notice still needs a just reason (see below). [[cite:LSA:23]] [[cite:LSA:26]]</p>
+<p>Breaking the notice rule is a criminal offense: up to 2 years in prison or a fine of up to ₩20,000,000. [[cite:LSA:110]]</p>
+
+<h2>The reason and the date, in writing</h2>
+<p>To dismiss you, your employer must tell you in writing why you are being dismissed and when it takes effect. A dismissal is effective only if it is notified in writing this way. [[cite:LSA:27]]</p>
+<p>If the 30-day advance notice is itself in writing and states the reason and the date, it also counts as the written notice. [[cite:LSA:27]]</p>
+
+<h2>When a dismissal isn't allowed</h2>
+<p>An employer may not dismiss you, put you on leave, suspend you, transfer you, cut your pay or otherwise discipline you without a just reason. [[cite:LSA:23]]</p>
+<p>Two periods are protected outright: time off to recover from a work injury or work-related illness, plus the 30 days after it; and maternity leave before and after giving birth taken under the Act, plus the 30 days after it. The exceptions are when the employer has made a lump-sum compensation payment under Article&nbsp;84, or the business can't continue. [[cite:LSA:23]]</p>
+<p>Dismissal for business reasons needs an urgent business need, real efforts to avoid dismissals, fair selection criteria that don't discriminate by sex, and notice to and good-faith consultation with the workers' representative at least 50 days before. That is the union of a majority of the workers or, if there is none, a person who represents a majority. [[cite:LSA:24]]</p>
+<p>Your employer may not dismiss you or treat you unfavorably because you reported a breach of the Act or its decree to the Ministry of Employment and Labor or a labor inspector. [[cite:LSA:104]]</p>
+
+<h2>Challenging a dismissal</h2>
+<p>If you were dismissed without a just reason, you can apply for a remedy (<span class="ko">부당해고 구제신청</span>) to a Labor Relations Commission (<span class="ko">노동위원회</span>). The deadline is 3 months from the day of the dismissal. [[cite:LSA:28]]</p>
+<p>The commission investigates and holds a hearing, where both sides get a full chance to submit evidence and question witnesses. [[cite:LSA:29]]</p>
+<p>If it finds the dismissal unfair, it orders a remedy. If you don't want your job back, it can instead order the employer to pay you at least what you would have earned during the time you were dismissed. [[cite:LSA:30]]</p>
+<p>Either side can ask the National Labor Relations Commission to review a regional commission's decision within 10 days of being notified of it, and can then sue in court within 15 days of receiving the review decision. An appeal doesn't put the order on hold. [[cite:LSA:31]] [[cite:LSA:32]]</p>
+<p>If the employer doesn't comply by the deadline, the commission charges it up to ₩30,000,000, and can repeat the charge up to twice a year for up to 2 years. [[cite:LSA:33]] Failing to follow a final remedy order is a criminal offense: up to 1 year in prison or a fine of up to ₩10,000,000, prosecuted only on the commission's complaint. [[cite:LSA:111]] [[cite:LSA:112]]</p>
+
+<h2>Your final pay</h2>
+<p>When you leave, your employer must pay your wages and everything else owed within 14 days. If there are special circumstances, you and your employer can agree to a later date. [[cite:LSA:36]] Severance pay has its own rules, in the <a href="../guides/severance-pay.html">severance guide</a>.</p>
+"""
+
+CONTRACT = """
+<div class="answer"><h2>Short answer</h2><ul>
+<li>When you are hired, your employer must make your pay, working hours, paid days off, annual leave and the other terms set by decree clear to you, and do so again whenever they change.</li>
+<li>Your pay (what it is made up of, how it is worked out and how it is paid), your scheduled hours, your paid days off and your annual leave must be given to you <b>in writing</b>. An electronic document counts. After some kinds of change, a new copy is due only if you ask.</li>
+<li>For fixed-term and part-time workers, the main terms must be set out in writing, including the contract period and, for part-timers, the working days and hours on each day.</li>
+<li>Terms below the Labor Standards Act's standards don't count, and the Act's standard applies instead. If the job turns out different from the terms you were given, you can claim damages and end the contract at once.</li>
+</ul></div>
+
+<h2>Who these rules cover</h2>
+<p>The Labor Standards Act applies to workplaces that regularly employ 5 or more people. It doesn't cover businesses that employ only relatives living with the owner, and it doesn't cover domestic workers. [[cite:LSA:11]] At workplaces with 4 or fewer, only the parts listed in Annex&nbsp;1 of the decree apply, so check that list before relying on the rules below. [[cite:LSA-D:7]]</p>
+<p>The Act on the Protection of Fixed-term and Part-time Workers draws the same 5-employee line, and only parts of it apply to smaller workplaces. It applies to central and local government bodies whatever their size. [[cite:FTA:3]]</p>
+<p>Employers may not discriminate in working conditions on the basis of nationality. [[cite:LSA:6]]</p>
+
+<h2>What your employer must tell you</h2>
+<p>When an employment contract (<span class="ko">근로계약</span>) is made, signed or not, your employer must make the following terms clear to you. The same applies whenever any of them changes later. [[cite:LSA:17]]</p>
+<ul>
+<li>your wages;</li>
+<li>your scheduled working hours (<span class="ko">소정근로시간</span>), meaning the hours you and the employer agree on within the legal limits; [[cite:LSA:2]]</li>
+<li>your paid days off: at least 1 a week on average, for weeks in which you work all your scheduled days, plus public holidays and substitute holidays; [[cite:LSA:55]] [[cite:LSA-D:30]]</li>
+<li>your paid annual leave, explained in the <a href="../guides/annual-leave.html">annual leave guide</a>;</li>
+<li>where you will work and what work you will do; [[cite:LSA-D:8]]</li>
+<li>the matters that rules of employment must cover (listed below); [[cite:LSA-D:8]] [[cite:LSA:93]]</li>
+<li>if you will live in a dormitory attached to the workplace, the dormitory rules. [[cite:LSA-D:8]]</li>
+</ul>
+<p class="fine">The rules-of-employment matters are: start and finish times, breaks, days off, leave and shift work; how wages are set, calculated and paid, the pay period, payday and raises; family allowances; leaving the job; retirement benefits, bonuses and minimum wage; meals, work supplies and other costs you bear; training facilities; maternity leave, parental leave and other maternity protection and work-life balance support; safety and health; adapting the workplace to workers' sex, age or physical condition; relief for accidents on and off the job; preventing and dealing with workplace harassment; and rewards and discipline. [[cite:LSA:93]]</p>
+
+<h2>What must be in writing</h2>
+<p>Your employer must give you a document (<span class="ko">서면</span>) that sets out: [[cite:LSA:17]]</p>
+<ul>
+<li>the items that make up your wages, how they are calculated and how they are paid;</li>
+<li>your scheduled working hours;</li>
+<li>your paid days off;</li>
+<li>your paid annual leave.</li>
+</ul>
+<p>The document can be electronic, as defined in the Framework Act on Electronic Documents and Transactions. [[cite:LSA:17]]</p>
+<p>When these terms change through the rules of employment, a collective agreement, a change in the law, or a written agreement with the workers' representative made under certain articles of the Act, the employer has to give you the new terms in writing only if you ask. [[cite:LSA:17]] [[cite:LSA-D:8-2]]</p>
+<p>Breaking Article&nbsp;17 is a criminal offense: a fine of up to ₩5,000,000. [[cite:LSA:114]]</p>
+
+<h2>Fixed-term and part-time workers</h2>
+<p>If your contract has an end date (<span class="ko">기간제</span>) or you work part time, your employer must set out all of the following in writing when the contract is made: [[cite:FTA:17]]</p>
+<ul>
+<li>the contract period;</li>
+<li>working hours and breaks;</li>
+<li>the items that make up your wages, how they are calculated and how they are paid;</li>
+<li>days off and leave;</li>
+<li>where you will work and what work you will do;</li>
+<li>for part-time workers only, your working days and the hours on each of those days.</li>
+</ul>
+<p>You count as a part-time worker (<span class="ko">단시간근로자</span>) if your scheduled weekly hours are shorter than those of full-time workers doing the same kind of work at the same workplace. [[cite:LSA:2]] [[cite:FTA:2]]</p>
+<p>Not putting these terms in writing can bring an administrative fine of up to ₩5,000,000. [[cite:FTA:24]]</p>
+<p>An employer can keep you on fixed-term contracts for up to 2 years in total, renewals included. If it keeps you on beyond that without one of the exceptions listed in the Act, or after the exception has ended, you are treated as having a contract with no end date. [[cite:FTA:4]]</p>
+<p class="fine">The exceptions include a contract tied to finishing a project or a particular task, and cover for a worker who is away on leave, secondment or similar until they return. The full list is in the Act and its decree. [[cite:FTA:4]]</p>
+
+<h2>Terms the law doesn't allow</h2>
+<p>A term that falls below the standards of the Labor Standards Act is void, but only that term. The Act's standard replaces it, and the rest of the contract stands. [[cite:LSA:15]]</p>
+<p>Your employer may not:</p>
+<ul>
+<li>make a contract that fixes in advance a penalty or an amount of damages for failing to carry out the employment contract; [[cite:LSA:20]]</li>
+<li>deduct from your wages an advance or loan (<span class="ko">전차금</span>) that was given on condition that you work; [[cite:LSA:21]]</li>
+<li>attach to your employment contract a contract that forces you to save, or that has the employer manage your savings. [[cite:LSA:22]]</li>
+</ul>
+<p>If you ask your employer to look after savings for you, you choose the type of savings, the period and the financial institution, and the savings must be in your own name. The employer must let you see or take back the savings documents as soon as you ask. [[cite:LSA:22]]</p>
+<p>A contract that forces you to save or has the employer manage your savings is punishable by up to 2 years in prison or a fine of up to ₩20,000,000. [[cite:LSA:110]] A penalty clause, a deduction of an advance from wages, or breaking the rules for savings you asked the employer to look after is punishable by a fine of up to ₩5,000,000. [[cite:LSA:114]]</p>
+
+<h2>If the job isn't what you were told</h2>
+<p>If the terms your employer stated under Article&nbsp;17 turn out to differ from the facts, you can claim damages for the breach and end the contract immediately. [[cite:LSA:19]]</p>
+<p>You can bring the damages claim to a Labor Relations Commission (<span class="ko">노동위원회</span>). If you end the contract and you had moved home to take the job, the employer must pay your travel costs to go back (<span class="ko">귀향 여비</span>). [[cite:LSA:19]]</p>
+
+<h2>Young workers</h2>
+<p>An employer hiring someone under 18 must give them the Article&nbsp;17 terms in writing, electronic documents included. [[cite:LSA:67]]</p>
+<p>For anyone under 19, the age of adulthood in Korea, a parent or guardian can't make the employment contract on their behalf. If the contract is unfavorable to them, a parent, a guardian or the Minister of Employment and Labor can end it. [[cite:LSA:67]] [[cite:CA:4]]</p>
+
+<h2>Reporting a breach</h2>
+<p>If you tell the Minister of Employment and Labor or a labor inspector about a breach of the Act or its decree, your employer may not dismiss you or treat you unfavorably for it. [[cite:LSA:104]] Retaliating in this way is punishable by up to 2 years in prison or a fine of up to ₩20,000,000. [[cite:LSA:110]]</p>
+<p>For the lowest pay the law allows, see the <a href="../guides/minimum-wage.html">minimum wage guide</a>.</p>
+"""
+
 SEV_TOOL = """
 <p>Enter your dates and pay to estimate the severance (<span class="ko">퇴직금</span>) your employer owes. The rules behind it are in the <a href="../guides/severance-pay.html">severance guide</a>.</p>
 <form class="calc" id="f" onsubmit="return false">
@@ -301,6 +495,100 @@ document.querySelectorAll('#f input,#f select').forEach(e=>e.addEventListener('i
 }
 </script>"""
 
+OT_TOOL = """
+<div class="answer"><h2>Short answer</h2><ul>
+<li><b>Overtime</b>, meaning hours beyond 8 a day or 40 a week, earns at least 50% extra on top of your ordinary hourly wage.</li>
+<li><b>Night work</b>, between 10 pm and 6 am, earns at least 50% extra, whether or not it is overtime.</li>
+<li><b>Holiday work</b> earns at least 50% extra for the first 8 hours and at least 100% extra beyond 8 hours.</li>
+<li>Overtime needs your agreement and is normally capped at 12 hours a week.</li>
+</ul></div>
+
+<p>Enter your ordinary pay and the hours you worked in one week or one month. The calculator shows the pay for those hours, including the premiums. [[cite:LSA:56]]</p>
+<form class="calc" id="f" onsubmit="return false">
+  <div class="fields">
+    <div class="field"><label for="basis">I am paid</label><select id="basis"><option value="h">By the hour</option><option value="m">A monthly salary</option></select></div>
+    <div class="field"><label for="pay" id="payl">Ordinary hourly wage (₩)</label><input id="pay" type="number" inputmode="numeric" min="0" step="10" value="10320"><small id="payh">Regular, fixed pay only. Leave out overtime, night and holiday pay.</small></div>
+    <div class="field" id="hrsf" hidden><label for="hrs">Scheduled hours per week</label><input id="hrs" type="number" inputmode="decimal" min="1" max="40" step="0.5" value="40"><small>Contract hours, 40 at most.</small></div>
+    <div class="field"><label for="ot">Overtime hours, not on a holiday</label><input id="ot" type="number" inputmode="decimal" min="0" step="0.5" value="5"><small>Part-time: also count hours beyond the hours in your contract.</small></div>
+    <div class="field"><label for="h8">Holiday hours, up to 8 a day</label><input id="h8" type="number" inputmode="decimal" min="0" step="0.5" value="0"></div>
+    <div class="field"><label for="h9">Holiday hours beyond 8 a day</label><input id="h9" type="number" inputmode="decimal" min="0" step="0.5" value="0"></div>
+    <div class="field"><label for="nt">Night hours, 10 pm to 6 am</label><input id="nt" type="number" inputmode="decimal" min="0" step="0.5" value="0"><small>Every hour in that window, including ones you also entered above.</small></div>
+  </div>
+  <div class="result" aria-live="polite" id="out"></div>
+</form>
+<p class="fine">Example: at ₩12,000 an hour, 5 overtime hours of which 2 fall after 10 pm come to 5&nbsp;×&nbsp;₩12,000&nbsp;×&nbsp;1.5&nbsp;=&nbsp;₩90,000, plus a night premium of 2&nbsp;×&nbsp;₩12,000&nbsp;×&nbsp;0.5&nbsp;=&nbsp;₩12,000, so ₩102,000 in all. This covers only the hours entered, not your pay for scheduled hours. The law sets minimums; your contract or company rules may pay more.</p>
+
+<h2>What counts as overtime</h2>
+<p>Working time is limited to 40 hours a week and 8 hours a day, not counting breaks. Time spent waiting under the employer's direction counts as working time. [[cite:LSA:50]] A week means 7 days, holidays included. [[cite:LSA:2]]</p>
+<p>Hours worked beyond those limits are overtime (<span class="ko">연장근로</span>), and the employer must pay at least 50% of your ordinary wage on top for each of them. [[cite:LSA:56]] You and your employer can agree to up to 12 hours of overtime a week. In special circumstances an employer can go further with the labor ministry's authorization and your consent, or, if there is no time, with the ministry's approval straight afterwards. [[cite:LSA:53]] Making someone work beyond the limits is a criminal offense: up to 2 years in prison or a fine of up to ₩20,000,000. [[cite:LSA:110]]</p>
+<ul>
+<li><b>Part-time workers.</b> Working beyond your scheduled hours needs your consent and is capped at 12 hours a week. You can refuse extra hours you didn't consent to. Those extra hours earn at least 50% on top, even if the day stays under 8 hours. [[cite:FTA:6]]</li>
+<li><b>Workers aged 15 to 17.</b> The limits are 7 hours a day and 35 hours a week. By agreement they can be extended by up to 1 hour a day and 5 hours a week, and those extra hours are overtime. [[cite:LSA:69]] [[cite:LSA:56]]</li>
+<li><b>Flexible and selective working-hours schemes</b> (<span class="ko">탄력적·선택적 근로시간제</span>) average the 40-hour limit over a set period, so a long day or week may not be overtime. A flexible scheme is set in the rules of employment or by written agreement with the workers' representative; a selective scheme needs both. Neither can be used for workers aged 15 to 17, and flexible schemes can't be used for pregnant workers. [[cite:LSA:51]] [[cite:LSA:52]]</li>
+</ul>
+
+<h2>Night work</h2>
+<p>Work between 10 pm and 6 am the next morning is night work (<span class="ko">야간근로</span>). Each night hour earns at least 50% of your ordinary wage on top. [[cite:LSA:56]]</p>
+<p>The night rule stands on its own. An overtime hour worked between 10 pm and 6 am is both overtime and night work, and the Act sets a premium for each, so it comes to at least 100% extra. [[cite:LSA:56]]</p>
+
+<h2>Holiday work</h2>
+<p>Your paid holidays are at least 1 day a week on average, for weeks in which you work all your scheduled days, plus public holidays and substitute holidays. [[cite:LSA:55]] [[cite:LSA-D:30]] By written agreement with the workers' representative, an employer can swap a public holiday for a particular working day. [[cite:LSA:55]]</p>
+<p>For work on a holiday (<span class="ko">휴일근로</span>), the Act sets these premiums instead of the overtime rate: [[cite:LSA:56]]</p>
+<ul>
+<li>up to 8 hours: at least 50% of your ordinary wage on top;</li>
+<li>beyond 8 hours: at least 100% on top.</li>
+</ul>
+<p>Holiday hours between 10 pm and 6 am also count as night work. [[cite:LSA:56]]</p>
+
+<h2>Your ordinary wage</h2>
+<p>The premiums are worked out from your ordinary wage (<span class="ko">통상임금</span>): the hourly, daily, weekly, monthly or piece-rate pay agreed to be paid regularly and uniformly for your scheduled work or total work. [[cite:LSA-D:6]]</p>
+<p>A monthly salary is turned into an hourly figure by dividing it by your paid hours in a month: your scheduled weekly hours plus other paid hours, such as the paid weekly holiday, times the average number of weeks in a year, divided by 12. [[cite:LSA-D:6]] For a 40-hour week plus 8 paid weekly holiday hours, that is about 209 hours. The calculator counts paid weekly holiday hours by the labor ministry's usual method, weekly hours ÷ 5 up to 8, and none if you average under 15 scheduled hours a week over 4 weeks. [[cite:LSA:18]]</p>
+
+<h2>Time off instead of pay</h2>
+<p>By written agreement with the workers' representative, an employer can give you paid time off instead of paying for overtime, night and holiday work. [[cite:LSA:57]]</p>
+
+<h2>Workplaces and jobs with different rules</h2>
+<ul>
+<li><b>Domestic workers and family businesses.</b> The Act doesn't apply to domestic workers or to businesses that employ only relatives living with the owner. [[cite:LSA:11]]</li>
+<li><b>Workplaces with 4 or fewer regular employees.</b> Only the parts of the Act listed in Annex&nbsp;1 of the decree apply, so check that list before relying on the premiums above. [[cite:LSA:11]] [[cite:LSA-D:7]] The part-time act draws the same 5-employee line, with only parts of it applying to smaller workplaces, and it covers government bodies whatever their size. [[cite:FTA:3]]</li>
+<li><b>Some kinds of work.</b> The Act's rules on working hours, breaks and holidays don't apply to farming, forestry, livestock and fishing, to surveillance or on-and-off work approved by the labor ministry, or to management, supervisory or confidential work. [[cite:LSA:63]] [[cite:LSA-D:34]] That article names working hours, breaks and holidays; it doesn't mention night work.</li>
+<li><b>Some transport and health businesses</b> can go beyond 12 hours of overtime a week under a written agreement with the workers' representative, but must then give at least 11 hours' rest in a row between working days. [[cite:LSA:59]] Those extra hours are still overtime and earn the 50% premium. [[cite:LSA:56]]</li>
+</ul>
+
+<h2>If the premiums aren't paid</h2>
+<p>Since 7 October 2026, not paying the overtime, night or holiday premium is punishable by up to 5 years in prison or a fine of up to ₩50,000,000. It can't be prosecuted against the worker's clearly stated wishes, unless the employer breaks the rule while on the government's public list of wage defaulters. [[cite:LSA:107]]</p>
+"""
+
+OT_JS = """<script>
+{
+const $=id=>document.getElementById(id), won=n=>'₩'+Math.round(n).toLocaleString('en-US'), v=id=>Math.max(0,+$(id).value||0);
+function run(){
+  const o=$('out'), m=$('basis').value==='m';
+  $('hrsf').hidden=!m;
+  $('payl').textContent=m?'Monthly ordinary pay (₩, before tax)':'Ordinary hourly wage (₩)';
+  let w=v('pay'), note='';
+  if(m){
+    const h=Math.min(v('hrs'),40);
+    if(h<=0){o.innerHTML='<span class="label">Enter your scheduled hours per week.</span>';return;}
+    const hol=h>=15?Math.min(h,40)/5:0, mh=Math.round((h+hol)*365/7/12);
+    note='<div><span>Paid hours per month</span><span>'+mh+' h</span></div>';
+    w=w/mh;
+  }
+  const ot=v('ot'), h8=v('h8'), h9=v('h9'), nt=v('nt');
+  const pOt=ot*w*1.5, pH8=h8*w*1.5, pH9=h9*w*2, pNt=nt*w*0.5, total=pOt+pH8+pH9+pNt, prem=ot*w*0.5+h8*w*0.5+h9*w+pNt;
+  o.innerHTML='<span class="label">Pay for these hours, premiums included</span><div class="big">'+won(total)+'</div><div class="rows">'+note+
+   '<div><span>Ordinary hourly wage</span><span>'+won(w)+'</span></div>'+
+   '<div><span>Overtime × 1.5</span><span>'+won(pOt)+'</span></div>'+
+   '<div><span>Holiday, first 8 h × 1.5</span><span>'+won(pH8)+'</span></div>'+
+   '<div><span>Holiday, beyond 8 h × 2</span><span>'+won(pH9)+'</span></div>'+
+   '<div><span>Night premium × 0.5</span><span>'+won(pNt)+'</span></div>'+
+   '<div><span>Of which premiums</span><span>'+won(prem)+'</span></div></div>';
+}
+$('basis').addEventListener('change',()=>{$('pay').value=$('basis').value==='m'?2156880:10320;run();});
+document.querySelectorAll('#f input,#f select').forEach(e=>e.addEventListener('input',run)); run();
+}
+</script>"""
+
 ABOUT = """
 <main class="wrap"><article class="article">
 <h1>About Korea Fine Print</h1>
@@ -323,7 +611,7 @@ ABOUT = """
 PAGES = [
     dict(path="index.html", kind="home", title="Korea Fine Print: everyday Korean law in plain English",
          h1="Korea Fine Print", h1short="Home",
-         desc="Plain-English guides and calculators for living and working in Korea: rental deposits, minimum wage, severance pay and online refunds, each linked to the official law.",
+         desc="Plain-English guides and calculators for living and working in Korea: rental deposits, employment contracts, minimum wage, severance pay, annual leave, dismissal and online refunds, each linked to the official law.",
          body=HOME),
     dict(path="guides/rental-deposit.html", kind="guide", title="Getting your rental deposit back in Korea (jeonse and wolse) | Korea Fine Print",
          h1="Getting your rental deposit back in Korea", h1short="Getting your rental deposit back",
@@ -332,11 +620,26 @@ PAGES = [
     dict(path="guides/minimum-wage.html", kind="guide", title="Korea minimum wage 2026 and 2027: hourly and monthly | Korea Fine Print",
          h1="Minimum wage in Korea: 2026 and 2027", h1short="Minimum wage in 2026 and 2027",
          desc="Korea's minimum wage is ₩10,320 an hour in 2026 and ₩10,700 from 1 January 2027. Monthly amounts, what counts toward it, probation and who it covers.",
-         body=WAGE, related=["tools/minimum-wage-check.html", "tools/weekly-holiday-pay.html", "guides/severance-pay.html"]),
+         body=WAGE, related=["tools/minimum-wage-check.html", "tools/weekly-holiday-pay.html", "guides/employment-contract.html", "guides/annual-leave.html"]),
     dict(path="guides/severance-pay.html", kind="guide", title="Severance pay in Korea (toejikgeum): who gets it and how much | Korea Fine Print",
          h1="Severance pay in Korea: who gets it and how much", h1short="Severance pay when you leave",
          desc="Korean severance pay: 1 year and 15 hours a week to qualify, 30 days' average wage per year, paid within 14 days into an IRP account. With a calculator.",
-         body=SEVERANCE, related=["tools/severance-calculator.html", "guides/minimum-wage.html", "tools/weekly-holiday-pay.html"]),
+         body=SEVERANCE, related=["tools/severance-calculator.html", "guides/dismissal-notice.html", "guides/annual-leave.html", "guides/minimum-wage.html"]),
+    dict(path="guides/annual-leave.html", kind="guide", title="Paid annual leave in Korea: how many days, and when they lapse | Korea Fine Print",
+         h1="Paid annual leave in Korea", h1short="Paid annual leave",
+         desc="Korea's Labor Standards Act gives 15 days of paid annual leave after a year at 80% attendance, 1 day a month in your first year, up to 25 days. When unused leave lapses.",
+         body=LEAVE, checked="2026-12-14", published="2026-12-14",
+         related=["tools/weekly-holiday-pay.html", "guides/minimum-wage.html", "guides/severance-pay.html"]),
+    dict(path="guides/dismissal-notice.html", kind="guide", title="Dismissal in Korea: 30 days' notice, the written notice rule and unfair dismissal | Korea Fine Print",
+         h1="Being dismissed in Korea: notice, the written letter and your rights", h1short="Being dismissed: notice and your rights",
+         desc="Korean employers must give 30 days' notice of dismissal or 30 days' ordinary wages, and state the reason and date in writing. Exceptions, and 3 months to challenge it.",
+         body=DISMISSAL, checked="2026-12-15", published="2026-12-15",
+         related=["guides/severance-pay.html", "tools/severance-calculator.html", "guides/employment-contract.html", "guides/annual-leave.html"]),
+    dict(path="guides/employment-contract.html", kind="guide", title="Employment contracts in Korea: what your employer must put in writing | Korea Fine Print",
+         h1="Your employment contract in Korea: what must be in writing", h1short="Your employment contract",
+         desc="Korean employers must give you pay, hours, paid days off and annual leave in writing. Extra written terms for fixed-term and part-time work, and clauses the law bans.",
+         body=CONTRACT, checked="2026-12-17", published="2026-12-17",
+         related=["guides/minimum-wage.html", "guides/annual-leave.html", "guides/dismissal-notice.html"]),
     dict(path="guides/online-refunds.html", kind="guide", title="Returning online purchases in Korea: the 7-day rule | Korea Fine Print",
          h1="Returning things you bought online in Korea", h1short="Returning online purchases",
          desc="Korea's e-commerce law gives you 7 days to cancel online purchases, 3 months if the item isn't as advertised, and a refund within 3 business days. Exceptions and shipping costs.",
@@ -348,11 +651,16 @@ PAGES = [
     dict(path="tools/weekly-holiday-pay.html", kind="tool", title="Weekly holiday pay calculator for Korea (주휴수당) | Korea Fine Print",
          h1="Weekly holiday pay calculator", h1short="Weekly holiday pay calculator",
          desc="Do you earn a paid day off each week in Korea, and how much is it? Weekly holiday pay (juhyu sudang) for part-time and full-time schedules.",
-         body=WHP_TOOL, script=WHP_JS, related=["guides/minimum-wage.html", "tools/minimum-wage-check.html"]),
+         body=WHP_TOOL, script=WHP_JS, related=["guides/minimum-wage.html", "tools/minimum-wage-check.html", "tools/overtime-pay.html"]),
     dict(path="tools/minimum-wage-check.html", kind="tool", title="Korea minimum wage check: is my monthly pay enough? | Korea Fine Print",
          h1="Is my monthly pay above minimum wage?", h1short="Minimum wage check",
          desc="Check monthly pay against Korea's minimum wage for any weekly schedule, in 2026 (₩10,320 an hour) or 2027 (₩10,700 an hour).",
          body=MW_TOOL, script=MW_JS, related=["guides/minimum-wage.html", "tools/weekly-holiday-pay.html"]),
+    dict(path="tools/overtime-pay.html", kind="tool", title="Overtime, night and holiday pay in Korea: calculator (연장·야간·휴일 수당) | Korea Fine Print",
+         h1="Overtime, night and holiday pay in Korea", h1short="Overtime, night and holiday pay",
+         desc="Korean law adds at least 50% for overtime beyond 8 hours a day or 40 a week, for night work from 10 pm to 6 am, and for holiday work, rising to 100% beyond 8 holiday hours. With a calculator.",
+         body=OT_TOOL, script=OT_JS, checked="2026-12-18", published="2026-12-18",
+         related=["guides/employment-contract.html", "tools/weekly-holiday-pay.html", "guides/minimum-wage.html"]),
     dict(path="about.html", kind="about", title="About Korea Fine Print", h1="About", h1short="About",
          desc="How Korea Fine Print is made: from the official text of Korean law, with every rule linked to its article and dated.",
          body=ABOUT),

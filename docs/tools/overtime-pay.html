@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Overtime, night and holiday pay in Korea: calculator (연장·야간·휴일 수당) | Korea Fine Print</title>
+<meta name="description" content="Korean law adds at least 50% for overtime beyond 8 hours a day or 40 a week, for night work from 10 pm to 6 am, and for holiday work, rising to 100% beyond 8 holiday hours. With a calculator.">
+<link rel="canonical" href="https://byungwoongyoo.github.io/korea-fine-print/tools/overtime-pay.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Overtime, night and holiday pay in Korea: calculator (연장·야간·휴일 수당) | Korea Fine Print">
+<meta property="og:description" content="Korean law adds at least 50% for overtime beyond 8 hours a day or 40 a week, for night work from 10 pm to 6 am, and for holiday work, rising to 100% beyond 8 holiday hours. With a calculator.">
+<meta property="og:url" content="https://byungwoongyoo.github.io/korea-fine-print/tools/overtime-pay.html">
+<meta property="og:site_name" content="Korea Fine Print">
+<meta name="theme-color" content="#d9381e">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Overtime, night and holiday pay in Korea", "description": "Korean law adds at least 50% for overtime beyond 8 hours a day or 40 a week, for night work from 10 pm to 6 am, and for holiday work, rising to 100% beyond 8 holiday hours. With a calculator.", "dateModified": "2026-12-18", "datePublished": "2026-12-18", "inLanguage": "en", "publisher": {"@type": "Organization", "name": "Korea Fine Print"}, "mainEntityOfPage": "https://byungwoongyoo.github.io/korea-fine-print/tools/overtime-pay.html"}</script>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="../index.html"><span class="seal-mark" aria-hidden="true">법</span>Korea Fine Print</a><nav class="nav" aria-label="Main"><a href="../index.html#guides">Guides</a><a href="../index.html#calculators">Calculators</a><a href="../about.html">About</a></nav></div></header>
+<main class="wrap"><article class="article"><div class="crumb"><a href="../index.html">Korea Fine Print</a> / Calculators</div><h1>Overtime, night and holiday pay in Korea</h1><p class="meta">Checked against the official text of Korean law on 18 December 2026. General information, not legal advice.</p>
+<div class="answer"><h2>Short answer</h2><ul>
+<li><b>Overtime</b>, meaning hours beyond 8 a day or 40 a week, earns at least 50% extra on top of your ordinary hourly wage.</li>
+<li><b>Night work</b>, between 10 pm and 6 am, earns at least 50% extra, whether or not it is overtime.</li>
+<li><b>Holiday work</b> earns at least 50% extra for the first 8 hours and at least 100% extra beyond 8 hours.</li>
+<li>Overtime needs your agreement and is normally capped at 12 hours a week.</li>
+</ul></div>
+
+<p>Enter your ordinary pay and the hours you worked in one week or one month. The calculator shows the pay for those hours, including the premiums. <a class="cite" href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95/%EC%A0%9C56%EC%A1%B0" target="_blank" rel="noopener" title="근로기준법 제56조"><span class="s" aria-hidden="true">§</span>Labor Standards Act, Art. 56</a></p>
+<form class="calc" id="f" onsubmit="return false">
+  <div class="fields">
+    <div class="field"><label for="basis">I am paid</label><select id="basis"><option value="h">By the hour</option><option value="m">A monthly salary</option></select></div>
+    <div class="field"><label for="pay" id="payl">Ordinary hourly wage (₩)</label><input id="pay" type="number" inputmode="numeric" min="0" step="10" value="10320"><small id="payh">Regular, fixed pay only. Leave out overtime, night and holiday pay.</small></div>
+    <div class="field" id="hrsf" hidden><label for="hrs">Scheduled hours per week</label><input id="hrs" type="number" inputmode="decimal" min="1" max="40" step="0.5" value="40"><small>Contract hours, 40 at most.</small></div>
+    <div class="field"><label for="ot">Overtime hours, not on a holiday</label><input id="ot" type="number" inputmode="decimal" min="0" step="0.5" value="5"><small>Part-time: also count hours beyond the hours in your contract.</small></div>
+    <div class="field"><label for="h8">Holiday hours, up to 8 a day</label><input id="h8" type="number" inputmode="decimal" min="0" step="0.5" value="0"></div>
+    <div class="field"><label for="h9">Holiday hours beyond 8 a day</label><input id="h9" type="number" inputmode="decimal" min="0" step="0.5" value="0"></div>
+    <div class="field"><label for="nt">Night hours, 10 pm to 6 am</label><input id="nt" type="number" inputmode="decimal" min="0" step="0.5" value="0"><small>Every hour in that window, including ones you also entered above.</small></div>
+  </div>
+  <div class="result" aria-live="polite" id="out"></div>
+</form>
+<p class="fine">Example: at ₩12,000 an hour, 5 overtime hours of which 2 fall after 10 pm come to 5&nbsp;×&nbsp;₩12,000&nbsp;×&nbsp;1.5&nbsp;=&nbsp;₩90,000, plus a night premium of 2&nbsp;×&nbsp;₩12,000&nbsp;×&nbsp;0.5&nbsp;=&nbsp;₩12,000, so ₩102,000 in all. This covers only the hours entered, not your pay for scheduled hours. The law sets minimums; your contract or company rules may pay more.</p>
+
+<h2>What counts as overtime</h2>
+<p>Working time is limited to 40 hours a week and 8 hours a day, not counting breaks. Time spent waiting under the employer's direction counts as working time. <a class="cite" href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95/%EC%A0%9C50%EC%A1%B0" target="_blank" rel="noopener" title="근로기준법 제50조"><span class="s" aria-hidden="true">§</span>Labor Standards Act, Art. 50</a> A week means 7 days, holidays included. <a class="cite" href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95/%EC%A0%9C2%EC%A1%B0" target="_blank" rel="noopener" title="근로기준법 제2조"><span class="s" aria-hidden="true">§</span>Labor Standards Act, Art. 2</a></p>
+<p>Hours worked beyond those limits are overtime (<span class="ko">연장근로</span>), and the employer must pay at least 50% of your ordinary wage on top for each of them. <a class="cite" href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95/%EC%A0%9C56%EC%A1%B0" target="_blank" rel="noopener" title="근로기준법 제56조"><span class="s" aria-hidden="true">§</span>Labor Standards Act, Art. 56</a> You and your employer can agree to up to 12 hours of overtime a week. In special circumstances an employer can go further with the labor ministry's authorization and your consent, or, if there is no time, with the ministry's approval straight afterwards. <a class="cite" href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95/%EC%A0%9C53%EC%A1%B0" target="_blank" rel="noopener" title="근로기준법 제53조"><span class="s" aria-hidden="true">§</span>Labor Standards Act, Art. 53</a> Making someone work beyond the limits is a criminal offense: up to 2 years in prison or a fine of up to ₩20,000,000. <a class="cite" href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95/%EC%A0%9C110%EC%A1%B0" target="_blank" rel="noopener" title="근로기준법 제110조"><span class="s" aria-hidden="true">§</span>Labor Standards Act, Art. 110</a></p>
+<ul>
+<li><b>Part-time workers.</b> Working beyond your scheduled hours needs your consent and is capped at 12 hours a week. You can refuse extra hours you didn't consent to. Those extra hours earn at least 50% on top, even if the day stays under 8 hours. <a class="cite" href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B8%B0%EA%B0%84%EC%A0%9C%20%EB%B0%8F%20%EB%8B%A8%EC%8B%9C%EA%B0%84%EA%B7%BC%EB%A1%9C%EC%9E%90%20%EB%B3%B4%ED%98%B8%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0/%EC%A0%9C6%EC%A1%B0" target="_blank" rel="noopener" title="기간제 및 단시간근로자 보호 등에 관한 법률 제6조"><span class="s" aria-hidden="true">§</span>Act on the Protection of Fixed-term and Part-time Workers, Art. 6</a></li>
+<li><b>Workers aged 15 to 17.</b> The limits are 7 hours a day and 35 hours a week. By agreement they can be extended by up to 1 hour a day and 5 hours a week, and those extra hours are overtime. <a class="cite" href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95/%EC%A0%9C69%EC%A1%B0" target="_blank" rel="noopener" title="근로기준법 제69조"><span class="s" aria-hidden="true">§</span>Labor Standards Act, Art. 69</a> <a class="cite" href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95/%EC%A0%9C56%EC%A1%B0" target="_blank" rel="noopener" title="근로기준법 제56조"><span class="s" aria-hidden="true">§</span>Labor Standards Act, Art. 56</a></li>
+<li><b>Flexible and selective working-hours schemes</b> (<span class="ko">탄력적·선택적 근로시간제</span>) average the 40‑hour limit over a set period, so a long day or week may not be overtime. A flexible scheme is set in the rules of employment or by written agreement with the workers' representative; a selective scheme needs both. Neither can be used for workers aged 15 to 17, and flexible schemes can't be used for pregnant workers. <a class="cite" href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95/%EC%A0%9C51%EC%A1%B0" target="_blank" rel="noopener" title="근로기준법 제51조"><span class="s" aria-hidden="true">§</span>Labor Standards Act, Art. 51</a> <a class="cite" href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95/%EC%A0%9C52%EC%A1%B0" target="_blank" rel="noopener" title="근로기준법 제52조"><span class="s" aria-hidden="true">§</span>Labor Standards Act, Art. 52</a></li>
+</ul>
+
+<h2>Night work</h2>
+<p>Work between 10 pm and 6 am the next morning is night work (<span class="ko">야간근로</span>). Each night hour earns at least 50% of your ordinary wage on top. <a class="cite" href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95/%EC%A0%9C56%EC%A1%B0" target="_blank" rel="noopener" title="근로기준법 제56조"><span class="s" aria-hidden="true">§</span>Labor Standards Act, Art. 56</a></p>
+<p>The night rule stands on its own. An overtime hour worked between 10 pm and 6 am is both overtime and night work, and the Act sets a premium for each, so it comes to at least 100% extra. <a class="cite" href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95/%EC%A0%9C56%EC%A1%B0" target="_blank" rel="noopener" title="근로기준법 제56조"><span class="s" aria-hidden="true">§</span>Labor Standards Act, Art. 56</a></p>
+
+<h2>Holiday work</h2>
+<p>Your paid holidays are at least 1 day a week on average, for weeks in which you work all your scheduled days, plus public holidays and substitute holidays. <a class="cite" href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95/%EC%A0%9C55%EC%A1%B0" target="_blank" rel="noopener" title="근로기준법 제55조"><span class="s" aria-hidden="true">§</span>Labor Standards Act, Art. 55</a> <a class="cite" href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9/%EC%A0%9C30%EC%A1%B0" target="_blank" rel="noopener" title="근로기준법 시행령 제30조"><span class="s" aria-hidden="true">§</span>Labor Standards Decree, Art. 30</a> By written agreement with the workers' representative, an employer can swap a public holiday for a particular working day. <a class="cite" href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95/%EC%A0%9C55%EC%A1%B0" target="_blank" rel="noopener" title="근로기준법 제55조"><span class="s" aria-hidden="true">§</span>Labor Standards Act, Art. 55</a></p>
+<p>For work on a holiday (<span class="ko">휴일근로</span>), the Act sets these premiums instead of the overtime rate: <a class="cite" href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95/%EC%A0%9C56%EC%A1%B0" target="_blank" rel="noopener" title="근로기준법 제56조"><span class="s" aria-hidden="true">§</span>Labor Standards Act, Art. 56</a></p>
+<ul>
+<li>up to 8 hours: at least 50% of your ordinary wage on top;</li>
+<li>beyond 8 hours: at least 100% on top.</li>
+</ul>
+<p>Holiday hours between 10 pm and 6 am also count as night work. <a class="cite" href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95/%EC%A0%9C56%EC%A1%B0" target="_blank" rel="noopener" title="근로기준법 제56조"><span class="s" aria-hidden="true">§</span>Labor Standards Act, Art. 56</a></p>
+
+<h2>Your ordinary wage</h2>
+<p>The premiums are worked out from your ordinary wage (<span class="ko">통상임금</span>): the hourly, daily, weekly, monthly or piece-rate pay agreed to be paid regularly and uniformly for your scheduled work or total work. <a class="cite" href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9/%EC%A0%9C6%EC%A1%B0" target="_blank" rel="noopener" title="근로기준법 시행령 제6조"><span class="s" aria-hidden="true">§</span>Labor Standards Decree, Art. 6</a></p>
+<p>A monthly salary is turned into an hourly figure by dividing it by your paid hours in a month: your scheduled weekly hours plus other paid hours, such as the paid weekly holiday, times the average number of weeks in a year, divided by 12. <a class="cite" href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9/%EC%A0%9C6%EC%A1%B0" target="_blank" rel="noopener" title="근로기준법 시행령 제6조"><span class="s" aria-hidden="true">§</span>Labor Standards Decree, Art. 6</a> For a 40‑hour week plus 8 paid weekly holiday hours, that is about 209 hours. The calculator counts paid weekly holiday hours by the labor ministry's usual method, weekly hours ÷ 5 up to 8, and none if you average under 15 scheduled hours a week over 4 weeks. <a class="cite" href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95/%EC%A0%9C18%EC%A1%B0" target="_blank" rel="noopener" title="근로기준법 제18조"><span class="s" aria-hidden="true">§</span>Labor Standards Act, Art. 18</a></p>
+
+<h2>Time off instead of pay</h2>
+<p>By written agreement with the workers' representative, an employer can give you paid time off instead of paying for overtime, night and holiday work. <a class="cite" href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95/%EC%A0%9C57%EC%A1%B0" target="_blank" rel="noopener" title="근로기준법 제57조"><span class="s" aria-hidden="true">§</span>Labor Standards Act, Art. 57</a></p>
+
+<h2>Workplaces and jobs with different rules</h2>
+<ul>
+<li><b>Domestic workers and family businesses.</b> The Act doesn't apply to domestic workers or to businesses that employ only relatives living with the owner. <a class="cite" href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95/%EC%A0%9C11%EC%A1%B0" target="_blank" rel="noopener" title="근로기준법 제11조"><span class="s" aria-hidden="true">§</span>Labor Standards Act, Art. 11</a></li>
+<li><b>Workplaces with 4 or fewer regular employees.</b> Only the parts of the Act listed in Annex&nbsp;1 of the decree apply, so check that list before relying on the premiums above. <a class="cite" href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95/%EC%A0%9C11%EC%A1%B0" target="_blank" rel="noopener" title="근로기준법 제11조"><span class="s" aria-hidden="true">§</span>Labor Standards Act, Art. 11</a> <a class="cite" href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9/%EC%A0%9C7%EC%A1%B0" target="_blank" rel="noopener" title="근로기준법 시행령 제7조"><span class="s" aria-hidden="true">§</span>Labor Standards Decree, Art. 7</a> The part-time act draws the same 5‑employee line, with only parts of it applying to smaller workplaces, and it covers government bodies whatever their size. <a class="cite" href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B8%B0%EA%B0%84%EC%A0%9C%20%EB%B0%8F%20%EB%8B%A8%EC%8B%9C%EA%B0%84%EA%B7%BC%EB%A1%9C%EC%9E%90%20%EB%B3%B4%ED%98%B8%20%EB%93%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B2%95%EB%A5%A0/%EC%A0%9C3%EC%A1%B0" target="_blank" rel="noopener" title="기간제 및 단시간근로자 보호 등에 관한 법률 제3조"><span class="s" aria-hidden="true">§</span>Act on the Protection of Fixed-term and Part-time Workers, Art. 3</a></li>
+<li><b>Some kinds of work.</b> The Act's rules on working hours, breaks and holidays don't apply to farming, forestry, livestock and fishing, to surveillance or on-and-off work approved by the labor ministry, or to management, supervisory or confidential work. <a class="cite" href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95/%EC%A0%9C63%EC%A1%B0" target="_blank" rel="noopener" title="근로기준법 제63조"><span class="s" aria-hidden="true">§</span>Labor Standards Act, Art. 63</a> <a class="cite" href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9/%EC%A0%9C34%EC%A1%B0" target="_blank" rel="noopener" title="근로기준법 시행령 제34조"><span class="s" aria-hidden="true">§</span>Labor Standards Decree, Art. 34</a> That article names working hours, breaks and holidays; it doesn't mention night work.</li>
+<li><b>Some transport and health businesses</b> can go beyond 12 hours of overtime a week under a written agreement with the workers' representative, but must then give at least 11 hours' rest in a row between working days. <a class="cite" href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95/%EC%A0%9C59%EC%A1%B0" target="_blank" rel="noopener" title="근로기준법 제59조"><span class="s" aria-hidden="true">§</span>Labor Standards Act, Art. 59</a> Those extra hours are still overtime and earn the 50% premium. <a class="cite" href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95/%EC%A0%9C56%EC%A1%B0" target="_blank" rel="noopener" title="근로기준법 제56조"><span class="s" aria-hidden="true">§</span>Labor Standards Act, Art. 56</a></li>
+</ul>
+
+<h2>If the premiums aren't paid</h2>
+<p>Since 7 October 2026, not paying the overtime, night or holiday premium is punishable by up to 5 years in prison or a fine of up to ₩50,000,000. It can't be prosecuted against the worker's clearly stated wishes, unless the employer breaks the rule while on the government's public list of wage defaulters. <a class="cite" href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95/%EC%A0%9C107%EC%A1%B0" target="_blank" rel="noopener" title="근로기준법 제107조"><span class="s" aria-hidden="true">§</span>Labor Standards Act, Art. 107</a></p>
+<p class="checked">Every rule on this page links to the article it comes from on the Korean government's official law site, law.go.kr. Laws change; if something here no longer matches the official text, <a href="https://github.com/ByungwoongYoo/korea-fine-print/issues">tell us</a>. This is general information, not legal advice for your situation.</p><h2>Related</h2><div class="related"><a href="../guides/employment-contract.html">Your employment contract</a><a href="../tools/weekly-holiday-pay.html">Weekly holiday pay calculator</a><a href="../guides/minimum-wage.html">Minimum wage in 2026 and 2027</a></div></article></main>
+<footer><div class="wrap"><span>Korea Fine Print explains everyday Korean rules in plain English, straight from the official text of the law.</span><span><a href="../about.html">About and corrections</a></span></div></footer>
+<script>
+{
+const $=id=>document.getElementById(id), won=n=>'₩'+Math.round(n).toLocaleString('en-US'), v=id=>Math.max(0,+$(id).value||0);
+function run(){
+  const o=$('out'), m=$('basis').value==='m';
+  $('hrsf').hidden=!m;
+  $('payl').textContent=m?'Monthly ordinary pay (₩, before tax)':'Ordinary hourly wage (₩)';
+  let w=v('pay'), note='';
+  if(m){
+    const h=Math.min(v('hrs'),40);
+    if(h<=0){o.innerHTML='<span class="label">Enter your scheduled hours per week.</span>';return;}
+    const hol=h>=15?Math.min(h,40)/5:0, mh=Math.round((h+hol)*365/7/12);
+    note='<div><span>Paid hours per month</span><span>'+mh+' h</span></div>';
+    w=w/mh;
+  }
+  const ot=v('ot'), h8=v('h8'), h9=v('h9'), nt=v('nt');
+  const pOt=ot*w*1.5, pH8=h8*w*1.5, pH9=h9*w*2, pNt=nt*w*0.5, total=pOt+pH8+pH9+pNt, prem=ot*w*0.5+h8*w*0.5+h9*w+pNt;
+  o.innerHTML='<span class="label">Pay for these hours, premiums included</span><div class="big">'+won(total)+'</div><div class="rows">'+note+
+   '<div><span>Ordinary hourly wage</span><span>'+won(w)+'</span></div>'+
+   '<div><span>Overtime × 1.5</span><span>'+won(pOt)+'</span></div>'+
+   '<div><span>Holiday, first 8 h × 1.5</span><span>'+won(pH8)+'</span></div>'+
+   '<div><span>Holiday, beyond 8 h × 2</span><span>'+won(pH9)+'</span></div>'+
+   '<div><span>Night premium × 0.5</span><span>'+won(pNt)+'</span></div>'+
+   '<div><span>Of which premiums</span><span>'+won(prem)+'</span></div></div>';
+}
+$('basis').addEventListener('change',()=>{$('pay').value=$('basis').value==='m'?2156880:10320;run();});
+document.querySelectorAll('#f input,#f select').forEach(e=>e.addEventListener('input',run)); run();
+}
+</script>
+</body>
+</html>
