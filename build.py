@@ -23,6 +23,8 @@ LAWS = {
     "ECA": ("전자상거래 등에서의 소비자보호에 관한 법률", "Act on Consumer Protection in Electronic Commerce"),
     "IA": ("출입국관리법", "Immigration Act"),
     "CA": ("민법", "Civil Act"),
+    "WCGA": ("임금채권보장법", "Wage Claim Guarantee Act"),
+    "WCGA-D": ("임금채권보장법 시행령", "Wage Claim Guarantee Decree"),
     "FTA": ("기간제 및 단시간근로자 보호 등에 관한 법률", "Act on the Protection of Fixed-term and Part-time Workers"),
 }
 

@@ -7,7 +7,7 @@ HOME = """
 <section class="wrap hero">
   <div>
     <h1>Korea's everyday rules, read from <em>the law itself</em>.</h1>
-    <p>Deposits, contracts, wages, severance, annual leave, dismissal and refunds, explained in plain English for people living and working in Korea. Every rule links to the article it comes from, and every number is checked against the official text.</p>
+    <p>Deposits, contracts, wages, unpaid pay, severance, annual leave, dismissal and refunds, explained in plain English for people living and working in Korea. Every rule links to the article it comes from, and every number is checked against the official text.</p>
   </div>
   <div class="doc" aria-hidden="true">
     <div class="l t"></div><div class="l"></div><div class="l" style="width:88%"></div>
@@ -30,6 +30,7 @@ HOME = """
     <a class="card" href="guides/annual-leave.html"><span class="kind">Work</span><h3>Paid annual leave</h3><p>15 days after a year, 1 a month in your first year, up to 25, and when unused days lapse.</p></a>
     <a class="card" href="guides/dismissal-notice.html"><span class="kind">Work</span><h3>Being dismissed: notice and your rights</h3><p>30 days' notice or 30 days' pay, the reason in writing, and 3 months to challenge it.</p></a>
     <a class="card" href="guides/employment-contract.html"><span class="kind">Work</span><h3>Your employment contract</h3><p>What must be in writing, extra terms for fixed-term and part-time work, and clauses the law bans.</p></a>
+    <a class="card" href="guides/unpaid-wages.html"><span class="kind">Work</span><h3>Unpaid wages: reporting and getting paid</h3><p>Pay is due monthly and within 14 days of leaving, 20% interest if late, and how to file a petition.</p></a>
     <a class="card" href="guides/online-refunds.html"><span class="kind">Shopping</span><h3>Returning things you bought online</h3><p>The 7-day rule, the exceptions, who pays shipping and when the refund is due.</p></a>
   </div>
 </section>
@@ -390,6 +391,71 @@ CONTRACT = """
 <p>For the lowest pay the law allows, see the <a href="../guides/minimum-wage.html">minimum wage guide</a>.</p>
 """
 
+UNPAID = """
+<div class="answer"><h2>Short answer</h2><ul>
+<li>Wages must be paid in money, in full, directly to you, at least <b>once a month</b> on a fixed date.</li>
+<li>When you leave a job, everything you are owed is due within <b>14 days</b>, unless you both agree to a later date.</li>
+<li>Late wages carry interest of <b>20% a year</b> from the day after they were due.</li>
+<li>You can file a petition (<span class="ko">진정</span>) with the Ministry of Employment and Labor online, or at the labor office for your workplace.</li>
+<li>If you have left and a labor office confirms the arrears, the state can pay part of them for your employer. Wage claims expire after <b>3 years</b>.</li>
+</ul></div>
+
+<h2>Who these rules cover</h2>
+<p>The Labor Standards Act applies in full to workplaces that regularly employ 5 or more people. [[cite:LSA:11]] At workplaces with 4 or fewer, only the parts listed in Annex&nbsp;1 of the decree apply, so check that list before relying on the rules below. [[cite:LSA-D:7]]</p>
+<p>Employers may not discriminate in working conditions on the basis of nationality. [[cite:LSA:6]]</p>
+
+<h2>When wages are due</h2>
+<p>Your employer must pay your wages in money, directly to you, and in full. Part of your pay can be deducted, or paid in something other than money, only where a law or a collective agreement specifically allows it. [[cite:LSA:43]]</p>
+<p>Wages must be paid at least once a month, on a fixed date. This doesn't apply to one-off payments, allowances and similar pay, or to pay listed in the decree. [[cite:LSA:43]]</p>
+<p>Each time it pays you, your employer must give you a payslip in writing (an electronic one counts). It has to show what your pay is made of, how it was calculated, and any deductions. [[cite:LSA:48]] Keep these: they are the easiest proof of what you were and weren't paid.</p>
+<h3>When you leave</h3>
+<p>When you leave a job, your employer must pay your wages, any compensation and everything else owed within 14 days. If there are special circumstances, you and your employer can agree to a later date. [[cite:LSA:36]] Severance pay has its own rules, in the <a href="../guides/severance-pay.html">severance guide</a>.</p>
+
+<h2>Interest on late wages</h2>
+<p>If wages aren't paid on time, your employer owes interest (<span class="ko">지연이자</span>) for every day from the day after the due date until the day it pays. [[cite:LSA:37]] The rate is set by decree at 20% a year. [[cite:LSA-D:17]]</p>
+<p>This covers two kinds of pay: [[cite:LSA:37]]</p>
+<ul>
+<li>wages owed when you leave, and a lump-sum retirement benefit: interest runs from the day after the 14th day from when you left;</li>
+<li>regular wages while you still work there: interest runs from the day after your fixed payday.</li>
+</ul>
+<p>If interest has already started on unpaid regular wages and you then leave, it is still counted from the original payday. [[cite:LSA:37]]</p>
+<p>No interest is owed while a delay is caused by a natural disaster, an upheaval such as war, or a cause listed in the decree. [[cite:LSA:37]] The decree lists three: the employer is in court rehabilitation or bankruptcy or officially recognized as unable to pay; legal limits make it hard to find the money; or it is reasonable to have a court or Labor Relations Commission decide whether some of the money is owed at all. [[cite:LSA-D:18]]</p>
+<p class="fine">Example: ₩2,000,000 paid 30 days late costs your employer ₩2,000,000&nbsp;×&nbsp;20%&nbsp;×&nbsp;30/365&nbsp;≈&nbsp;₩32,877 in interest.</p>
+
+<h2>Reporting unpaid wages</h2>
+<p>You can file a petition (<span class="ko">임금체불 진정</span>) online through the Ministry of Employment and Labor's Labor Portal (labor.moel.go.kr). Or you can visit the customer support desk of the labor office that covers your workplace's address, talk it through, and then file a petition or a criminal complaint (<span class="ko">고소</span>). A labor inspector looks into the petition and can ask you, your employer and witnesses to come in. If you don't respond to 2 or more requests to attend, the case is closed on the view that you no longer want to pursue it. Petitions are meant to be handled within 25 days, and that can be extended once by up to 25 days. These steps come from official guidance, not the statute: <a href="https://www.easylaw.go.kr/CSA/template/hwp/csm/1694/3-4-1-7/parsed/content.view.html" target="_blank" rel="noopener">Easy Law (easylaw.go.kr), unpaid wage petitions</a>.</p>
+<p>The ministry's phone line is <b>1350</b> (weekdays 9:00 to 18:00; call charges apply).</p>
+<p>Your employer may not dismiss you or treat you unfavorably because you reported a breach of the Act to the Ministry of Employment and Labor or a labor inspector. [[cite:LSA:104]]</p>
+
+<h2>When the state pays instead</h2>
+<p>If your employer still doesn't pay, a government fund can pay part of what you are owed in its place. This is called a substitute payment (<span class="ko">대지급금</span>). [[cite:WCGA:7]]</p>
+<h3>If you have left the job</h3>
+<p>A labor office that has confirmed your unpaid wages while handling your case can issue a certificate of them (<span class="ko">체불 임금등·사업주 확인서</span>). [[cite:WCGA:12]] With that certificate, the state can pay: [[cite:WCGA:7]]</p>
+<ul>
+<li>unpaid wages for your last 3 months;</li>
+<li>unpaid severance for your last 3 years;</li>
+<li>unpaid shutdown allowance and maternity leave pay, each for the last 3 months.</li>
+</ul>
+<p>The amount is capped by decree, and very small amounts may not be paid. [[cite:WCGA:7]] The main conditions are:</p>
+<ul>
+<li>you filed your petition or complaint within 1 year from the day after you left [[cite:WCGA-D:7]];</li>
+<li>your employer was covered by the Act and had run the business for at least 6 months up to your last day [[cite:WCGA-D:8]];</li>
+<li>you claim within 6 months of the certificate first being issued [[cite:WCGA-D:9]].</li>
+</ul>
+<p>If your employer goes into court rehabilitation or bankruptcy, or the ministry recognizes that it can't pay, a wider payment covering your last 6 months' wages is possible. [[cite:WCGA:7]]</p>
+<h3>If you still work there</h3>
+<p>Current workers can get a substitute payment too, for unpaid wages, shutdown allowance and maternity leave pay for the 3 months going back from the most recent missed payday. [[cite:WCGA:7-2]] You must have filed within 1 year of that missed payday, your contracted pay must be under an amount set by the ministry, and day workers on contracts of less than 1 month are excluded. [[cite:WCGA-D:7]] The claim deadline is again 6 months from the first certificate. [[cite:WCGA-D:9]]</p>
+
+<h2>What employers face</h2>
+<p>Not paying wages on time, or final pay within 14 days, is a crime punishable by up to 5 years in prison or a fine of up to ₩50,000,000. It can't be prosecuted against the worker's clearly stated wishes, unless the employer does it while on the government's public list of wage defaulters. [[cite:LSA:107]]</p>
+<p>The ministry can publish the names of employers convicted of wage arrears twice or more in 3 years, if their unpaid wages in the past year total ₩30,000,000 or more. [[cite:LSA:43-2]]</p>
+<p>You can also ask a court to order your employer to pay up to 3 times the unpaid wages if it clearly meant not to pay, missed pay in 3 or more months within a year, or owes 3 months' ordinary wages or more in total. Severance pay doesn't count toward this. [[cite:LSA:43-8]]</p>
+<p>In your employer's insolvency, your last 3 months' wages are paid ahead of its other debts, including secured loans and taxes. [[cite:LSA:38]]</p>
+
+<h2>The 3-year deadline</h2>
+<p>A wage claim under the Act expires if you don't pursue it for 3 years. [[cite:LSA:49]] Don't wait: the substitute payment has much shorter deadlines (above).</p>
+"""
+
 SEV_TOOL = """
 <p>Enter your dates and pay to estimate the severance (<span class="ko">퇴직금</span>) your employer owes. The rules behind it are in the <a href="../guides/severance-pay.html">severance guide</a>.</p>
 <form class="calc" id="f" onsubmit="return false">
@@ -624,7 +690,7 @@ PAGES = [
     dict(path="guides/severance-pay.html", kind="guide", title="Severance pay in Korea (toejikgeum): who gets it and how much | Korea Fine Print",
          h1="Severance pay in Korea: who gets it and how much", h1short="Severance pay when you leave",
          desc="Korean severance pay: 1 year and 15 hours a week to qualify, 30 days' average wage per year, paid within 14 days into an IRP account. With a calculator.",
-         body=SEVERANCE, related=["tools/severance-calculator.html", "guides/dismissal-notice.html", "guides/annual-leave.html", "guides/minimum-wage.html"]),
+         body=SEVERANCE, related=["tools/severance-calculator.html", "guides/unpaid-wages.html", "guides/dismissal-notice.html", "guides/annual-leave.html", "guides/minimum-wage.html"]),
     dict(path="guides/annual-leave.html", kind="guide", title="Paid annual leave in Korea: how many days, and when they lapse | Korea Fine Print",
          h1="Paid annual leave in Korea", h1short="Paid annual leave",
          desc="Korea's Labor Standards Act gives 15 days of paid annual leave after a year at 80% attendance, 1 day a month in your first year, up to 25 days. When unused leave lapses.",
@@ -634,12 +700,17 @@ PAGES = [
          h1="Being dismissed in Korea: notice, the written letter and your rights", h1short="Being dismissed: notice and your rights",
          desc="Korean employers must give 30 days' notice of dismissal or 30 days' ordinary wages, and state the reason and date in writing. Exceptions, and 3 months to challenge it.",
          body=DISMISSAL, checked="2026-12-15", published="2026-12-15",
-         related=["guides/severance-pay.html", "tools/severance-calculator.html", "guides/employment-contract.html", "guides/annual-leave.html"]),
+         related=["guides/severance-pay.html", "guides/unpaid-wages.html", "tools/severance-calculator.html", "guides/employment-contract.html", "guides/annual-leave.html"]),
     dict(path="guides/employment-contract.html", kind="guide", title="Employment contracts in Korea: what your employer must put in writing | Korea Fine Print",
          h1="Your employment contract in Korea: what must be in writing", h1short="Your employment contract",
          desc="Korean employers must give you pay, hours, paid days off and annual leave in writing. Extra written terms for fixed-term and part-time work, and clauses the law bans.",
          body=CONTRACT, checked="2026-12-17", published="2026-12-17",
          related=["guides/minimum-wage.html", "guides/annual-leave.html", "guides/dismissal-notice.html"]),
+    dict(path="guides/unpaid-wages.html", kind="guide", title="Unpaid wages in Korea: interest, reporting to the labor office and state payment | Korea Fine Print",
+         h1="Unpaid wages in Korea: how to report them and get paid", h1short="Unpaid wages: reporting and getting paid",
+         desc="Korean wages are due monthly and within 14 days of leaving, with 20% yearly interest if late. How to file a petition with the labor ministry, and when the state pays instead.",
+         body=UNPAID, checked="2026-12-19", published="2026-12-19",
+         related=["guides/severance-pay.html", "guides/dismissal-notice.html", "guides/employment-contract.html", "tools/overtime-pay.html"]),
     dict(path="guides/online-refunds.html", kind="guide", title="Returning online purchases in Korea: the 7-day rule | Korea Fine Print",
          h1="Returning things you bought online in Korea", h1short="Returning online purchases",
          desc="Korea's e-commerce law gives you 7 days to cancel online purchases, 3 months if the item isn't as advertised, and a refund within 3 business days. Exceptions and shipping costs.",
