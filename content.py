@@ -7,7 +7,7 @@ HOME = """
 <section class="wrap hero">
   <div>
     <h1>Korea's everyday rules, read from <em>the law itself</em>.</h1>
-    <p>Deposits, contracts, wages, unpaid pay, severance, annual leave, dismissal and refunds, explained in plain English for people living and working in Korea. Every rule links to the article it comes from, and every number is checked against the official text.</p>
+    <p>Deposits, shop leases, contracts, wages, unpaid pay, severance, annual leave, dismissal and refunds, explained in plain English for people living and working in Korea. Every rule links to the article it comes from, and every number is checked against the official text.</p>
   </div>
   <div class="doc" aria-hidden="true">
     <div class="l t"></div><div class="l"></div><div class="l" style="width:88%"></div>
@@ -31,6 +31,7 @@ HOME = """
     <a class="card" href="guides/dismissal-notice.html"><span class="kind">Work</span><h3>Being dismissed: notice and your rights</h3><p>30 days' notice or 30 days' pay, the reason in writing, and 3 months to challenge it.</p></a>
     <a class="card" href="guides/employment-contract.html"><span class="kind">Work</span><h3>Your employment contract</h3><p>What must be in writing, extra terms for fixed-term and part-time work, and clauses the law bans.</p></a>
     <a class="card" href="guides/unpaid-wages.html"><span class="kind">Work</span><h3>Unpaid wages: reporting and getting paid</h3><p>Pay is due monthly and within 14 days of leaving, 20% interest if late, and how to file a petition.</p></a>
+    <a class="card" href="guides/commercial-lease.html"><span class="kind">Business</span><h3>Renting a shop or office</h3><p>Fixed date at the tax office, renewal for up to 10 years, the 5% cap and key money.</p></a>
     <a class="card" href="guides/online-refunds.html"><span class="kind">Shopping</span><h3>Returning things you bought online</h3><p>The 7-day rule, the exceptions, who pays shipping and when the refund is due.</p></a>
   </div>
 </section>
@@ -99,7 +100,7 @@ DEPOSIT = """
 <p class="fine">Two limits. The amount repaid first can't exceed half the value of the home. [[cite:HLPA-D:10]] And these figures date from 21 February 2023: against anyone who took a mortgage or other security on the home before that day, the older, lower figures still apply (addendum to the decree of 21 February 2023).</p>
 
 <h2>What this page doesn't cover</h2>
-<p>Shops and offices fall under a separate act on commercial leases. Housing disputes can go to a Housing Lease Dispute Mediation Committee, which sits at branches of the Korea Legal Aid Corporation and other public bodies. [[cite:HLPA:14]] For advice on your own case, talk to the Korea Legal Aid Corporation or a lawyer.</p>
+<p>Shops and offices fall under a separate act on commercial leases: see <a href="../guides/commercial-lease.html">renting a shop or office</a>. Housing disputes can go to a Housing Lease Dispute Mediation Committee, which sits at branches of the Korea Legal Aid Corporation and other public bodies. [[cite:HLPA:14]] For advice on your own case, talk to the Korea Legal Aid Corporation or a lawyer.</p>
 """
 
 WAGE = """
@@ -389,6 +390,110 @@ CONTRACT = """
 <h2>Reporting a breach</h2>
 <p>If you tell the Minister of Employment and Labor or a labor inspector about a breach of the Act or its decree, your employer may not dismiss you or treat you unfavorably for it. [[cite:LSA:104]] Retaliating in this way is punishable by up to 2 years in prison or a fine of up to ₩20,000,000. [[cite:LSA:110]]</p>
 <p>For the lowest pay the law allows, see the <a href="../guides/minimum-wage.html">minimum wage guide</a>.</p>
+"""
+
+SHOP = """
+<div class="answer"><h2>Short answer</h2><ul>
+<li>If you rent a shop, restaurant or office in Korea for your business, the Commercial Building Lease Protection Act covers you. Some of its protections apply only if your deposit is under a regional threshold (₩900,000,000 in Seoul, counting monthly rent × 100).</li>
+<li>Protection against a new owner starts the day after you have <b>moved in and applied for business registration</b>. A <b>fixed date</b> from the tax office adds priority for your deposit at auction.</li>
+<li>You can ask to renew between <b>6 months and 1 month</b> before the lease ends, for up to <b>10 years</b> in total. The landlord can refuse only for listed reasons.</li>
+<li>Under the threshold, a rent or deposit increase is capped at <b>5%</b>, and can't come within a year of the last one.</li>
+<li>From 6 months before the lease ends, the landlord may not block you from collecting key money (<span class="ko">권리금</span>) from a new tenant you find.</li>
+</ul></div>
+
+<h2>Does the Act cover your lease?</h2>
+<p>The Act covers leases of buildings that can be registered for business, where the main part is used for business. [[cite:CLPA:2]] It doesn't apply where a lease is clearly for temporary use only. [[cite:CLPA:16]] Housing has its own act, explained in the <a href="../guides/rental-deposit.html">rental deposit guide</a>.</p>
+<h3>The deposit threshold</h3>
+<p>Many protections apply only where the deposit is at or below an amount set by decree. If you also pay monthly rent, multiply the monthly rent by 100 and add it to the deposit. [[cite:CLPA:2]] [[cite:CLPA-D:2]]</p>
+<table class="stack">
+<thead><tr><th>Where the building is</th><th class="n">Full protection if deposit + rent × 100 is at or below</th></tr></thead>
+<tbody>
+<tr><td data-l="Where">Seoul</td><td class="n" data-l="At or below">₩900,000,000</td></tr>
+<tr><td data-l="Where">Overcrowding control areas of the capital region outside Seoul, and Busan</td><td class="n" data-l="At or below">₩690,000,000</td></tr>
+<tr><td data-l="Where">Other metropolitan cities (except parts in those control areas and their counties), Sejong, Paju, Hwaseong, Ansan, Yongin, Gimpo and Gwangju in Gyeonggi</td><td class="n" data-l="At or below">₩540,000,000</td></tr>
+<tr><td data-l="Where">Everywhere else</td><td class="n" data-l="At or below">₩370,000,000</td></tr>
+</tbody></table>
+<p class="fine">Example: a Seoul shop with a ₩50,000,000 deposit and ₩3,000,000 monthly rent counts as ₩50,000,000&nbsp;+&nbsp;₩300,000,000&nbsp;=&nbsp;₩350,000,000, which is under the threshold. These amounts date from 2 April 2019 and apply to leases signed or renewed after that day (addendum to the decree of 2 April 2019).</p>
+<p>Above the threshold, only some rules still apply: protection against a new owner, the right to ask for a renewal, the key money rules, termination for rent arrears and the standard contract. [[cite:CLPA:2]] The table below shows which is which.</p>
+<table class="stack">
+<thead><tr><th>Rule</th><th>At or below the threshold</th><th>Above it</th></tr></thead>
+<tbody>
+<tr><td data-l="Rule">Protection against a new owner</td><td data-l="At or below">Yes</td><td data-l="Above">Yes</td></tr>
+<tr><td data-l="Rule">Deposit priority with a fixed date</td><td data-l="At or below">Yes</td><td data-l="Above">No</td></tr>
+<tr><td data-l="Rule">1-year minimum term</td><td data-l="At or below">Yes</td><td data-l="Above">No</td></tr>
+<tr><td data-l="Rule">Right to ask for a renewal, up to 10 years</td><td data-l="At or below">Yes</td><td data-l="Above">Yes</td></tr>
+<tr><td data-l="Rule">Automatic renewal if the landlord says nothing</td><td data-l="At or below">Yes</td><td data-l="Above">No</td></tr>
+<tr><td data-l="Rule">5% cap on increases</td><td data-l="At or below">Yes</td><td data-l="Above">No</td></tr>
+<tr><td data-l="Rule">Key money protection</td><td data-l="At or below">Yes</td><td data-l="Above">Yes</td></tr>
+<tr><td data-l="Rule">Lease registration order</td><td data-l="At or below">Yes</td><td data-l="Above">No</td></tr>
+</tbody></table>
+
+<h2>1. Protect your deposit from day one</h2>
+<p>Your lease holds against third parties, such as a buyer of the building, from the day after you have taken possession of the premises and applied for business registration with the tax office. [[cite:CLPA:3]] If the building is sold, the new owner takes over as your landlord. [[cite:CLPA:3]]</p>
+<p>Next, get a fixed date (<span class="ko">확정일자</span>) on your lease contract from the tax office for the building's address. [[cite:CLPA:4]] You bring the original contract, and the tax office stamps the date and a number on it. [[cite:CLPA-D:3]] With both steps done, you are repaid your deposit out of an auction or public sale ahead of later-ranking creditors. To collect it, you have to hand the premises over to the buyer. [[cite:CLPA:5]]</p>
+<p>Before you sign, you can ask the tax office, with the landlord's consent, for the fixed dates, deposits and rents already recorded for that building. [[cite:CLPA:4]]</p>
+
+<h2>2. How long the lease lasts</h2>
+<p>A lease with no term, or a term shorter than 1 year, counts as a 1-year lease. You, the tenant, can still choose to rely on the shorter term. [[cite:CLPA:9]] When the term ends, the lease continues until your deposit is returned. [[cite:CLPA:9]]</p>
+
+<h2>3. Renewing the lease</h2>
+<h3>Your right to ask for a renewal</h3>
+<p>If you ask for a renewal between 6 months and 1 month before the lease ends, the landlord can't refuse without a good reason. [[cite:CLPA:10]] The reasons the law accepts include:</p>
+<ul>
+<li>you have at some point been behind on rent by 3 payments' worth;</li>
+<li>you rented the premises by lying or another dishonest means;</li>
+<li>you sublet all or part without the landlord's consent;</li>
+<li>you badly damaged the premises on purpose or through gross negligence;</li>
+<li>the landlord needs the building back to demolish or rebuild it, and either told you the plan and timing when you signed, or the building is unsafe, or another law requires it;</li>
+<li>by agreement, the landlord has given you fair compensation;</li>
+<li>you have seriously breached your duties as a tenant, or there is another serious reason the lease can't go on.</li>
+</ul>
+<p>You can use this right only while the whole lease, counting from the first term, stays within 10 years. [[cite:CLPA:10]] The renewed lease has the same terms, except that rent and deposit can change within the limits below. [[cite:CLPA:10]]</p>
+<h3>Automatic renewal</h3>
+<p>If the landlord doesn't tell you, in that same window, that they won't renew or want new terms, the lease renews on the same terms for 1 year. You can then end it at any time, and it ends 3 months after the landlord receives your notice. [[cite:CLPA:10]]</p>
+
+<h2>4. Rent increases</h2>
+<p>Under the threshold, either side can ask for a change in future rent or deposit when taxes, public charges or other costs have changed, or after economic upheaval caused by a major (class 1) infectious disease. An increase can't be more than 5% of the current amount, and can't be asked for within a year of the contract or the last increase. [[cite:CLPA:11]] [[cite:CLPA-D:4]]</p>
+<p>Also under the threshold, if part of the deposit is turned into monthly rent, the yearly rate used can't be higher than the lower of 12% and 4.5 times the Bank of Korea base rate. [[cite:CLPA:12]] [[cite:CLPA-D:5]]</p>
+<p>Above the threshold there is no 5% cap. On renewal, either side can ask for a change based on taxes, charges, nearby rents and the economy. [[cite:CLPA:10-2]]</p>
+<p class="fine">Example: a ₩2,000,000 monthly rent can go up by at most ₩100,000 at a time, and not again for a year.</p>
+
+<h2>5. Falling behind on rent</h2>
+<p>If your unpaid rent adds up to 3 months' worth, the landlord can end the lease. [[cite:CLPA:10-8]] Having been that far behind is also a reason the landlord can refuse a renewal, as above. [[cite:CLPA:10]]</p>
+
+<h2>6. Key money when you leave</h2>
+<p>Key money (<span class="ko">권리금</span>) is what an incoming tenant pays you for the value of your business at that spot: fittings and equipment, customers, reputation, know-how and location. It is separate from the deposit and rent. [[cite:CLPA:10-3]]</p>
+<p>From 6 months before your lease ends until it ends, the landlord may not stop you from collecting key money from a new tenant you have found. The law lists what counts as blocking you: [[cite:CLPA:10-4]]</p>
+<ul>
+<li>asking for or taking key money from your new tenant;</li>
+<li>stopping your new tenant from paying you key money;</li>
+<li>asking your new tenant for a rent or deposit far above what taxes, charges and nearby rents would justify;</li>
+<li>refusing, without a good reason, to sign a lease with your new tenant.</li>
+</ul>
+<p>Good reasons to refuse include a new tenant who can't afford the deposit or rent, or the building being left unused for business for 1 year and 6 months or more. The rule also doesn't apply where one of the renewal-refusal reasons above exists. [[cite:CLPA:10-4]] You must tell the landlord what you know about your new tenant's ability to pay. [[cite:CLPA:10-4]]</p>
+<p>If the landlord blocks you, they owe you damages, capped at the lower of the key money your new tenant agreed to pay and the key money's value when the lease ended. You must claim within 3 years of the lease ending. [[cite:CLPA:10-4]]</p>
+<p>These rules don't apply to shops inside large or quasi-large stores under the Distribution Industry Development Act (shops in traditional markets are still covered), or to buildings owned by the state or a local government. [[cite:CLPA:10-5]]</p>
+
+<h2>7. If the deposit isn't returned</h2>
+<p>When the lease has ended and the deposit hasn't come back, you can apply for a lease registration order (<span class="ko">임차권등기명령</span>) at the district court, its branch or the municipal court for the building's area. [[cite:CLPA:6]] Once it is registered, you keep the protection and priority you already had even if you then move out. You can claim the costs from the landlord. [[cite:CLPA:6]]</p>
+<div class="callout"><b>Order matters</b><span>Moving out before the lease registration is complete can cost you the protection from step 1.</span></div>
+<p>Disputes over deposits, rent, renewals and key money can go to a Commercial Building Lease Dispute Mediation Committee, which sits at branches of the Korea Legal Aid Corporation and other public bodies. [[cite:CLPA:20]]</p>
+
+<h2>8. Small deposits are repaid first</h2>
+<p>If your deposit is small, part of it is repaid before even mortgage holders, as long as you had moved in and applied for business registration before the auction was registered. [[cite:CLPA:14]] Rent is converted the same way as above (× 100). [[cite:CLPA-D:6]] [[cite:CLPA-D:7]]</p>
+<table class="stack">
+<thead><tr><th>Where the building is</th><th class="n">Deposit + rent × 100 at or below</th><th class="n">Repaid first, up to</th></tr></thead>
+<tbody>
+<tr><td data-l="Where">Seoul</td><td class="n" data-l="At or below">₩65,000,000</td><td class="n" data-l="Repaid first, up to">₩22,000,000</td></tr>
+<tr><td data-l="Where">Overcrowding control areas of the capital region outside Seoul</td><td class="n" data-l="At or below">₩55,000,000</td><td class="n" data-l="Repaid first, up to">₩19,000,000</td></tr>
+<tr><td data-l="Where">Metropolitan cities (except parts in those control areas and their counties), Ansan, Yongin, Gimpo and Gwangju in Gyeonggi</td><td class="n" data-l="At or below">₩38,000,000</td><td class="n" data-l="Repaid first, up to">₩13,000,000</td></tr>
+<tr><td data-l="Where">Everywhere else</td><td class="n" data-l="At or below">₩30,000,000</td><td class="n" data-l="Repaid first, up to">₩10,000,000</td></tr>
+</tbody></table>
+<p class="fine">The amount repaid first can't exceed half the value of the building, and is shared out if several tenants claim. [[cite:CLPA-D:7]] These figures date from 1 January 2014; against anyone who took a mortgage on the building before that day, the older figures apply (addendum to the decree of 30 December 2013).</p>
+
+<h2>Other rules worth knowing</h2>
+<p>Under the threshold, if you have agreed to pay a maintenance fee, you can ask the landlord for a breakdown, and the landlord must give it. [[cite:CLPA:19-2]] Unless the monthly fee is under ₩100,000, it must show the amount for each item, such as cleaning, security, elevator upkeep, heating and cooling, and electricity. [[cite:CLPA-D:8]]</p>
+<p>Also under the threshold, a lease term that is worse for you than the Act is void. [[cite:CLPA:15]] For advice on your own case, talk to the Korea Legal Aid Corporation or a lawyer.</p>
 """
 
 UNPAID = """
@@ -682,7 +787,7 @@ PAGES = [
     dict(path="guides/rental-deposit.html", kind="guide", title="Getting your rental deposit back in Korea (jeonse and wolse) | Korea Fine Print",
          h1="Getting your rental deposit back in Korea", h1short="Getting your rental deposit back",
          desc="How tenants in Korea, foreigners included, protect a jeonse or wolse deposit: move-in report, fixed date, 2-year term, renewal, 5% cap, lease registration order and small-deposit priority.",
-         body=DEPOSIT, related=["guides/severance-pay.html", "guides/minimum-wage.html", "guides/online-refunds.html"]),
+         body=DEPOSIT, related=["guides/commercial-lease.html", "guides/severance-pay.html", "guides/minimum-wage.html", "guides/online-refunds.html"]),
     dict(path="guides/minimum-wage.html", kind="guide", title="Korea minimum wage 2026 and 2027: hourly and monthly | Korea Fine Print",
          h1="Minimum wage in Korea: 2026 and 2027", h1short="Minimum wage in 2026 and 2027",
          desc="Korea's minimum wage is ₩10,320 an hour in 2026 and ₩10,700 from 1 January 2027. Monthly amounts, what counts toward it, probation and who it covers.",
@@ -711,6 +816,11 @@ PAGES = [
          desc="Korean wages are due monthly and within 14 days of leaving, with 20% yearly interest if late. How to file a petition with the labor ministry, and when the state pays instead.",
          body=UNPAID, checked="2026-12-19", published="2026-12-19",
          related=["guides/severance-pay.html", "guides/dismissal-notice.html", "guides/employment-contract.html", "tools/overtime-pay.html"]),
+    dict(path="guides/commercial-lease.html", kind="guide", title="Renting a shop or office in Korea: deposit, renewal, 5% cap and key money | Korea Fine Print",
+         h1="Renting a shop or office in Korea", h1short="Renting a shop or office",
+         desc="How the Commercial Building Lease Protection Act protects business tenants in Korea: deposit thresholds, fixed date, renewal for up to 10 years, the 5% cap, key money and getting the deposit back.",
+         body=SHOP, checked="2026-12-20", published="2026-12-20",
+         related=["guides/rental-deposit.html", "guides/employment-contract.html", "guides/unpaid-wages.html"]),
     dict(path="guides/online-refunds.html", kind="guide", title="Returning online purchases in Korea: the 7-day rule | Korea Fine Print",
          h1="Returning things you bought online in Korea", h1short="Returning online purchases",
          desc="Korea's e-commerce law gives you 7 days to cancel online purchases, 3 months if the item isn't as advertised, and a refund within 3 business days. Exceptions and shipping costs.",

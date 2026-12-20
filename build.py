@@ -25,6 +25,8 @@ LAWS = {
     "CA": ("민법", "Civil Act"),
     "WCGA": ("임금채권보장법", "Wage Claim Guarantee Act"),
     "WCGA-D": ("임금채권보장법 시행령", "Wage Claim Guarantee Decree"),
+    "CLPA": ("상가건물 임대차보호법", "Commercial Building Lease Protection Act"),
+    "CLPA-D": ("상가건물 임대차보호법 시행령", "Commercial Building Lease Protection Decree"),
     "FTA": ("기간제 및 단시간근로자 보호 등에 관한 법률", "Act on the Protection of Fixed-term and Part-time Workers"),
 }
 
