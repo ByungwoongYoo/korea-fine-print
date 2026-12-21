@@ -28,6 +28,9 @@ LAWS = {
     "CLPA": ("상가건물 임대차보호법", "Commercial Building Lease Protection Act"),
     "CLPA-D": ("상가건물 임대차보호법 시행령", "Commercial Building Lease Protection Decree"),
     "FTA": ("기간제 및 단시간근로자 보호 등에 관한 법률", "Act on the Protection of Fixed-term and Part-time Workers"),
+    "DSA": ("방문판매 등에 관한 법률", "Act on Door-to-Door Sales"),
+    "DSA-D": ("방문판매 등에 관한 법률 시행령", "Door-to-Door Sales Decree"),
+    "DSA-R": ("방문판매 등에 관한 법률 시행규칙", "Door-to-Door Sales Enforcement Rule"),
 }
 
 
@@ -74,7 +77,7 @@ def page(p):
     if p["kind"] in ("guide", "tool"):
         crumb = f'<div class="crumb"><a href="{up}index.html">Korea Fine Print</a> / {"Guides" if p["kind"] == "guide" else "Calculators"}</div>'
         rel = "".join(f'<a href="{up}{r}">{html.escape(next(x["h1short"] for x in PAGES if x["path"] == r))}</a>' for r in p.get("related", []))
-        body = (f'<main class="wrap"><article class="article">{crumb}<h1>{html.escape(p["h1"])}</h1>'
+        body = (f'<main class="wrap"><article class="article">{crumb}<h1>{html.escape(p["h1"]).replace("door-to-door", "door\u2011to\u2011door")}</h1>'
                 f'<p class="meta">Checked against the official text of Korean law on {human(checked)}. General information, not legal advice.</p>'
                 f'{body}'
                 f'<p class="checked">Every rule on this page links to the article it comes from on the Korean government\'s official law site, law.go.kr. '

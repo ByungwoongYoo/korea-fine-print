@@ -7,7 +7,7 @@ HOME = """
 <section class="wrap hero">
   <div>
     <h1>Korea's everyday rules, read from <em>the law itself</em>.</h1>
-    <p>Deposits, shop leases, contracts, wages, unpaid pay, severance, annual leave, dismissal and refunds, explained in plain English for people living and working in Korea. Every rule links to the article it comes from, and every number is checked against the official text.</p>
+    <p>Deposits, shop leases, contracts, wages, unpaid pay, severance, annual leave, dismissal, refunds and doorstep sales, explained in plain English for people living and working in Korea. Every rule links to the article it comes from, and every number is checked against the official text.</p>
   </div>
   <div class="doc" aria-hidden="true">
     <div class="l t"></div><div class="l"></div><div class="l" style="width:88%"></div>
@@ -33,6 +33,7 @@ HOME = """
     <a class="card" href="guides/unpaid-wages.html"><span class="kind">Work</span><h3>Unpaid wages: reporting and getting paid</h3><p>Pay is due monthly and within 14 days of leaving, 20% interest if late, and how to file a petition.</p></a>
     <a class="card" href="guides/commercial-lease.html"><span class="kind">Business</span><h3>Renting a shop or office</h3><p>Fixed date at the tax office, renewal for up to 10 years, the 5% cap and key money.</p></a>
     <a class="card" href="guides/online-refunds.html"><span class="kind">Shopping</span><h3>Returning things you bought online</h3><p>The 7-day rule, the exceptions, who pays shipping and when the refund is due.</p></a>
+    <a class="card" href="guides/door-to-door-sales.html"><span class="kind">Shopping</span><h3>Cancelling door-to-door and phone sales</h3><p>14 days to cancel, the seller pays the return, and ending month-to-month contracts at any time.</p></a>
   </div>
 </section>
 <section class="wrap band" id="calculators">
@@ -779,10 +780,105 @@ ABOUT = """
 </article></main>
 """
 
+DOORSTEP = """
+<div class="answer"><h2>Short answer</h2><ul>
+<li>If a seller sold you something at your door, in the street, or by calling you, you can cancel within <b>14 days</b> of receiving the written contract, or of delivery if the goods came later. A longer period agreed with the seller also counts.</li>
+<li>If what you got differs from the ad or the contract, you have <b>3 months</b> from delivery, or 30 days from when you found out.</li>
+<li>The seller pays the cost of the return and can't charge a penalty or damages for the cancellation. The refund is due within <b>3 business days</b> of getting the goods back.</li>
+<li>Membership-style contracts that run a month or more and limit refunds or charge a penalty can be ended <b>at any time</b>, whoever sold them and however.</li>
+</ul></div>
+
+<h2>Which sales these rules cover</h2>
+<p>The Act on Door-to-Door Sales (<span class="ko">방문판매법</span>) covers two kinds of selling: [[cite:DSA:2]]</p>
+<ul>
+<li><b>Door-to-door sales</b> (<span class="ko">방문판매</span>): a business persuades you and signs you up somewhere other than its own premises, such as your home, your workplace or the street. It also covers being taken from outside to the seller's premises and signed up there. [[cite:DSA:2]]</li>
+<li><b>Phone sales</b> (<span class="ko">전화권유판매</span>): a business sells to you by calling you, or by getting you to call back. [[cite:DSA:2]]</li>
+</ul>
+<p>"Premises" means a fixed place the business has used for at least 3 months, with sales facilities, that customers can freely enter and where they can freely choose what to buy. [[cite:DSA-R:2]] Being lured to a place is treated like a doorstep sale too. That includes being invited somewhere for free or cheap goods, or for an income opportunity, while the real product is hidden, and being promised a much better deal than other customers get. [[cite:DSA-R:3]]</p>
+<p>The rules protect consumers. They don't cover a business buying for its trade, financial products such as deposits, loans, investments and insurance, or door-to-door sales of unprocessed farm, livestock, fish and forest produce, or of goods the seller made itself, by a business that has no salespeople. [[cite:DSA:3]] [[cite:DSA-D:6]] Things you buy online have their own rules, explained in the <a href="../guides/online-refunds.html">online refunds guide</a>.</p>
+
+<h2>What the seller must give you</h2>
+<p>Before you sign, the seller must explain the main terms, and when you sign, give you a contract setting them out. [[cite:DSA:7]] These include:</p>
+<ul>
+<li>the business's name, address, phone number and email, and the salesperson's details;</li>
+<li>what you are buying, the price, and how and when you pay and receive it;</li>
+<li>how long you have to cancel, how to do it and what happens when you do, with a form for cancelling;</li>
+<li>exchange, return, warranty and refund terms, and how complaints and disputes are handled;</li>
+<li>any extra cost you will have to pay on top of the price. [[cite:DSA-D:11]]</li>
+</ul>
+<p>For a phone sale, the contract can be sent by fax or electronically if you agree. If there is a dispute about what it said or whether it arrived, the seller has to prove it. [[cite:DSA:7]] With your consent, a phone seller must keep the part of the call about the contract for at least 3 months, and you can ask to review it. [[cite:DSA:7-2]]</p>
+
+<h2>Your 14 days to cancel</h2>
+<p>You can withdraw your order or cancel the contract (<span class="ko">청약철회</span>) within 14 days. When the 14 days start depends on what happened: [[cite:DSA:8]]</p>
+<table class="stack">
+<thead><tr><th>Situation</th><th>The 14 days run from</th></tr></thead>
+<tbody>
+<tr><td data-l="Situation">You got the contract, and the goods came at the same time or earlier</td><td data-l="From">The day you got the contract</td></tr>
+<tr><td data-l="Situation">The goods or service came after the contract</td><td data-l="From">The day you received them, or the service started</td></tr>
+<tr><td data-l="Situation">No contract, a contract without the seller's address, or the seller moved so you couldn't cancel in time</td><td data-l="From">The day you knew, or could have known, the seller's address</td></tr>
+<tr><td data-l="Situation">The contract didn't mention your right to cancel</td><td data-l="From">The day you knew, or could have known, you could cancel</td></tr>
+<tr><td data-l="Situation">The seller got in the way of your cancelling</td><td data-l="From">The day that stopped</td></tr>
+</tbody></table>
+<p>If you agreed a longer period with the seller, you get the longer period. [[cite:DSA:8]] If you cancel in writing, the cancellation takes effect on the day you send it, not the day it arrives. [[cite:DSA:8]]</p>
+
+<h3>When you can't cancel</h3>
+<p>Against the seller's will, you can't cancel within the 14 days if: [[cite:DSA:8]]</p>
+<ul>
+<li>the goods were lost or damaged through your fault (opening the packaging to check what is inside doesn't count);</li>
+<li>you used or partly consumed them, so their value dropped a lot;</li>
+<li>time has passed and their value dropped so much they can't be resold;</li>
+<li>you opened the packaging of something that can be copied;</li>
+<li>the goods were made to your individual order, cancelling would cause the seller serious harm it can't recover from, and the seller told you so separately beforehand and got your written consent. [[cite:DSA-D:12]]</li>
+</ul>
+<p>The seller has to mark the second, third and fourth limits clearly on the packaging or somewhere easy to see, or offer a trial product. If it doesn't, those three limits don't apply and you can still cancel. [[cite:DSA:8]]</p>
+
+<h3>If it isn't what you were promised</h3>
+<p>If the goods differ from the ad or the contract, you can cancel within 3 months of delivery, or within 30 days of when you found out or could have found out, even where the limits above would apply. [[cite:DSA:8]]</p>
+
+<h2>What happens when you cancel</h2>
+<ul>
+<li>You give back what you received. [[cite:DSA:9]]</li>
+<li>The seller pays the cost of the return, and can't charge you a penalty or damages for cancelling. This is true for a change of mind too. [[cite:DSA:9]]</li>
+<li>The seller must refund what you paid within 3 business days of getting the goods back. [[cite:DSA:9]] If it is late, it owes interest at 15% a year for the delay. [[cite:DSA-D:13]]</li>
+<li>If you paid by credit card or another non-cash method, the seller must ask the card company without delay to stop or cancel the charge. [[cite:DSA:9]] [[cite:DSA-D:14]]</li>
+<li>If the goods were already used or partly consumed, the seller can charge only limited costs: the cost of consumable parts that can't be resold, or of the units you used up from a set of identical items. [[cite:DSA:9]] [[cite:DSA-D:16]]</li>
+</ul>
+<p>If the seller, the business that took your money and the business you signed with are different, they are jointly responsible for the refund. [[cite:DSA:9]]</p>
+<p>If the contract is cancelled for a reason that is your fault, what the seller can claim from you is capped: for returned goods, the larger of their normal rental value or the drop in their value; for goods not returned, their sale price; in both cases plus interest on any late payment. [[cite:DSA:10]]</p>
+
+<h2>What sellers may not do</h2>
+<p>Door-to-door and phone sellers may not: [[cite:DSA:11]]</p>
+<ul>
+<li>threaten you to make you sign, or to stop you cancelling;</li>
+<li>lie, exaggerate or deceive to get you to buy, or to stop you cancelling;</li>
+<li>change their address or phone number to stop you cancelling;</li>
+<li>send you goods you didn't order and then bill you for them;</li>
+<li>keep pushing you by phone, fax or online after you have said you don't want to buy;</li>
+<li>use your personal information without your permission, beyond limited exceptions such as delivery and payment.</li>
+</ul>
+<p>In a dispute about whether damage was your fault, whether and when a contract was made, when goods were delivered or when you got the contract, the seller has to prove it. [[cite:DSA:36]] A contract term that breaks these rules and is worse for you has no effect. [[cite:DSA:52]]</p>
+
+<h2>Contracts that run a month or more: ending them at any time</h2>
+<p>A continuing contract (<span class="ko">계속거래</span>) is one where goods or services are supplied for a month or more, regularly or now and then, and the contract limits refunds or charges a penalty if you end it early. [[cite:DSA:2]] These rules apply however you signed, not only at your door or by phone.</p>
+<ul>
+<li>You can end the contract at any time during its term. [[cite:DSA:31]]</li>
+<li>If you end it, the business may not charge a penalty that clearly exceeds the loss it actually suffers, or unfairly refuse to refund money you paid beyond what you have actually received, whatever it calls that money, such as a joining fee. [[cite:DSA:32]]</li>
+<li>If what you paid is more than the value of what you have received plus the penalty, the business must refund the difference. If it is 3 or more business days late, it also owes interest for the days of delay. [[cite:DSA:32]] [[cite:DSA-R:22]]</li>
+<li>You can hand back goods that can be returned. The business then has to add their value to your refund, or take it off the penalty, within 3 business days of getting them back. [[cite:DSA:32]] [[cite:DSA-D:41]]</li>
+<li>For a service contract that renews automatically unless you say otherwise, the business must tell you in writing or by email, between 50 and 20 days before it ends, that the end date is coming. This doesn't apply to contracts of 2 months or less, or if you have already said you want to renew. [[cite:DSA:30]]</li>
+</ul>
+<p>For contracts of ₩100,000 or more lasting 3 months or more, the business must also explain the terms beforehand and give you a written contract, including how to end it and a form for doing so. [[cite:DSA:30]] [[cite:DSA-D:37]]</p>
+<p>The right to end the contract at any time doesn't apply where another law sets its own rule, or where the goods were made to your individual order, ending it would cause the business serious harm it can't recover from, and it told you so separately beforehand and got your written consent. [[cite:DSA:31]] [[cite:DSA-D:40]] Where another law has its own rules on a type of continuing contract, that law applies instead. [[cite:DSA:4]]</p>
+
+<h2>If the seller won't cooperate</h2>
+<p>Cancel in writing and keep proof of when you sent it, since a written cancellation counts from the day it is sent. [[cite:DSA:8]] If you paid by card and the seller won't refund the card company, you can ask the card company in writing to set the refund off against what it owes the seller, attaching proof that you cancelled in time and returned the goods. [[cite:DSA:9]] [[cite:DSA-D:15]]</p>
+<p>When you complain to the authorities, they can send the dispute to mediation first. The bodies named for this include the Korea Consumer Agency (<span class="ko">한국소비자원</span>) and consumer complaint offices set up by city and provincial governments. [[cite:DSA:50]] [[cite:DSA-D:57]]</p>
+"""
+
 PAGES = [
     dict(path="index.html", kind="home", title="Korea Fine Print: everyday Korean law in plain English",
          h1="Korea Fine Print", h1short="Home",
-         desc="Plain-English guides and calculators for living and working in Korea: rental deposits, employment contracts, minimum wage, severance pay, annual leave, dismissal and online refunds, each linked to the official law.",
+         desc="Plain-English guides and calculators for living and working in Korea: rental deposits, employment contracts, minimum wage, severance pay, annual leave, dismissal, online refunds and doorstep sales, each linked to the official law.",
          body=HOME),
     dict(path="guides/rental-deposit.html", kind="guide", title="Getting your rental deposit back in Korea (jeonse and wolse) | Korea Fine Print",
          h1="Getting your rental deposit back in Korea", h1short="Getting your rental deposit back",
@@ -824,7 +920,12 @@ PAGES = [
     dict(path="guides/online-refunds.html", kind="guide", title="Returning online purchases in Korea: the 7-day rule | Korea Fine Print",
          h1="Returning things you bought online in Korea", h1short="Returning online purchases",
          desc="Korea's e-commerce law gives you 7 days to cancel online purchases, 3 months if the item isn't as advertised, and a refund within 3 business days. Exceptions and shipping costs.",
-         body=REFUND, related=["guides/rental-deposit.html", "guides/minimum-wage.html"]),
+         body=REFUND, related=["guides/door-to-door-sales.html", "guides/rental-deposit.html", "guides/minimum-wage.html"]),
+    dict(path="guides/door-to-door-sales.html", kind="guide", title="Cancelling door-to-door and phone sales in Korea: the 14-day rule | Korea Fine Print",
+         h1="Cancelling door-to-door and phone sales in Korea", h1short="Cancelling door-to-door and phone sales",
+         desc="Korea's Door-to-Door Sales Act gives 14 days to cancel doorstep and telephone sales, with the seller paying return costs and refunding within 3 business days. Plus ending month-to-month contracts at any time.",
+         body=DOORSTEP, checked="2026-12-21", published="2026-12-21",
+         related=["guides/online-refunds.html", "guides/rental-deposit.html", "guides/commercial-lease.html"]),
     dict(path="tools/severance-calculator.html", kind="tool", title="Korea severance pay calculator (퇴직금 계산기) | Korea Fine Print",
          h1="Severance pay calculator", h1short="Severance pay calculator",
          desc="Estimate Korean severance pay from your start date, last day and the last 3 months' pay. Uses the legal formula: average daily wage × 30 × years of service.",
