@@ -7,7 +7,7 @@ HOME = """
 <section class="wrap hero">
   <div>
     <h1>Korea's everyday rules, read from <em>the law itself</em>.</h1>
-    <p>Deposits, shop leases, contracts, wages, unpaid pay, severance, annual leave, dismissal, refunds and doorstep sales, explained in plain English for people living and working in Korea. Every rule links to the article it comes from, and every number is checked against the official text.</p>
+    <p>Deposits, shop leases, contracts, wages, unpaid pay, severance, annual leave, dismissal, refunds, doorstep sales and your personal data, explained in plain English for people living and working in Korea. Every rule links to the article it comes from, and every number is checked against the official text.</p>
   </div>
   <div class="doc" aria-hidden="true">
     <div class="l t"></div><div class="l"></div><div class="l" style="width:88%"></div>
@@ -34,6 +34,7 @@ HOME = """
     <a class="card" href="guides/commercial-lease.html"><span class="kind">Business</span><h3>Renting a shop or office</h3><p>Fixed date at the tax office, renewal for up to 10 years, the 5% cap and key money.</p></a>
     <a class="card" href="guides/online-refunds.html"><span class="kind">Shopping</span><h3>Returning things you bought online</h3><p>The 7-day rule, the exceptions, who pays shipping and when the refund is due.</p></a>
     <a class="card" href="guides/door-to-door-sales.html"><span class="kind">Shopping</span><h3>Cancelling door-to-door and phone sales</h3><p>14 days to cancel, the seller pays the return, and ending month-to-month contracts at any time.</p></a>
+    <a class="card" href="guides/personal-data-rights.html"><span class="kind">Privacy</span><h3>Seeing and deleting your personal data</h3><p>A reply within 10 days, correction, deletion and stopping its use, and what to do when a company ignores you.</p></a>
   </div>
 </section>
 <section class="wrap band" id="calculators">
@@ -875,6 +876,89 @@ DOORSTEP = """
 <p>When you complain to the authorities, they can send the dispute to mediation first. The bodies named for this include the Korea Consumer Agency (<span class="ko">한국소비자원</span>) and consumer complaint offices set up by city and provincial governments. [[cite:DSA:50]] [[cite:DSA-D:57]]</p>
 """
 
+PRIVACY = """
+<div class="answer"><h2>Short answer</h2><ul>
+<li>Any business, public body or person that handles your personal data for work must let you <b>see</b> it within <b>10 days</b> of your request, or tell you within those 10 days why it is delaying or refusing.</li>
+<li>After seeing it, you can ask for it to be <b>corrected or deleted</b>, and to <b>stop</b> being used. Answers to correction, deletion and stop requests are due within 10 days too.</li>
+<li>Asking must be no harder than it was to hand the data over in the first place, and you can't be charged if the reason you had to ask lies with the company.</li>
+<li>If a company ignores you, you can report it to the Personal Information Protection Commission or ask the personal data dispute mediation committee to step in. Fines for refusing run up to ₩30 million.</li>
+</ul></div>
+
+<h2>Who has to answer you</h2>
+<p>Korea's Personal Information Protection Act (<span class="ko">개인정보 보호법</span>) gives these rights to the "data subject" (<span class="ko">정보주체</span>): any living person who can be identified from the data. [[cite:PIPA:2]] The duty to answer falls on the "personal information controller" (<span class="ko">개인정보처리자</span>): any public body, company, organization or individual that runs files of personal data for work, directly or through someone else. [[cite:PIPA:2]] That includes, for example, a shop, a gym, an app, a phone company or an employer. A contractor that handles data on a company's behalf is bound by the same rules. [[cite:PIPA:26]]</p>
+
+<h2>1. Asking to see your data</h2>
+<p>You can ask any controller to let you see the personal data it holds about you. [[cite:PIPA:35]] You can ask about any of these: [[cite:PIPA-D:41]]</p>
+<ul>
+<li>what data it holds about you;</li>
+<li>why it collected and uses it;</li>
+<li>how long it keeps it;</li>
+<li>who it has given it to;</li>
+<li>what you consented to, and when.</li>
+</ul>
+<p>The controller must let you see it within <b>10 days</b> of your request. [[cite:PIPA:35]] [[cite:PIPA-D:41]] Unless you can see it straight away, it sends you a notice saying what you can see, and when and where. [[cite:PIPA-D:41]] If it has a good reason why it can't meet the deadline, it can postpone, but must tell you why, and show you the data without delay once the reason has gone. [[cite:PIPA:35]]</p>
+<p>For data held by a public body, you can ask the body directly or go through the Personal Information Protection Commission (<span class="ko">개인정보보호위원회</span>), which passes your request on without delay. [[cite:PIPA:35]] [[cite:PIPA-D:41]]</p>
+
+<h3>When they can hold back some of it</h3>
+<p>The controller can limit or refuse access, telling you why, only where: [[cite:PIPA:35]]</p>
+<ul>
+<li>a law bans or limits access;</li>
+<li>access might endanger another person's life or safety, or unfairly harm someone else's property or other interests;</li>
+<li>for a public body, access would seriously disrupt tax assessment or refunds, school grading or admissions, exams and qualification checks, benefit or compensation assessments in progress, or audits and investigations under way.</li>
+</ul>
+<p>If only part of what you asked for falls under these, it must still show you the rest. [[cite:PIPA-D:42]] A postponement or refusal has to reach you within 10 days of your request, with the reason and how to object. [[cite:PIPA-D:42]]</p>
+
+<h2>2. Correcting or deleting it</h2>
+<p>Once you have seen your data, you can ask for it to be corrected or deleted. [[cite:PIPA:36]] Unless another law sets its own procedure for this, the controller must look into it without delay, correct or delete as you asked, and tell you what it did. [[cite:PIPA:36]] That answer is due within <b>10 days</b> of your request. [[cite:PIPA-D:43]] Deleted data must be removed so it can't be recovered. [[cite:PIPA:36]]</p>
+<ul>
+<li><b>The exception:</b> you can't have data deleted if another law names it as something that must be collected. The controller must tell you so without delay, with the reason and how to object. [[cite:PIPA:36]] [[cite:PIPA-D:43]]</li>
+<li><b>Proof:</b> the controller can ask you for evidence to check what you want changed. [[cite:PIPA:36]]</li>
+<li><b>Data it got from someone else:</b> a controller that received your data from another controller must either correct or delete it itself, or pass your request to the source without delay and act on the result. [[cite:PIPA-D:43]]</li>
+</ul>
+
+<h2>3. Stopping its use, or withdrawing consent</h2>
+<p>You can ask a controller to stop processing your data, or withdraw a consent you gave. [[cite:PIPA:37]] For a public body, this applies to the registered personal data files that contain your data. [[cite:PIPA:37]]</p>
+<p>The controller must stop all or part of the processing without delay, as you asked. [[cite:PIPA:37]] When you withdraw consent, it must without delay destroy the data so it can't be recovered, or take other necessary steps. [[cite:PIPA:37]] For data whose processing it stopped at your request, it must without delay destroy it or take other necessary steps. [[cite:PIPA:37]] It can refuse only where: [[cite:PIPA:37]]</p>
+<ul>
+<li>a law specifically requires it, or processing is unavoidable to meet a legal duty;</li>
+<li>stopping might endanger another person's life or safety, or unfairly harm someone else's property or other interests;</li>
+<li>a public body couldn't do the work another law gives it without the data;</li>
+<li>without the data it couldn't provide the service it agreed to give you, and you haven't clearly said you want to end that contract.</li>
+</ul>
+<p>For a request to stop processing, it must tell you within 10 days what it did, or why it refused and how to object. [[cite:PIPA-D:44]] If it refuses to stop, or doesn't act on a withdrawn consent for one of these reasons, it must tell you why without delay. [[cite:PIPA:37]]</p>
+
+<h3>Decisions made by a machine</h3>
+<p>If a fully automated system, including AI, makes a decision about you that seriously affects your rights or duties, you can refuse it, though not where the decision rests on your consent, a law or a contract with you. You can also ask for an explanation of any automated decision. Unless it has a good reason not to, the controller must then stop applying the decision, or take steps such as having a person process it again or explaining it. [[cite:PIPA:37-2]] Decisions that a government office makes automatically under the General Act on Public Administration are excluded. [[cite:PIPA:37-2]]</p>
+
+<h2>How to make the request</h2>
+<ul>
+<li><b>Use the controller's procedure.</b> Every controller must set out how to make these requests and publish it; one with a website must post it there. [[cite:PIPA:38]] [[cite:PIPA-D:41]]</li>
+<li><b>It must be easy.</b> The procedure can't be harder than the way your data was collected. It must accept easy channels such as writing, phone, email or the internet, and at least the same channel it used to collect your data, unless there is a good reason, such as that channel having closed. [[cite:PIPA:38]] [[cite:PIPA-D:41]]</li>
+<li><b>Expect an identity check.</b> The controller must confirm that you are the person concerned, or a proper representative. [[cite:PIPA-D:46]]</li>
+<li><b>Someone can ask for you.</b> A legal representative or anyone you authorize can make the request, with a letter of authorization in the form the Commission sets. [[cite:PIPA:38]] [[cite:PIPA-D:45]] Parents or other legal guardians can make requests about the data of a child under 14. [[cite:PIPA:38]]</li>
+<li><b>Fees.</b> The controller may charge a fee and, if you ask for copies by post, postage. The amount is limited to the actual cost. [[cite:PIPA:38]] [[cite:PIPA-D:47]] Nothing can be charged if the reason you had to ask lies with the controller. [[cite:PIPA-D:47]]</li>
+<li><b>Objections.</b> The controller must have a procedure for objecting to a refusal, and tell you about it. [[cite:PIPA:38]]</li>
+</ul>
+
+<h2>If they don't respond</h2>
+<p>Ignoring these requests carries fines (<span class="ko">과태료</span>) imposed by the Commission: [[cite:PIPA:75]]</p>
+<table class="stack">
+<thead><tr><th>What the controller did</th><th>Fine up to</th></tr></thead>
+<tbody>
+<tr><td data-l="Breach">Limited or refused access when it had to let you see your data</td><td data-l="Up to">₩30 million</td></tr>
+<tr><td data-l="Breach">Didn't correct or delete it as required</td><td data-l="Up to">₩30 million</td></tr>
+<tr><td data-l="Breach">Didn't destroy data after you withdrew consent or it stopped processing</td><td data-l="Up to">₩30 million</td></tr>
+<tr><td data-l="Breach">Didn't tell you what it had to: a postponement or refusal and the reason, the result of a correction or deletion, or why it can't delete, or why it refused to stop processing or to act on a withdrawn consent</td><td data-l="Up to">₩10 million</td></tr>
+</tbody></table>
+<p>The Commission can reduce or waive a fine depending on the breach and the controller's size. [[cite:PIPA:75]] The fines go to the government, not to you. To get things moving for yourself, you have these routes:</p>
+<ul>
+<li><b>Report it.</b> Anyone whose rights over personal data have been infringed can report it to the Commission. [[cite:PIPA:62]] The Commission has named the Korea Internet &amp; Security Agency (<span class="ko">한국인터넷진흥원</span>) to run its report center, which takes reports, gives advice and investigates. [[cite:PIPA:62]] [[cite:PIPA-D:59]]</li>
+<li><b>Ask for mediation.</b> The Personal Information Dispute Mediation Committee (<span class="ko">개인정보 분쟁조정위원회</span>) handles disputes over personal data. [[cite:PIPA:40]] Once it tells the controller about your application, the controller must take part unless it has a special reason. [[cite:PIPA:43]] The committee draws up a proposal within 60 days, which it can extend. [[cite:PIPA:44]] A party that doesn't answer within 15 days of receiving the proposal is treated as having accepted it, and an accepted settlement has the same force as a court settlement. [[cite:PIPA:47]]</li>
+<li><b>Claim damages.</b> If a breach of the Act causes you loss, you can claim compensation, and the controller has to prove it wasn't at fault. [[cite:PIPA:39]] If your data was leaked through its fault, you can instead claim an amount of up to ₩3 million, which the court sets, without proving the exact loss; here too the controller has to prove it wasn't at fault. [[cite:PIPA:39-2]]</li>
+</ul>
+<p class="fine">An amendment to the Act takes effect on 9 March 2027. It adds rules on using personal data to develop AI and doesn't change any of the rules described on this page. We compared the promulgated text with the version now in force.</p>
+"""
+
 PAGES = [
     dict(path="index.html", kind="home", title="Korea Fine Print: everyday Korean law in plain English",
          h1="Korea Fine Print", h1short="Home",
@@ -920,12 +1004,17 @@ PAGES = [
     dict(path="guides/online-refunds.html", kind="guide", title="Returning online purchases in Korea: the 7-day rule | Korea Fine Print",
          h1="Returning things you bought online in Korea", h1short="Returning online purchases",
          desc="Korea's e-commerce law gives you 7 days to cancel online purchases, 3 months if the item isn't as advertised, and a refund within 3 business days. Exceptions and shipping costs.",
-         body=REFUND, related=["guides/door-to-door-sales.html", "guides/rental-deposit.html", "guides/minimum-wage.html"]),
+         body=REFUND, related=["guides/door-to-door-sales.html", "guides/personal-data-rights.html", "guides/rental-deposit.html", "guides/minimum-wage.html"]),
     dict(path="guides/door-to-door-sales.html", kind="guide", title="Cancelling door-to-door and phone sales in Korea: the 14-day rule | Korea Fine Print",
          h1="Cancelling door-to-door and phone sales in Korea", h1short="Cancelling door-to-door and phone sales",
          desc="Korea's Door-to-Door Sales Act gives 14 days to cancel doorstep and telephone sales, with the seller paying return costs and refunding within 3 business days. Plus ending month-to-month contracts at any time.",
          body=DOORSTEP, checked="2026-12-21", published="2026-12-21",
-         related=["guides/online-refunds.html", "guides/rental-deposit.html", "guides/commercial-lease.html"]),
+         related=["guides/online-refunds.html", "guides/personal-data-rights.html", "guides/rental-deposit.html", "guides/commercial-lease.html"]),
+    dict(path="guides/personal-data-rights.html", kind="guide", title="Your personal data in Korea: seeing, correcting and deleting it (PIPA) | Korea Fine Print",
+         h1="Seeing, correcting and deleting your personal data in Korea", h1short="Seeing and deleting your personal data",
+         desc="Under Korea's Personal Information Protection Act, companies must let you see your data within 10 days, correct or delete it, and stop using it on request. Exceptions, fees, fines and how to complain.",
+         body=PRIVACY, checked="2026-12-22", published="2026-12-22",
+         related=["guides/door-to-door-sales.html", "guides/online-refunds.html", "guides/employment-contract.html"]),
     dict(path="tools/severance-calculator.html", kind="tool", title="Korea severance pay calculator (퇴직금 계산기) | Korea Fine Print",
          h1="Severance pay calculator", h1short="Severance pay calculator",
          desc="Estimate Korean severance pay from your start date, last day and the last 3 months' pay. Uses the legal formula: average daily wage × 30 × years of service.",

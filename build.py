@@ -31,6 +31,8 @@ LAWS = {
     "DSA": ("방문판매 등에 관한 법률", "Act on Door-to-Door Sales"),
     "DSA-D": ("방문판매 등에 관한 법률 시행령", "Door-to-Door Sales Decree"),
     "DSA-R": ("방문판매 등에 관한 법률 시행규칙", "Door-to-Door Sales Enforcement Rule"),
+    "PIPA": ("개인정보 보호법", "Personal Information Protection Act"),
+    "PIPA-D": ("개인정보 보호법 시행령", "Personal Information Protection Decree"),
 }
 
 
