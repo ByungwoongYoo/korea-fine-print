@@ -33,6 +33,8 @@ LAWS = {
     "DSA-R": ("방문판매 등에 관한 법률 시행규칙", "Door-to-Door Sales Enforcement Rule"),
     "PIPA": ("개인정보 보호법", "Personal Information Protection Act"),
     "PIPA-D": ("개인정보 보호법 시행령", "Personal Information Protection Decree"),
+    "ISA": ("할부거래에 관한 법률", "Installment Transactions Act"),
+    "ISA-D": ("할부거래에 관한 법률 시행령", "Installment Transactions Decree"),
 }
 
 

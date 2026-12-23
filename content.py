@@ -7,7 +7,7 @@ HOME = """
 <section class="wrap hero">
   <div>
     <h1>Korea's everyday rules, read from <em>the law itself</em>.</h1>
-    <p>Deposits, shop leases, contracts, wages, unpaid pay, severance, annual leave, dismissal, refunds, doorstep sales and your personal data, explained in plain English for people living and working in Korea. Every rule links to the article it comes from, and every number is checked against the official text.</p>
+    <p>Deposits, shop leases, contracts, wages, unpaid pay, severance, annual leave, dismissal, refunds, doorstep sales, installment purchases and your personal data, explained in plain English for people living and working in Korea. Every rule links to the article it comes from, and every number is checked against the official text.</p>
   </div>
   <div class="doc" aria-hidden="true">
     <div class="l t"></div><div class="l"></div><div class="l" style="width:88%"></div>
@@ -33,6 +33,7 @@ HOME = """
     <a class="card" href="guides/unpaid-wages.html"><span class="kind">Work</span><h3>Unpaid wages: reporting and getting paid</h3><p>Pay is due monthly and within 14 days of leaving, 20% interest if late, and how to file a petition.</p></a>
     <a class="card" href="guides/commercial-lease.html"><span class="kind">Business</span><h3>Renting a shop or office</h3><p>Fixed date at the tax office, renewal for up to 10 years, the 5% cap and key money.</p></a>
     <a class="card" href="guides/online-refunds.html"><span class="kind">Shopping</span><h3>Returning things you bought online</h3><p>The 7-day rule, the exceptions, who pays shipping and when the refund is due.</p></a>
+    <a class="card" href="guides/installment-purchases.html"><span class="kind">Shopping</span><h3>Buying on installments</h3><p>7 days to cancel, card installments included, and when you can stop paying the installments.</p></a>
     <a class="card" href="guides/door-to-door-sales.html"><span class="kind">Shopping</span><h3>Cancelling door-to-door and phone sales</h3><p>14 days to cancel, the seller pays the return, and ending month-to-month contracts at any time.</p></a>
     <a class="card" href="guides/personal-data-rights.html"><span class="kind">Privacy</span><h3>Seeing and deleting your personal data</h3><p>A reply within 10 days, correction, deletion and stopping its use, and what to do when a company ignores you.</p></a>
   </div>
@@ -959,10 +960,105 @@ PRIVACY = """
 <p class="fine">An amendment to the Act takes effect on 9 March 2027. It adds rules on using personal data to develop AI and doesn't change any of the rules described on this page. We compared the promulgated text with the version now in force.</p>
 """
 
+INSTALL = """
+<div class="answer"><h2>Short answer</h2><ul>
+<li>If you pay for something in <b>3 or more installments over 2 months or more</b> and get it before you have paid in full, Korea's Installment Transactions Act protects you. That covers paying the shop in installments and paying by card in installments.</li>
+<li>You can cancel within <b>7 days</b> of receiving the written contract, or of delivery if the goods came later, by sending a written notice. For card installments, send it to the card company too. Some purchases can't be cancelled, including card installments under ₩200,000.</li>
+<li>The shop pays the cost of the return, can't charge a penalty, and must refund within <b>3 business days</b> of getting the goods back (for a service, of getting your notice), with 15% yearly interest if it is late.</li>
+<li>If the goods don't arrive by the agreed date or the shop doesn't fix a defect, you can <b>stop paying</b> the installments. With a card, this needs an installment price of ₩200,000 or more, and you must tell the card company first.</li>
+</ul></div>
+
+<h2>Which purchases these rules cover</h2>
+<p>The Installment Transactions Act (<span class="ko">할부거래에 관한 법률</span>) covers an installment contract (<span class="ko">할부계약</span>), whatever it is called: you pay for goods or services in at least 3 payments spread over at least 2 months, and you receive them before you have paid in full. [[cite:ISA:2]] There are two kinds:</p>
+<ul>
+<li><b>Direct installments</b> (<span class="ko">직접할부</span>): you pay the seller itself in installments. [[cite:ISA:2]]</li>
+<li><b>Indirect installments</b> (<span class="ko">간접할부</span>): a credit provider, such as a card company, pays the seller, and you repay the credit provider in installments. Paying by credit card in 3 or more monthly installments is the usual example. [[cite:ISA:2]]</li>
+</ul>
+<p>The rules protect consumers. They don't cover a business buying for its trade, unless it is in practice in the same position as a consumer and buys on the same terms. [[cite:ISA:3]] [[cite:ISA-D:2]] They also don't cover farm, fish, livestock, forest and mining produce that hasn't gone through manufacturing, medicines, insurance, securities and bills, or real estate. [[cite:ISA:3]] [[cite:ISA-D:4]] Plans where you pay first and are served later, such as funeral or wedding services, follow a separate part of the Act and aren't explained here. [[cite:ISA:2]]</p>
+<p>Where another law gives you better protection, that law applies. [[cite:ISA:4]] If you bought on installments from a door-to-door or phone seller, for example, check the 14-day cancellation period in the <a href="../guides/door-to-door-sales.html">door-to-door sales guide</a> as well. [[cite:DSA:8]]</p>
+
+<h2>What the seller must tell you and give you</h2>
+<p>Before you sign, the seller must show you: [[cite:ISA:5]]</p>
+<ul>
+<li>what you are buying;</li>
+<li>the cash price, meaning what you would pay in full on delivery without installments;</li>
+<li>the installment price, meaning the deposit plus all installments added up;</li>
+<li>the amount, number and due dates of the installments;</li>
+<li>the real annual rate of the installment fee (<span class="ko">할부수수료의 실제연간요율</span>);</li>
+<li>any deposit, and the rate used for late-payment charges.</li>
+</ul>
+<p>For card installments at a card merchant, the seller may leave out the installment price, the amount, number and dates of the installments, the deposit and the late-payment rate. [[cite:ISA:5]] The real annual rate of the installment fee can't exceed <b>20% a year</b>. [[cite:ISA:7]] [[cite:ISA-D:5]]</p>
+<p>The contract must be in writing, which can be electronic, and the seller must give you a copy. [[cite:ISA:6]] It has to include, among other things, the names and addresses of the seller, you and any credit provider, when you will receive the goods, who owns the goods until you finish paying, how to cancel, and your right to refuse payment explained below. For card installments, the seller can send the contract by fax or electronically if you agree, and must prove what it said and that it arrived if there is a dispute. [[cite:ISA:6]] The credit provider must also give you a written statement of the installment terms, the fee rate, how to cancel, the late-payment rate, when you can be asked to pay everything at once and your right to refuse payment. [[cite:ISA:6]] If the contract is missing required terms or is unclear, it can't be read against you unless you and the seller agreed otherwise. [[cite:ISA:6]]</p>
+
+<h2>Your 7 days to cancel</h2>
+<p>You can withdraw your order (<span class="ko">청약철회</span>) within 7 days. When the 7 days start depends on what happened: [[cite:ISA:8]]</p>
+<table class="stack">
+<thead><tr><th>Situation</th><th>The 7 days run from</th></tr></thead>
+<tbody>
+<tr><td data-l="Situation">You got the contract, and the goods came at the same time or earlier</td><td data-l="From">The day you got the contract</td></tr>
+<tr><td data-l="Situation">The goods or service came after the contract</td><td data-l="From">The day you received them</td></tr>
+<tr><td data-l="Situation">No contract, a contract without the seller's address, or the seller moved so you couldn't cancel in time</td><td data-l="From">The day you knew, or could have known, the seller's address</td></tr>
+<tr><td data-l="Situation">The contract didn't mention your right to cancel</td><td data-l="From">The day you knew, or could have known, you could cancel</td></tr>
+<tr><td data-l="Situation">The seller got in the way of your cancelling</td><td data-l="From">The day that stopped</td></tr>
+</tbody></table>
+<p>If you agreed a longer period with the seller, you get the longer period. [[cite:ISA:8]] You cancel by sending the seller a written notice within the period, and the cancellation takes effect on the day you send it. [[cite:ISA:8]] If there is a dispute about when you got the contract or the goods, or whether an exception below applies, the seller has to prove it. [[cite:ISA:8]]</p>
+
+<h3>Card installments: tell the card company too</h3>
+<p>If you paid by card or another credit provider, also send the credit provider a written cancellation within the same 7 days. [[cite:ISA:9]] If you don't, you can't refuse its installment bills, unless it paid the seller within the 7 days or the seller has asked it to stop or cancel the bills. [[cite:ISA:9]]</p>
+
+<h3>When you can't cancel</h3>
+<p>You can't cancel if: [[cite:ISA:8]]</p>
+<ul>
+<li>the goods were lost or damaged through your fault (opening the packaging to check what is inside doesn't count);</li>
+<li>you used a car, boat, aircraft, rail vehicle or construction machine, or had an air conditioner, boiler or refrigeration unit installed; [[cite:ISA-D:6]]</li>
+<li>time has passed and the goods lost so much value they can't be resold;</li>
+<li>you opened the packaging of something that can be copied;</li>
+<li>the installment price is under ₩100,000, or under ₩200,000 when you pay by credit card; [[cite:ISA-D:6]]</li>
+<li>the goods were made to your individual order. [[cite:ISA-D:6]]</li>
+</ul>
+<p>The seller has to mark the second, third and fourth limits clearly on the packaging or somewhere easy to see, or offer a trial product. If it doesn't, or if it agrees to the cancellation, those three limits don't apply and you can still cancel. [[cite:ISA:8]]</p>
+
+<h2>What happens when you cancel</h2>
+<ul>
+<li>You give back what you received. [[cite:ISA:10]]</li>
+<li>The seller pays the cost of the return, and can't charge you a penalty or damages for cancelling. [[cite:ISA:10]]</li>
+<li>The seller must refund your deposit and any installments within 3 business days: of getting the goods back, or for a service, of receiving your cancellation notice. [[cite:ISA:10]] If it is late, it owes interest at 15% a year for the delay. [[cite:ISA:10]] [[cite:ISA-D:7]]</li>
+<li>For card installments, the seller must ask the card company without delay to stop or cancel the bills, and the card company must act without delay and refund any installments you already paid. Whichever of them causes a delay owes you the late interest. [[cite:ISA:10]]</li>
+<li>If the goods were partly used or consumed, the seller can charge only limited costs: the cost of consumable parts that can't be resold or whose resale price has dropped sharply, or of the units you used up from a set of separable items. [[cite:ISA:10]] [[cite:ISA-D:8]]</li>
+<li>While a dispute about the cancellation lasts, the seller and the card company may not treat you as a defaulter or otherwise penalize you for refusing to pay. [[cite:ISA:10]]</li>
+</ul>
+<p>The seller and the card company have to keep handling cancellations even while their business is closed or suspended. [[cite:ISA:17]]</p>
+
+<h2>Refusing to pay when the seller lets you down</h2>
+<p>You can refuse to pay the seller further installments (<span class="ko">항변권</span>) if: [[cite:ISA:16]]</p>
+<ul>
+<li>the contract was never validly made, or is void;</li>
+<li>the contract was cancelled, rescinded or terminated;</li>
+<li>all or part of the goods weren't delivered by the date in the contract;</li>
+<li>the seller doesn't meet its duty to fix or answer for defects;</li>
+<li>the seller fails in some other way so the purpose of the contract can't be achieved;</li>
+<li>you lawfully withdrew under another law.</li>
+</ul>
+<p>With card or other indirect installments, you can refuse the credit provider's bills for these reasons only if the installment price is at least <b>₩100,000</b>, or <b>₩200,000</b> with a credit card. You must first tell the credit provider you are refusing. [[cite:ISA:16]] [[cite:ISA-D:11]] You can then hold back what you still owe on that purchase at that point. [[cite:ISA:16]]</p>
+<p>A refusal sent in writing takes effect on the day you send it. [[cite:ISA:16]] If you refused in writing and the seller thinks your reason doesn't count, it must tell you so in writing within <b>5 business days</b> of getting your refusal; for a credit provider the limit is <b>7 business days</b>. If they don't reply in time, your refusal is treated as accepted. [[cite:ISA:16]] While the dispute lasts, they may not treat you as a defaulter. [[cite:ISA:16]]</p>
+
+<h2>If you fall behind, or want to pay early</h2>
+<ul>
+<li><b>Paying early.</b> You can pay off the rest at any time. You then pay the remaining installments minus the installment fee for the remaining period, worked out by the day. [[cite:ISA:14]] [[cite:ISA:13]]</li>
+<li><b>Being asked to pay everything at once.</b> The seller or card company can demand the whole balance only if you miss 2 or more installments in a row and the unpaid amount is over 10% of the installment price, [[cite:ISA:13]] or if you emigrate abroad to work, or because of marriage to a foreign national or family ties. [[cite:ISA:13]] [[cite:ISA-D:10]] Even then, the fee for the remaining period comes off. [[cite:ISA:13]]</li>
+<li><b>Before the seller ends the contract.</b> For unpaid installments, the seller must first give you at least <b>14 days</b> in writing to pay. [[cite:ISA:11]] If it keeps ownership of the goods until you finish paying, it can't take them back without ending the contract. [[cite:ISA:11]]</li>
+<li><b>Caps on what they can claim.</b> For late payment, they can claim only late-payment interest on the overdue installments at the rate agreed in the contract, within the legal cap on interest. [[cite:ISA:12]] [[cite:ISA-D:9]] If the seller ends the contract, what it can claim is capped too: for returned goods, normal rental value plus normal contract costs, or the installment price minus the goods' value on return if that is larger. For goods not returned, it is the installment price, or for a service already provided, its value or the benefit you got from it. Before delivery, it is the normal costs of making and carrying out the contract. In each case, late-payment interest can be added. [[cite:ISA:12]] A penalty clause can't get around these caps. [[cite:ISA:12]]</li>
+<li><b>Time limit.</b> A claim for installment payments lapses if it isn't enforced for 3 years. [[cite:ISA:15]]</li>
+</ul>
+
+<h2>If the seller won't cooperate</h2>
+<p>Cancel or refuse in writing and keep proof of the date you sent it, because both take effect on the day of sending. [[cite:ISA:8]] [[cite:ISA:16]] With card installments, send your notice to the card company as well as the seller, within the 7 days. [[cite:ISA:9]] For purchases made online, the <a href="../guides/online-refunds.html">online refunds guide</a> explains the 7-day rule under the e-commerce law, which applies where it is better for you. [[cite:ISA:4]]</p>
+"""
+
 PAGES = [
     dict(path="index.html", kind="home", title="Korea Fine Print: everyday Korean law in plain English",
          h1="Korea Fine Print", h1short="Home",
-         desc="Plain-English guides and calculators for living and working in Korea: rental deposits, employment contracts, minimum wage, severance pay, annual leave, dismissal, online refunds and doorstep sales, each linked to the official law.",
+         desc="Plain-English guides and calculators for living and working in Korea: rental deposits, employment contracts, minimum wage, severance pay, annual leave, dismissal, online refunds, doorstep sales and installment purchases, each linked to the official law.",
          body=HOME),
     dict(path="guides/rental-deposit.html", kind="guide", title="Getting your rental deposit back in Korea (jeonse and wolse) | Korea Fine Print",
          h1="Getting your rental deposit back in Korea", h1short="Getting your rental deposit back",
@@ -1004,12 +1100,17 @@ PAGES = [
     dict(path="guides/online-refunds.html", kind="guide", title="Returning online purchases in Korea: the 7-day rule | Korea Fine Print",
          h1="Returning things you bought online in Korea", h1short="Returning online purchases",
          desc="Korea's e-commerce law gives you 7 days to cancel online purchases, 3 months if the item isn't as advertised, and a refund within 3 business days. Exceptions and shipping costs.",
-         body=REFUND, related=["guides/door-to-door-sales.html", "guides/personal-data-rights.html", "guides/rental-deposit.html", "guides/minimum-wage.html"]),
+         body=REFUND, related=["guides/door-to-door-sales.html", "guides/installment-purchases.html", "guides/personal-data-rights.html", "guides/rental-deposit.html", "guides/minimum-wage.html"]),
     dict(path="guides/door-to-door-sales.html", kind="guide", title="Cancelling door-to-door and phone sales in Korea: the 14-day rule | Korea Fine Print",
          h1="Cancelling door-to-door and phone sales in Korea", h1short="Cancelling door-to-door and phone sales",
          desc="Korea's Door-to-Door Sales Act gives 14 days to cancel doorstep and telephone sales, with the seller paying return costs and refunding within 3 business days. Plus ending month-to-month contracts at any time.",
          body=DOORSTEP, checked="2026-12-21", published="2026-12-21",
-         related=["guides/online-refunds.html", "guides/personal-data-rights.html", "guides/rental-deposit.html", "guides/commercial-lease.html"]),
+         related=["guides/online-refunds.html", "guides/installment-purchases.html", "guides/personal-data-rights.html", "guides/rental-deposit.html", "guides/commercial-lease.html"]),
+    dict(path="guides/installment-purchases.html", kind="guide", title="Buying on installments in Korea: 7 days to cancel and refusing to pay | Korea Fine Print",
+         h1="Buying on installments in Korea: cancelling and refusing to pay", h1short="Buying on installments",
+         desc="Korea's Installment Transactions Act gives 7 days to cancel installment purchases, card installments included, a refund within 3 business days, and the right to stop paying when goods don't arrive or defects aren't fixed.",
+         body=INSTALL, checked="2026-12-23", published="2026-12-23",
+         related=["guides/door-to-door-sales.html", "guides/online-refunds.html", "guides/personal-data-rights.html"]),
     dict(path="guides/personal-data-rights.html", kind="guide", title="Your personal data in Korea: seeing, correcting and deleting it (PIPA) | Korea Fine Print",
          h1="Seeing, correcting and deleting your personal data in Korea", h1short="Seeing and deleting your personal data",
          desc="Under Korea's Personal Information Protection Act, companies must let you see your data within 10 days, correct or delete it, and stop using it on request. Exceptions, fees, fines and how to complain.",
