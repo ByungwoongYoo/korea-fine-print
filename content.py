@@ -7,7 +7,7 @@ HOME = """
 <section class="wrap hero">
   <div>
     <h1>Korea's everyday rules, read from <em>the law itself</em>.</h1>
-    <p>Deposits, shop leases, contracts, wages, unpaid pay, severance, annual leave, dismissal, refunds, doorstep sales, installment purchases and your personal data, explained in plain English for people living and working in Korea. Every rule links to the article it comes from, and every number is checked against the official text.</p>
+    <p>Deposits, shop leases, contracts, wages, unpaid pay, severance, annual leave, dismissal, workplace harassment, refunds, doorstep sales, installment purchases and your personal data, explained in plain English for people living and working in Korea. Every rule links to the article it comes from, and every number is checked against the official text.</p>
   </div>
   <div class="doc" aria-hidden="true">
     <div class="l t"></div><div class="l"></div><div class="l" style="width:88%"></div>
@@ -31,6 +31,7 @@ HOME = """
     <a class="card" href="guides/dismissal-notice.html"><span class="kind">Work</span><h3>Being dismissed: notice and your rights</h3><p>30 days' notice or 30 days' pay, the reason in writing, and 3 months to challenge it.</p></a>
     <a class="card" href="guides/employment-contract.html"><span class="kind">Work</span><h3>Your employment contract</h3><p>What must be in writing, extra terms for fixed-term and part-time work, and clauses the law bans.</p></a>
     <a class="card" href="guides/unpaid-wages.html"><span class="kind">Work</span><h3>Unpaid wages: reporting and getting paid</h3><p>Pay is due monthly and within 14 days of leaving, 20% interest if late, and how to file a petition.</p></a>
+    <a class="card" href="guides/workplace-harassment.html"><span class="kind">Work</span><h3>Workplace harassment</h3><p>What counts, reporting it, the employer's duty to investigate and protection from retaliation.</p></a>
     <a class="card" href="guides/commercial-lease.html"><span class="kind">Business</span><h3>Renting a shop or office</h3><p>Fixed date at the tax office, renewal for up to 10 years, the 5% cap and key money.</p></a>
     <a class="card" href="guides/online-refunds.html"><span class="kind">Shopping</span><h3>Returning things you bought online</h3><p>The 7-day rule, the exceptions, who pays shipping and when the refund is due.</p></a>
     <a class="card" href="guides/installment-purchases.html"><span class="kind">Shopping</span><h3>Buying on installments</h3><p>7 days to cancel, card installments included, and when you can stop paying the installments.</p></a>
@@ -1055,10 +1056,66 @@ INSTALL = """
 <p>Cancel or refuse in writing and keep proof of the date you sent it, because both take effect on the day of sending. [[cite:ISA:8]] [[cite:ISA:16]] With card installments, send your notice to the card company as well as the seller, within the 7 days. [[cite:ISA:9]] For purchases made online, the <a href="../guides/online-refunds.html">online refunds guide</a> explains the 7-day rule under the e-commerce law, which applies where it is better for you. [[cite:ISA:4]]</p>
 """
 
+HARASS = """
+<div class="answer"><h2>Short answer</h2><ul>
+<li>Korean law bans <b>workplace harassment</b> (<span class="ko">직장 내 괴롭힘</span>) by employers and by co-workers.</li>
+<li>Anyone who knows about it can report it to the employer. The employer must then investigate <b>without delay</b> and objectively.</li>
+<li>If harassment is confirmed, you can ask to change workplace, be reassigned or take paid leave, and the employer must act against the person who did it.</li>
+<li>Dismissing or punishing you for reporting is a crime: up to <b>3 years</b> in prison or a fine of up to <b>₩30,000,000</b>.</li>
+<li>A mental illness caused by workplace harassment can count as a work-related illness under industrial accident insurance.</li>
+</ul></div>
+
+<h2>Who these rules cover</h2>
+<p>The Labor Standards Act applies in full to workplaces that regularly employ 5 or more people. It doesn't cover businesses that employ only relatives living with the owner, or domestic workers. [[cite:LSA:11]] At workplaces with 4 or fewer, only the parts listed in Annex&nbsp;1 of the decree apply, so check that list before relying on the rules below. [[cite:LSA-D:7]]</p>
+<p>Employers may not discriminate in working conditions on the basis of nationality. [[cite:LSA:6]]</p>
+
+<h2>What counts as workplace harassment</h2>
+<p>The Act defines it as an employer or a worker using an advantage in position or relationship at work, going beyond what the job reasonably requires, to cause another worker physical or mental suffering or to make their working environment worse. [[cite:LSA:76-2]]</p>
+<p>That gives three things to look at:</p>
+<ul>
+<li><b>an advantage</b>: of rank, or of a relationship at work;</li>
+<li><b>beyond the job</b>: the conduct goes past the appropriate scope of the work;</li>
+<li><b>harm</b>: physical or mental suffering, or a worse working environment.</li>
+</ul>
+<p>Sexual harassment at work is covered by a separate law, the Equal Employment Opportunity Act, which bans it and sets its own reporting and investigation duties. [[cite:EEOA:12]] [[cite:EEOA:14]]</p>
+
+<h2>Reporting it to your employer</h2>
+<p>Anyone who learns that workplace harassment has happened can report it to the employer. You don't have to be the person harassed. [[cite:LSA:76-3]]</p>
+<p>Once the employer receives a report, or finds out some other way, it must investigate the facts without delay and objectively, with the people involved. [[cite:LSA:76-3]]</p>
+<p>Workplaces with 10 or more regular employees must have work rules (<span class="ko">취업규칙</span>), and those rules must cover preventing workplace harassment and what happens when it occurs. [[cite:LSA:93]] Ask to see them: they set out how your workplace handles a report.</p>
+
+<h2>What your employer must do</h2>
+<h3>During the investigation</h3>
+<p>Where needed, the employer must protect the worker who was harmed, or who says they were, for example by changing their place of work or ordering paid leave. It may not take a measure against that worker's wishes. [[cite:LSA:76-3]]</p>
+<h3>If harassment is confirmed</h3>
+<ul>
+<li>If you ask, the employer must take suitable steps for you, such as a change of workplace, reassignment or paid leave. [[cite:LSA:76-3]]</li>
+<li>Without delay, it must take the necessary action against the person who harassed you, such as discipline or a change of workplace. Before it disciplines them, it must hear your view. [[cite:LSA:76-3]]</li>
+</ul>
+<h3>Keeping it confidential</h3>
+<p>People who investigated, received the report on the investigation, or took part in it may not reveal secrets they learned against the wishes of the worker who was harmed. Reporting to the employer, and giving information that a public body asks for, are allowed. [[cite:LSA:76-3]]</p>
+
+<h2>Protection from retaliation</h2>
+<p>The employer may not dismiss, or otherwise treat unfavorably, a worker who reported harassment or the worker who was harmed. [[cite:LSA:76-3]] Breaking this rule is punishable by up to 3 years in prison or a fine of up to ₩30,000,000. [[cite:LSA:109]]</p>
+<p>You can also tell the Ministry of Employment and Labor, or a labor inspector, when your employer breaks the Act. Your employer may not dismiss you or treat you unfavorably for doing so. [[cite:LSA:104]]</p>
+<p>For advice, the ministry's customer center is on <b>1350</b> (weekdays 9:00 to 18:00; call charges apply). The ministry also publishes a manual on judging, preventing and responding to workplace harassment: <a href="https://www.easylaw.go.kr/CSA/template/hwp/csm/1658/3-3-1-8/parsed/content.view.html" target="_blank" rel="noopener">Easy Law (easylaw.go.kr), dealing with workplace harassment</a>.</p>
+
+<h2>Fines for employers</h2>
+<ul>
+<li>If the employer itself harasses a worker, it can be fined up to ₩10,000,000. The same applies when the harasser is the employer's spouse, or a relative up to the fourth degree by blood or marriage, who works in the business. [[cite:LSA:116]] [[cite:LSA-D:59-3]]</li>
+<li>Failing to investigate, failing to take the steps you ask for once harassment is confirmed, failing to act against the harasser, or breaking confidentiality can each bring a fine of up to ₩5,000,000. [[cite:LSA:116]]</li>
+</ul>
+<p>The Minister of Employment and Labor imposes these fines. [[cite:LSA:116]]</p>
+
+<h2>If it made you ill</h2>
+<p>Industrial accident insurance treats an illness as work-related if it was caused by work-related mental stress from workplace harassment, or from abuse by customers. This doesn't apply if there is no substantial causal link between the work and the illness. [[cite:IACIA:37]]</p>
+<p>Benefits include medical care and pay for time off work. [[cite:IACIA:36]] You apply for medical care to the Korea Workers' Compensation and Welfare Service (<span class="ko">근로복지공단</span>), with papers on your workplace, how it happened and a medical opinion. [[cite:IACIA:41]] [[cite:IACIA:10]] The right to most benefits expires if not used for 3 years. [[cite:IACIA:112]]</p>
+"""
+
 PAGES = [
     dict(path="index.html", kind="home", title="Korea Fine Print: everyday Korean law in plain English",
          h1="Korea Fine Print", h1short="Home",
-         desc="Plain-English guides and calculators for living and working in Korea: rental deposits, employment contracts, minimum wage, severance pay, annual leave, dismissal, online refunds, doorstep sales and installment purchases, each linked to the official law.",
+         desc="Plain-English guides and calculators for living and working in Korea: rental deposits, employment contracts, minimum wage, severance pay, annual leave, dismissal, workplace harassment, online refunds, doorstep sales and installment purchases, each linked to the official law.",
          body=HOME),
     dict(path="guides/rental-deposit.html", kind="guide", title="Getting your rental deposit back in Korea (jeonse and wolse) | Korea Fine Print",
          h1="Getting your rental deposit back in Korea", h1short="Getting your rental deposit back",
@@ -1081,17 +1138,22 @@ PAGES = [
          h1="Being dismissed in Korea: notice, the written letter and your rights", h1short="Being dismissed: notice and your rights",
          desc="Korean employers must give 30 days' notice of dismissal or 30 days' ordinary wages, and state the reason and date in writing. Exceptions, and 3 months to challenge it.",
          body=DISMISSAL, checked="2026-12-15", published="2026-12-15",
-         related=["guides/severance-pay.html", "guides/unpaid-wages.html", "tools/severance-calculator.html", "guides/employment-contract.html", "guides/annual-leave.html"]),
+         related=["guides/severance-pay.html", "guides/unpaid-wages.html", "guides/workplace-harassment.html", "tools/severance-calculator.html", "guides/employment-contract.html"]),
     dict(path="guides/employment-contract.html", kind="guide", title="Employment contracts in Korea: what your employer must put in writing | Korea Fine Print",
          h1="Your employment contract in Korea: what must be in writing", h1short="Your employment contract",
          desc="Korean employers must give you pay, hours, paid days off and annual leave in writing. Extra written terms for fixed-term and part-time work, and clauses the law bans.",
          body=CONTRACT, checked="2026-12-17", published="2026-12-17",
-         related=["guides/minimum-wage.html", "guides/annual-leave.html", "guides/dismissal-notice.html"]),
+         related=["guides/minimum-wage.html", "guides/annual-leave.html", "guides/dismissal-notice.html", "guides/workplace-harassment.html"]),
     dict(path="guides/unpaid-wages.html", kind="guide", title="Unpaid wages in Korea: interest, reporting to the labor office and state payment | Korea Fine Print",
          h1="Unpaid wages in Korea: how to report them and get paid", h1short="Unpaid wages: reporting and getting paid",
          desc="Korean wages are due monthly and within 14 days of leaving, with 20% yearly interest if late. How to file a petition with the labor ministry, and when the state pays instead.",
          body=UNPAID, checked="2026-12-19", published="2026-12-19",
-         related=["guides/severance-pay.html", "guides/dismissal-notice.html", "guides/employment-contract.html", "tools/overtime-pay.html"]),
+         related=["guides/severance-pay.html", "guides/dismissal-notice.html", "guides/workplace-harassment.html", "guides/employment-contract.html", "tools/overtime-pay.html"]),
+    dict(path="guides/workplace-harassment.html", kind="guide", title="Workplace harassment in Korea: what counts, reporting it and your protection | Korea Fine Print",
+         h1="Workplace harassment in Korea: reporting it and your protection", h1short="Workplace harassment",
+         desc="Korea's Labor Standards Act bans workplace harassment. What counts, the employer's duty to investigate without delay, protection from retaliation, fines, and industrial accident cover for illness it causes.",
+         body=HARASS, checked="2026-12-25", published="2026-12-25",
+         related=["guides/dismissal-notice.html", "guides/unpaid-wages.html", "guides/employment-contract.html"]),
     dict(path="guides/commercial-lease.html", kind="guide", title="Renting a shop or office in Korea: deposit, renewal, 5% cap and key money | Korea Fine Print",
          h1="Renting a shop or office in Korea", h1short="Renting a shop or office",
          desc="How the Commercial Building Lease Protection Act protects business tenants in Korea: deposit thresholds, fixed date, renewal for up to 10 years, the 5% cap, key money and getting the deposit back.",
