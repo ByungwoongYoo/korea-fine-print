@@ -10,6 +10,7 @@ from content import PAGES, CHECKED
 
 BASE = "https://byungwoongyoo.github.io/korea-fine-print"
 OUT = pathlib.Path(__file__).parent / "docs"
+GSC_FILE = "google3022b68cdad9128c.html"
 
 LAWS = {
     "HLPA": ("주택임대차보호법", "Housing Lease Protection Act"),
@@ -143,6 +144,8 @@ def main():
     (OUT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n', encoding="utf-8")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n", encoding="utf-8")
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
+    # Google Search Console ownership file. Keep it: deleting it drops the verified status.
+    (OUT / GSC_FILE).write_text(f"google-site-verification: {GSC_FILE}", encoding="utf-8")
     print(len(PAGES), "pages built")
 
 
