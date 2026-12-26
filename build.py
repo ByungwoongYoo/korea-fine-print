@@ -37,6 +37,9 @@ LAWS = {
     "ISA": ("할부거래에 관한 법률", "Installment Transactions Act"),
     "ISA-D": ("할부거래에 관한 법률 시행령", "Installment Transactions Decree"),
     "IACIA": ("산업재해보상보험법", "Industrial Accident Compensation Insurance Act"),
+    "FWA": ("외국인근로자의 고용 등에 관한 법률", "Foreign Workers Act"),
+    "FWA-D": ("외국인근로자의 고용 등에 관한 법률 시행령", "Foreign Workers Decree"),
+    "FWA-R": ("외국인근로자의 고용 등에 관한 법률 시행규칙", "Foreign Workers Rule"),
     "EEOA": ("남녀고용평등과 일ㆍ가정 양립 지원에 관한 법률", "Equal Employment Opportunity Act"),
 }
 

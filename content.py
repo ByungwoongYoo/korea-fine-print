@@ -7,7 +7,7 @@ HOME = """
 <section class="wrap hero">
   <div>
     <h1>Korea's everyday rules, read from <em>the law itself</em>.</h1>
-    <p>Deposits, shop leases, contracts, wages, unpaid pay, severance, annual leave, dismissal, workplace harassment, refunds, doorstep sales, installment purchases and your personal data, explained in plain English for people living and working in Korea. Every rule links to the article it comes from, and every number is checked against the official text.</p>
+    <p>Deposits, shop leases, contracts, wages, unpaid pay, severance, annual leave, dismissal, workplace harassment, changing jobs on an E-9 visa, refunds, doorstep sales, installment purchases and your personal data, explained in plain English for people living and working in Korea. Every rule links to the article it comes from, and every number is checked against the official text.</p>
   </div>
   <div class="doc" aria-hidden="true">
     <div class="l t"></div><div class="l"></div><div class="l" style="width:88%"></div>
@@ -32,6 +32,7 @@ HOME = """
     <a class="card" href="guides/employment-contract.html"><span class="kind">Work</span><h3>Your employment contract</h3><p>What must be in writing, extra terms for fixed-term and part-time work, and clauses the law bans.</p></a>
     <a class="card" href="guides/unpaid-wages.html"><span class="kind">Work</span><h3>Unpaid wages: reporting and getting paid</h3><p>Pay is due monthly and within 14 days of leaving, 20% interest if late, and how to file a petition.</p></a>
     <a class="card" href="guides/workplace-harassment.html"><span class="kind">Work</span><h3>Workplace harassment</h3><p>What counts, reporting it, the employer's duty to investigate and protection from retaliation.</p></a>
+    <a class="card" href="guides/changing-workplace.html"><span class="kind">Work</span><h3>Changing workplace on an E-9 visa</h3><p>The reasons the law allows, 1 month to apply, 3 months to be placed, and how many changes you get.</p></a>
     <a class="card" href="guides/commercial-lease.html"><span class="kind">Business</span><h3>Renting a shop or office</h3><p>Fixed date at the tax office, renewal for up to 10 years, the 5% cap and key money.</p></a>
     <a class="card" href="guides/online-refunds.html"><span class="kind">Shopping</span><h3>Returning things you bought online</h3><p>The 7-day rule, the exceptions, who pays shipping and when the refund is due.</p></a>
     <a class="card" href="guides/installment-purchases.html"><span class="kind">Shopping</span><h3>Buying on installments</h3><p>7 days to cancel, card installments included, and when you can stop paying the installments.</p></a>
@@ -1112,6 +1113,60 @@ HARASS = """
 <p>Benefits include medical care and pay for time off work. [[cite:IACIA:36]] You apply for medical care to the Korea Workers' Compensation and Welfare Service (<span class="ko">근로복지공단</span>), with papers on your workplace, how it happened and a medical opinion. [[cite:IACIA:41]] [[cite:IACIA:10]] The right to most benefits expires if not used for 3 years. [[cite:IACIA:112]]</p>
 """
 
+WORKPLACE = """
+<div class="answer"><h2>Short answer</h2><ul>
+<li>If you work in Korea under the Employment Permit System, you can't simply quit and take another job. You apply to the public employment office to <b>change workplace</b> (<span class="ko">사업장 변경</span>), and only for reasons the law lists.</li>
+<li>The reasons are: your employer ends or won't renew your contract, the problem is <b>not your fault</b> (closure, broken working conditions, unfair treatment and similar), or an injury means you can't keep doing this job but could do another.</li>
+<li>Apply within <b>1 month</b> of your contract ending, and get immigration's permission for the new workplace within <b>3 months</b> of applying, or you must leave Korea.</li>
+<li>You can change up to <b>3 times</b> in your first 3 years and <b>2 times</b> in an extension. Changes that weren't your fault don't count.</li>
+</ul></div>
+
+<h2>Who these rules cover</h2>
+<p>These rules come from the Act on the Employment of Foreign Workers (<span class="ko">외국인근로자의 고용 등에 관한 법률</span>), the law behind the Employment Permit System. It doesn't cover foreigners on professional and some other visas, such as E‑1 to E‑7, E‑8 seasonal work, C‑4 short-term work and H‑1 working holiday. [[cite:FWA:2]] [[cite:FWA-D:2]] So in practice it is about workers on visas such as E‑9 (non-professional employment).</p>
+<p>The workplace-change rule doesn't apply to people hired under the Act's special scheme for H‑2 (visit and employment) visa holders. [[cite:FWA:25]] [[cite:FWA:12]] [[cite:FWA-D:19]]</p>
+<p>Your employer may not treat you unfairly because you are a foreign worker. [[cite:FWA:22]]</p>
+
+<h2>When you can change workplace</h2>
+<p>You can apply to change to another business or workplace when one of these happens: [[cite:FWA:25]]</p>
+<ol>
+<li><b>Your employer ends the contract.</b> The employer wants to end your contract during its term for a justifiable reason, or to refuse to renew it when it expires.</li>
+<li><b>It isn't your fault.</b> You can't reasonably keep working there for reasons that are not your responsibility, and the Minister of Employment and Labor has listed that situation in a public notice (<span class="ko">고시</span>). The Act's examples are a suspension of business, closure, cancellation of or a ban on the employer's permit to hire foreign workers, housing provided in breach of the rules, the employer breaking your working conditions, and unfair treatment.</li>
+<li><b>An injury.</b> Because of an injury or similar reason you are unfit to keep working at this workplace, but you could work at another one. [[cite:FWA-D:30]]</li>
+</ol>
+<p>The notice for the second reason sets out the specific situations, and the employment office checks whether yours fits. The office can ask you for documents that show the reason. [[cite:FWA-R:16]]</p>
+
+<h2>How to apply</h2>
+<ol>
+<li><b>Apply to the employment office.</b> Send the workplace change application form (<span class="ko">사업장 변경신청서</span>) to the public employment office for your workplace's area. [[cite:FWA-R:16]] The government's Easy Law site says this is the Employment Center (<span class="ko">고용센터</span>).</li>
+<li><b>Passport copy only if needed.</b> The office checks your alien registration through shared government records. You attach a copy of your passport only if that can't be checked, and you attach the registration certificate yourself if you don't agree to the check. [[cite:FWA-R:16]]</li>
+<li><b>The office decides within 15 days</b> of receiving the form. If it can't, it may extend this once, by up to 15 more days. [[cite:FWA-R:16]]</li>
+<li><b>Your new employer applies to hire you</b>, following the usual steps for hiring a foreign worker and signing a standard contract. [[cite:FWA:25]] [[cite:FWA:9]]</li>
+<li><b>Get immigration's permission.</b> Changing workplace needs the Minister of Justice's permission in advance (<span class="ko">근무처 변경허가</span>), and no one may employ you at the new workplace without it. [[cite:IA:21]] Easy Law says you can apply online through Hi Korea or at your immigration office, and that the immigration contact center is on 1345.</li>
+</ol>
+<p>Easy Law's page on this topic: <a href="https://www.easylaw.go.kr/CSA/template/hwp/csm/2042/3-2-1-1/parsed/content.view.html" target="_blank" rel="noopener">changing workplace on an E‑9 visa (easylaw.go.kr, in Korean)</a>.</p>
+
+<h2>The deadlines</h2>
+<ul>
+<li><b>1 month to apply.</b> If you don't apply to change workplace within 1 month of the day your contract with the employer ended, you must leave Korea. [[cite:FWA:25]]</li>
+<li><b>3 months to be placed.</b> If you don't get immigration's permission for a new workplace within 3 months of the day you applied, you must leave Korea. [[cite:FWA:25]]</li>
+<li><b>Paused for illness and pregnancy.</b> If you couldn't apply, or couldn't get the permission, because of a work injury, illness, pregnancy, childbirth or a similar reason, each period counts from the day that reason ended. [[cite:FWA:25]] To use this, send an application to extend the period (<span class="ko">사업장 변경 신청기간 연장신청서</span>) with papers that prove the reason. [[cite:FWA-R:16]]</li>
+</ul>
+<p>The employment office sends the names of workers who must leave to the immigration office. [[cite:FWA-D:30]]</p>
+
+<h2>How many times you can change</h2>
+<p>You can work for up to 3 years from the day you entered Korea. [[cite:FWA:18]] Your employer can ask for you to be re-employed before you leave, which extends your stay once, by less than 2 years. [[cite:FWA:18-2]]</p>
+<ul>
+<li>In the first 3 years: as a rule, no more than <b>3</b> changes.</li>
+<li>In the extension: no more than <b>2</b> changes.</li>
+<li>A change for a reason that wasn't your fault (reason 2 above) <b>doesn't count</b> toward these limits.</li>
+</ul>
+<p>[[cite:FWA:25]]</p>
+
+<h2>Changes and coming back to work again</h2>
+<p>After you leave Korea, you normally have to wait 6 months before working under this Act again. [[cite:FWA:18-3]] A faster route lets your employer bring you back after 1 month, once, if several conditions are met at the end of your extended stay. One of them is about changing workplace: you didn't change at all, or you changed only for certain reasons and under extra conditions, such as a contract of at least a year with the employer applying for you. Other conditions cover the type of business and a new contract of at least a year. [[cite:FWA:18-4]]</p>
+"""
+
+
 PAGES = [
     dict(path="index.html", kind="home", title="Korea Fine Print: everyday Korean law in plain English",
          h1="Korea Fine Print", h1short="Home",
@@ -1138,7 +1193,7 @@ PAGES = [
          h1="Being dismissed in Korea: notice, the written letter and your rights", h1short="Being dismissed: notice and your rights",
          desc="Korean employers must give 30 days' notice of dismissal or 30 days' ordinary wages, and state the reason and date in writing. Exceptions, and 3 months to challenge it.",
          body=DISMISSAL, checked="2026-12-15", published="2026-12-15",
-         related=["guides/severance-pay.html", "guides/unpaid-wages.html", "guides/workplace-harassment.html", "tools/severance-calculator.html", "guides/employment-contract.html"]),
+         related=["guides/severance-pay.html", "guides/unpaid-wages.html", "guides/workplace-harassment.html", "guides/changing-workplace.html", "tools/severance-calculator.html", "guides/employment-contract.html"]),
     dict(path="guides/employment-contract.html", kind="guide", title="Employment contracts in Korea: what your employer must put in writing | Korea Fine Print",
          h1="Your employment contract in Korea: what must be in writing", h1short="Your employment contract",
          desc="Korean employers must give you pay, hours, paid days off and annual leave in writing. Extra written terms for fixed-term and part-time work, and clauses the law bans.",
@@ -1148,12 +1203,17 @@ PAGES = [
          h1="Unpaid wages in Korea: how to report them and get paid", h1short="Unpaid wages: reporting and getting paid",
          desc="Korean wages are due monthly and within 14 days of leaving, with 20% yearly interest if late. How to file a petition with the labor ministry, and when the state pays instead.",
          body=UNPAID, checked="2026-12-19", published="2026-12-19",
-         related=["guides/severance-pay.html", "guides/dismissal-notice.html", "guides/workplace-harassment.html", "guides/employment-contract.html", "tools/overtime-pay.html"]),
+         related=["guides/severance-pay.html", "guides/dismissal-notice.html", "guides/workplace-harassment.html", "guides/changing-workplace.html", "guides/employment-contract.html", "tools/overtime-pay.html"]),
     dict(path="guides/workplace-harassment.html", kind="guide", title="Workplace harassment in Korea: what counts, reporting it and your protection | Korea Fine Print",
          h1="Workplace harassment in Korea: reporting it and your protection", h1short="Workplace harassment",
          desc="Korea's Labor Standards Act bans workplace harassment. What counts, the employer's duty to investigate without delay, protection from retaliation, fines, and industrial accident cover for illness it causes.",
          body=HARASS, checked="2026-12-25", published="2026-12-25",
-         related=["guides/dismissal-notice.html", "guides/unpaid-wages.html", "guides/employment-contract.html"]),
+         related=["guides/dismissal-notice.html", "guides/unpaid-wages.html", "guides/changing-workplace.html", "guides/employment-contract.html"]),
+    dict(path="guides/changing-workplace.html", kind="guide", title="Changing workplace on an E-9 visa in Korea: reasons, deadlines and limits | Korea Fine Print",
+         h1="Changing workplace in Korea on the Employment Permit System", h1short="Changing workplace on an E-9 visa",
+         desc="Foreign workers in Korea's Employment Permit System can change workplace only for listed reasons. Apply within 1 month, get placed within 3 months, up to 3 changes in 3 years, and changes that weren't your fault don't count.",
+         body=WORKPLACE, checked="2026-12-26", published="2026-12-26",
+         related=["guides/unpaid-wages.html", "guides/workplace-harassment.html", "guides/dismissal-notice.html", "guides/employment-contract.html"]),
     dict(path="guides/commercial-lease.html", kind="guide", title="Renting a shop or office in Korea: deposit, renewal, 5% cap and key money | Korea Fine Print",
          h1="Renting a shop or office in Korea", h1short="Renting a shop or office",
          desc="How the Commercial Building Lease Protection Act protects business tenants in Korea: deposit thresholds, fixed date, renewal for up to 10 years, the 5% cap, key money and getting the deposit back.",
