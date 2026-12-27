@@ -7,7 +7,7 @@ HOME = """
 <section class="wrap hero">
   <div>
     <h1>Korea's everyday rules, read from <em>the law itself</em>.</h1>
-    <p>Deposits, shop leases, contracts, wages, unpaid pay, severance, annual leave, dismissal, workplace harassment, changing jobs on an E-9 visa, refunds, doorstep sales, installment purchases and your personal data, explained in plain English for people living and working in Korea. Every rule links to the article it comes from, and every number is checked against the official text.</p>
+    <p>Deposits, shop leases, contracts, wages, unpaid pay, severance, annual leave, dismissal, workplace harassment, injuries at work, changing jobs on an E-9 visa, refunds, doorstep sales, installment purchases and your personal data, explained in plain English for people living and working in Korea. Every rule links to the article it comes from, and every number is checked against the official text.</p>
   </div>
   <div class="doc" aria-hidden="true">
     <div class="l t"></div><div class="l"></div><div class="l" style="width:88%"></div>
@@ -32,6 +32,7 @@ HOME = """
     <a class="card" href="guides/employment-contract.html"><span class="kind">Work</span><h3>Your employment contract</h3><p>What must be in writing, extra terms for fixed-term and part-time work, and clauses the law bans.</p></a>
     <a class="card" href="guides/unpaid-wages.html"><span class="kind">Work</span><h3>Unpaid wages: reporting and getting paid</h3><p>Pay is due monthly and within 14 days of leaving, 20% interest if late, and how to file a petition.</p></a>
     <a class="card" href="guides/workplace-harassment.html"><span class="kind">Work</span><h3>Workplace harassment</h3><p>What counts, reporting it, the employer's duty to investigate and protection from retaliation.</p></a>
+    <a class="card" href="guides/work-accident.html"><span class="kind">Work</span><h3>Injured at work</h3><p>Industrial accident insurance: treatment, 70% of your wage while off, applying, and 90 days to appeal.</p></a>
     <a class="card" href="guides/changing-workplace.html"><span class="kind">Work</span><h3>Changing workplace on an E-9 visa</h3><p>The reasons the law allows, 1 month to apply, 3 months to be placed, and how many changes you get.</p></a>
     <a class="card" href="guides/commercial-lease.html"><span class="kind">Business</span><h3>Renting a shop or office</h3><p>Fixed date at the tax office, renewal for up to 10 years, the 5% cap and key money.</p></a>
     <a class="card" href="guides/online-refunds.html"><span class="kind">Shopping</span><h3>Returning things you bought online</h3><p>The 7-day rule, the exceptions, who pays shipping and when the refund is due.</p></a>
@@ -1110,7 +1111,7 @@ HARASS = """
 
 <h2>If it made you ill</h2>
 <p>Industrial accident insurance treats an illness as work-related if it was caused by work-related mental stress from workplace harassment, or from abuse by customers. This doesn't apply if there is no substantial causal link between the work and the illness. [[cite:IACIA:37]]</p>
-<p>Benefits include medical care and pay for time off work. [[cite:IACIA:36]] You apply for medical care to the Korea Workers' Compensation and Welfare Service (<span class="ko">근로복지공단</span>), with papers on your workplace, how it happened and a medical opinion. [[cite:IACIA:41]] [[cite:IACIA:10]] The right to most benefits expires if not used for 3 years. [[cite:IACIA:112]]</p>
+<p>Benefits include medical care and pay for time off work. [[cite:IACIA:36]] You apply for medical care to the Korea Workers' Compensation and Welfare Service (<span class="ko">근로복지공단</span>), with papers on your workplace, how it happened and a medical opinion. [[cite:IACIA:41]] [[cite:IACIA:10]] The right to most benefits expires if not used for 3 years. [[cite:IACIA:112]] The <a href="../guides/work-accident.html">work accident guide</a> explains the benefits and how to claim.</p>
 """
 
 WORKPLACE = """
@@ -1166,11 +1167,102 @@ WORKPLACE = """
 <p>After you leave Korea, you normally have to wait 6 months before working under this Act again. [[cite:FWA:18-3]] A faster route lets your employer bring you back after 1 month, once, if several conditions are met at the end of your extended stay. One of them is about changing workplace: you didn't change at all, or you changed only for certain reasons and under extra conditions, such as a contract of at least a year with the employer applying for you. Other conditions cover the type of business and a new contract of at least a year. [[cite:FWA:18-4]]</p>
 """
 
+ACCIDENT = """
+<div class="answer"><h2>Short answer</h2><ul>
+<li>Industrial accident insurance (<span class="ko">산재보험</span>) covers workers at almost every business in Korea that employs people. The worker is defined as in the Labor Standards Act, whatever the kind of job.</li>
+<li>It pays for <b>treatment</b> of a work injury or illness, and <b>70% of your average wage</b> for days you can't work. Neither is paid if you recover, or are back at work, within <b>3 days</b>.</li>
+<li>You apply to the Korea Workers' Compensation and Welfare Service (<span class="ko">근로복지공단</span>). The hospital that treats you can apply for you with your consent. The decision on treatment is due within <b>7 days</b>, not counting time spent on investigations.</li>
+<li>Your employer may not dismiss you or treat you unfairly for applying.</li>
+<li>Most claims expire after <b>3 years</b>. To challenge a decision, you have <b>90 days</b>.</li>
+</ul></div>
+
+<h2>Who is covered</h2>
+<p>The Industrial Accident Compensation Insurance Act applies to every business or workplace that employs workers, with exceptions set by decree. [[cite:IACIA:6]] "Worker" has the same meaning as in the Labor Standards Act: [[cite:IACIA:5]] someone who works at a business for wages, whatever the kind of job. [[cite:LSA:2]]</p>
+<p>The exceptions are: [[cite:IACIA-D:2]]</p>
+<ul>
+<li>work covered by the separate accident schemes for public officials, soldiers, seafarers, fishing-boat crews and private school staff;</li>
+<li>domestic work for a household;</li>
+<li>farming, forestry (logging excepted), fishing and hunting run by someone who is not a company, with fewer than 5 regular workers.</li>
+</ul>
+
+<h2>What counts as a work accident</h2>
+<p>An injury, illness, disability or death counts as work-related (<span class="ko">업무상의 재해</span>) when it comes from one of the causes below, unless there is no substantial causal link between the work and what happened. [[cite:IACIA:37]]</p>
+<h3>Accidents</h3>
+<ul>
+<li>an accident while doing the work in your contract, or something that goes with it; [[cite:IACIA:37]] this includes going to the toilet during work, getting ready for work or finishing up, and reasonable emergency action such as escaping a fire at the workplace; [[cite:IACIA-D:27]]</li>
+<li>an accident caused by a defect in, or poor upkeep of, facilities the employer provides;</li>
+<li>an accident at an event the employer runs, or that you joined on the employer's instructions, or while preparing for it;</li>
+<li>an accident during a break, from something that can be seen as under the employer's control;</li>
+<li>any other accident connected with the work. [[cite:IACIA:37]]</li>
+</ul>
+<p>An accident outside the workplace while doing work your employer sent you to do counts too. It doesn't count if you broke the employer's specific instructions, were doing something private, or had left the normal route of a business trip. [[cite:IACIA-D:27]]</p>
+<h3>Illnesses</h3>
+<ul>
+<li>an illness from handling, or being exposed to, things at work that can harm health, such as physical factors, chemicals, dust, germs or physically demanding work;</li>
+<li>an illness caused by a work injury;</li>
+<li>an illness caused by work-related mental stress from workplace harassment or abuse by customers (see the <a href="../guides/workplace-harassment.html">workplace harassment guide</a>);</li>
+<li>any other illness connected with the work. [[cite:IACIA:37]]</li>
+</ul>
+<p>Whether an illness is work-related is reviewed by an Occupational Disease Judgment Committee (<span class="ko">업무상질병판정위원회</span>) at the service. [[cite:IACIA:38]]</p>
+<h3>Commuting</h3>
+<p>An accident on the way to or from work counts if you were travelling by the employer's transport or similar, or by the usual route and the usual means. [[cite:IACIA:37]] "Commuting" means travel between home and work, or from one workplace to another, in connection with your job. [[cite:IACIA:5]]</p>
+<p>If you leave the route or stop on the way, an accident during the detour or stop, and on the rest of the trip, doesn't count as a commuting accident. Detours for things needed in daily life that the decree lists are the exception. [[cite:IACIA:37]]</p>
+<h3>What isn't covered</h3>
+<p>An injury, illness, disability or death caused deliberately by the worker, or by a crime the worker committed, is not covered. The decree sets out exceptions where the act happened while the worker's ability to understand was markedly reduced. [[cite:IACIA:37]]</p>
+
+<h2>What the insurance pays</h2>
+<p>The benefits are: medical care, temporary disability pay, disability benefits, nursing care, survivors' benefits, an injury-and-disease pension, funeral expenses and vocational rehabilitation. [[cite:IACIA:36]] Each is paid when the person entitled to it claims it. [[cite:IACIA:36]]</p>
+<h3>Medical care</h3>
+<p>Medical care (<span class="ko">요양급여</span>) is given at a hospital or clinic approved for industrial accident insurance. Where that isn't possible, the cost can be paid to you instead. [[cite:IACIA:40]] It covers examinations, medicines and medical supplies, artificial limbs and other aids, treatment and surgery, rehabilitation, hospital stays, nursing and care, and transport. [[cite:IACIA:40]]</p>
+<p>It isn't paid if the injury or illness can be healed with <b>3 days</b> of treatment or less. [[cite:IACIA:40]]</p>
+<h3>Pay for days you can't work</h3>
+<p>Temporary disability pay (<span class="ko">휴업급여</span>) covers the days you can't work because you are being treated. Each day is worth <b>70% of your average wage</b>. It isn't paid if you are off for 3 days or less. [[cite:IACIA:52]]</p>
+<ul>
+<li><b>Low pay.</b> If 70% of your average wage is at or below a set floor, you get 90% of your average wage instead, up to that floor. If 90% of your average wage is still below 8 hours' pay at the hourly minimum wage, you get that minimum. [[cite:IACIA:54]] [[cite:IACIA:36]]</li>
+<li><b>Working part of the time.</b> If you work some days or short hours while still in treatment, you can be paid 80% of the difference between your average wage and what you earned that day. [[cite:IACIA:53]]</li>
+<li><b>From age 61</b>, the amount is worked out under a separate table in the Act, with some exceptions. [[cite:IACIA:55]]</li>
+</ul>
+<p>"Average wage" has the meaning in the Labor Standards Act, as for <a href="../guides/severance-pay.html">severance pay</a>. [[cite:IACIA:5]]</p>
+
+<h2>How to apply</h2>
+<ol>
+<li><b>Apply for medical care.</b> Send the application to the Korea Workers' Compensation and Welfare Service with papers on your workplace, how the accident happened and a medical opinion on it. [[cite:IACIA:41]] The government's Easy Law site says the forms are the medical care application (<span class="ko">요양급여신청서</span>) and the doctor's opinion form (<span class="ko">요양급여신청소견서</span>), and that you can also apply online through the service's Total Service site (total.comwel.or.kr).</li>
+<li><b>Or let the hospital do it.</b> If the approved hospital or clinic treating you judges that it was a work accident, it can apply for you with your consent. [[cite:IACIA:41]] It has to attach proof that you agreed. [[cite:IACIA-R:20]]</li>
+<li><b>Your employer is told.</b> The service tells your employer about the application and must hear its view. [[cite:IACIA-R:20]]</li>
+<li><b>The decision.</b> The service must decide whether to pay for medical care within <b>7 days</b> of receiving the application, and tell you and the employer. [[cite:IACIA-R:21]] The 7 days don't include time spent on review by the Occupational Disease Judgment Committee, investigations, medical examinations the service orders, fixing missing papers, hearing the employer, or epidemiological studies. [[cite:IACIA-R:21]]</li>
+<li><b>Claim the other benefits separately.</b> Temporary disability pay and the other benefits each need their own claim, and the service tells you what it decides. [[cite:IACIA-D:21]]</li>
+</ol>
+<p>Easy Law's page on applying (in Korean): <a href="https://www.easylaw.go.kr/CSA/template/hwp/csm/575/2-2-2-31/parsed/content.view.html" target="_blank" rel="noopener">medical care application and payment steps (easylaw.go.kr)</a>.</p>
+
+<h2>What your employer must do</h2>
+<ul>
+<li><b>Help you claim.</b> If the accident makes it hard for you to handle the claim yourself, the employer must help. [[cite:IACIA:116]]</li>
+<li><b>Confirm the facts.</b> If you ask the employer to certify something you need to get benefits, it must do so, and it must give you the records the decree lists unless it has a good reason not to. If the employer can't be found or there is another unavoidable reason, the certificate or records can be left out. [[cite:IACIA:116]]</li>
+<li><b>Not punish you.</b> The employer may not dismiss you or treat you unfavorably because you applied for benefits. [[cite:IACIA:111-2]] Breaking this rule is punishable by up to <b>2 years</b> in prison or a fine of up to <b>₩20,000,000</b>. [[cite:IACIA:127]]</li>
+<li><b>Not dismiss you while you recover.</b> An employer may not dismiss a worker during time off for treatment of a work injury or illness, or for 30 days after it. This doesn't apply if the employer has made a lump-sum compensation payment under the Labor Standards Act, or can't continue the business. [[cite:LSA:23]] See the <a href="../guides/dismissal-notice.html">dismissal guide</a>.</li>
+</ul>
+
+<h2>Time limits</h2>
+<ul>
+<li><b>3 years</b> for most benefits, such as medical care and temporary disability pay. [[cite:IACIA:112]]</li>
+<li><b>5 years</b> for disability benefits, survivors' benefits, funeral expenses and the pneumoconiosis pensions. [[cite:IACIA:112]]</li>
+</ul>
+<p>Making a claim stops the clock. If it is the first claim that needs a decision on whether the accident was work-related, it stops the clock for the other benefits too. [[cite:IACIA:113]]</p>
+
+<h2>If you disagree with the decision</h2>
+<ol>
+<li><b>Request a review</b> (<span class="ko">심사 청구</span>) within <b>90 days</b> of learning of the decision. You send it through the branch of the service that made the decision. [[cite:IACIA:103]] The service must decide within <b>60 days</b> of receiving the request, after review by its review committee. It can extend this once, by up to 20 days, and must tell you at least 7 days before the first period ends. [[cite:IACIA:105]]</li>
+<li><b>Request a re-review</b> (<span class="ko">재심사 청구</span>) from the Industrial Accident Compensation Insurance Re-examination Committee within <b>90 days</b> of learning of the review decision, again through the branch that made the first decision. [[cite:IACIA:106]]</li>
+<li><b>Occupational illness decisions</b> that went through the Occupational Disease Judgment Committee can go straight to re-review, within 90 days of learning of the decision. [[cite:IACIA:106]]</li>
+</ol>
+<p>These decisions can't be challenged through the ordinary administrative appeal under the Administrative Appeals Act. [[cite:IACIA:103]] A review or re-review request counts as a court claim for stopping the time limit. [[cite:IACIA:111]]</p>
+"""
+
 
 PAGES = [
     dict(path="index.html", kind="home", title="Korea Fine Print: everyday Korean law in plain English",
          h1="Korea Fine Print", h1short="Home",
-         desc="Plain-English guides and calculators for living and working in Korea: rental deposits, employment contracts, minimum wage, severance pay, annual leave, dismissal, workplace harassment, online refunds, doorstep sales and installment purchases, each linked to the official law.",
+         desc="Plain-English guides and calculators for living and working in Korea: rental deposits, employment contracts, minimum wage, severance pay, annual leave, dismissal, workplace harassment, work accidents, online refunds, doorstep sales and installment purchases, each linked to the official law.",
          body=HOME),
     dict(path="guides/rental-deposit.html", kind="guide", title="Getting your rental deposit back in Korea (jeonse and wolse) | Korea Fine Print",
          h1="Getting your rental deposit back in Korea", h1short="Getting your rental deposit back",
@@ -1193,7 +1285,7 @@ PAGES = [
          h1="Being dismissed in Korea: notice, the written letter and your rights", h1short="Being dismissed: notice and your rights",
          desc="Korean employers must give 30 days' notice of dismissal or 30 days' ordinary wages, and state the reason and date in writing. Exceptions, and 3 months to challenge it.",
          body=DISMISSAL, checked="2026-12-15", published="2026-12-15",
-         related=["guides/severance-pay.html", "guides/unpaid-wages.html", "guides/workplace-harassment.html", "guides/changing-workplace.html", "tools/severance-calculator.html", "guides/employment-contract.html"]),
+         related=["guides/severance-pay.html", "guides/unpaid-wages.html", "guides/workplace-harassment.html", "guides/work-accident.html", "guides/changing-workplace.html", "tools/severance-calculator.html", "guides/employment-contract.html"]),
     dict(path="guides/employment-contract.html", kind="guide", title="Employment contracts in Korea: what your employer must put in writing | Korea Fine Print",
          h1="Your employment contract in Korea: what must be in writing", h1short="Your employment contract",
          desc="Korean employers must give you pay, hours, paid days off and annual leave in writing. Extra written terms for fixed-term and part-time work, and clauses the law bans.",
@@ -1208,12 +1300,17 @@ PAGES = [
          h1="Workplace harassment in Korea: reporting it and your protection", h1short="Workplace harassment",
          desc="Korea's Labor Standards Act bans workplace harassment. What counts, the employer's duty to investigate without delay, protection from retaliation, fines, and industrial accident cover for illness it causes.",
          body=HARASS, checked="2026-12-25", published="2026-12-25",
-         related=["guides/dismissal-notice.html", "guides/unpaid-wages.html", "guides/changing-workplace.html", "guides/employment-contract.html"]),
+         related=["guides/work-accident.html", "guides/dismissal-notice.html", "guides/unpaid-wages.html", "guides/changing-workplace.html", "guides/employment-contract.html"]),
     dict(path="guides/changing-workplace.html", kind="guide", title="Changing workplace on an E-9 visa in Korea: reasons, deadlines and limits | Korea Fine Print",
          h1="Changing workplace in Korea on the Employment Permit System", h1short="Changing workplace on an E-9 visa",
          desc="Foreign workers in Korea's Employment Permit System can change workplace only for listed reasons. Apply within 1 month, get placed within 3 months, up to 3 changes in 3 years, and changes that weren't your fault don't count.",
          body=WORKPLACE, checked="2026-12-26", published="2026-12-26",
-         related=["guides/unpaid-wages.html", "guides/workplace-harassment.html", "guides/dismissal-notice.html", "guides/employment-contract.html"]),
+         related=["guides/work-accident.html", "guides/unpaid-wages.html", "guides/workplace-harassment.html", "guides/dismissal-notice.html", "guides/employment-contract.html"]),
+    dict(path="guides/work-accident.html", kind="guide", title="Work accidents in Korea: industrial accident insurance and how to apply (산재) | Korea Fine Print",
+         h1="Injured at work in Korea: industrial accident insurance and how to claim", h1short="Injured at work: industrial accident insurance",
+         desc="Korea's industrial accident insurance pays for treatment and 70% of your average wage while you can't work. Who is covered, what counts, applying to COMWEL, the 7-day decision, protection from dismissal and the 90-day appeal.",
+         body=ACCIDENT, checked="2026-12-27", published="2026-12-27",
+         related=["guides/workplace-harassment.html", "guides/dismissal-notice.html", "guides/changing-workplace.html", "guides/unpaid-wages.html", "guides/severance-pay.html"]),
     dict(path="guides/commercial-lease.html", kind="guide", title="Renting a shop or office in Korea: deposit, renewal, 5% cap and key money | Korea Fine Print",
          h1="Renting a shop or office in Korea", h1short="Renting a shop or office",
          desc="How the Commercial Building Lease Protection Act protects business tenants in Korea: deposit thresholds, fixed date, renewal for up to 10 years, the 5% cap, key money and getting the deposit back.",
