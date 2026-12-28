@@ -7,7 +7,7 @@ HOME = """
 <section class="wrap hero">
   <div>
     <h1>Korea's everyday rules, read from <em>the law itself</em>.</h1>
-    <p>Deposits, shop leases, contracts, wages, unpaid pay, severance, annual leave, dismissal, workplace harassment, injuries at work, changing jobs on an E-9 visa, refunds, doorstep sales, installment purchases and your personal data, explained in plain English for people living and working in Korea. Every rule links to the article it comes from, and every number is checked against the official text.</p>
+    <p>Deposits, shop leases, contracts, wages, unpaid pay, severance, annual leave, dismissal, workplace harassment, injuries at work, health insurance, changing jobs on an E-9 visa, refunds, doorstep sales, installment purchases and your personal data, explained in plain English for people living and working in Korea. Every rule links to the article it comes from, and every number is checked against the official text.</p>
   </div>
   <div class="doc" aria-hidden="true">
     <div class="l t"></div><div class="l"></div><div class="l" style="width:88%"></div>
@@ -33,6 +33,7 @@ HOME = """
     <a class="card" href="guides/unpaid-wages.html"><span class="kind">Work</span><h3>Unpaid wages: reporting and getting paid</h3><p>Pay is due monthly and within 14 days of leaving, 20% interest if late, and how to file a petition.</p></a>
     <a class="card" href="guides/workplace-harassment.html"><span class="kind">Work</span><h3>Workplace harassment</h3><p>What counts, reporting it, the employer's duty to investigate and protection from retaliation.</p></a>
     <a class="card" href="guides/work-accident.html"><span class="kind">Work</span><h3>Injured at work</h3><p>Industrial accident insurance: treatment, 70% of your wage while off, applying, and 90 days to appeal.</p></a>
+    <a class="card" href="guides/health-insurance.html"><span class="kind">Health</span><h3>Health insurance for foreigners</h3><p>Joining through your job or after 6 months, paying by the 25th, falling behind, and adding your family.</p></a>
     <a class="card" href="guides/changing-workplace.html"><span class="kind">Work</span><h3>Changing workplace on an E-9 visa</h3><p>The reasons the law allows, 1 month to apply, 3 months to be placed, and how many changes you get.</p></a>
     <a class="card" href="guides/commercial-lease.html"><span class="kind">Business</span><h3>Renting a shop or office</h3><p>Fixed date at the tax office, renewal for up to 10 years, the 5% cap and key money.</p></a>
     <a class="card" href="guides/online-refunds.html"><span class="kind">Shopping</span><h3>Returning things you bought online</h3><p>The 7-day rule, the exceptions, who pays shipping and when the refund is due.</p></a>
@@ -1259,6 +1260,96 @@ ACCIDENT = """
 """
 
 
+HEALTH = """
+<div class="answer"><h2>Short answer</h2><ul>
+<li>If you have registered as a foreign resident in Korea and work at a workplace covered by national health insurance, you join as an <b>employee member</b> (<span class="ko">직장가입자</span>). Your employer reports it within <b>14 days</b> and pays half of the wage-based premium.</li>
+<li>If you aren't covered through a job, you become a <b>local member</b> (<span class="ko">지역가입자</span>) once you have lived in Korea for <b>6 months</b>, provided your visa status is on the list in the rules. Permanent residents (F-5), marriage migrants (F-6), E-9 workers and designated student or trainee statuses join from the day they arrive.</li>
+<li>Most foreign local members pay each month's premium in advance, by the <b>25th of the month before</b>. If you fall behind by a month or more, the insurance stops paying for treatment until you have paid everything.</li>
+<li>A spouse or child under 19 can join as your <b>dependent</b> without waiting 6 months. Apply within <b>90 days</b> of their alien registration to be covered from that day.</li>
+</ul></div>
+
+<h2>Who runs it and what it pays</h2>
+<p>National health insurance is run by the National Health Insurance Service (<span class="ko">국민건강보험공단</span>). [[cite:NHIA:13]] It pays for care of illness, injury and childbirth: examinations and tests, medicines and medical supplies, treatment and surgery, prevention and rehabilitation, hospital stays, nursing and transport. [[cite:NHIA:41]] Treatments the Minister of Health and Welfare lists as non-covered (<span class="ko">비급여</span>) are not paid, such as care for conditions that don't get in the way of work or daily life. [[cite:NHIA:41]]</p>
+<p>The rules for foreigners and Koreans living abroad are in Article 109 of the National Health Insurance Act, with details in its decree and enforcement rule. [[cite:NHIA:109]] In the Act, foreigners staying in Korea and overseas Korean nationals are called "domestic resident foreigners and others" (<span class="ko">국내체류 외국인등</span>).</p>
+
+<h2>Through your job: employee member</h2>
+<p>You become an employee member if you are a worker, public official or school staff member at a covered workplace, you are not in one of the excluded groups, and you have done one of these: [[cite:NHIA:109]]</p>
+<ul>
+<li>registered as a foreigner (alien registration) under the Immigration Act;</li>
+<li>reported your residence in Korea as an overseas Korean (<span class="ko">국내거소신고</span>);</li>
+<li>registered as a resident as an overseas Korean national.</li>
+</ul>
+<p>The excluded groups include day laborers hired for less than 1 month. [[cite:NHIA:6]]</p>
+<ul>
+<li><b>Your employer reports it.</b> The employer must send the report that you have joined to the National Health Insurance Service within <b>14 days</b> of the day you became a member, with a copy of your alien registration card unless the service can check it from government records. [[cite:NHIA-R:61]] It must report within 14 days when you stop being a member, too. [[cite:NHIA-R:61]]</li>
+<li><b>Half each.</b> The premium on your pay (<span class="ko">보수월액보험료</span>) is split 50% you and 50% your employer. [[cite:NHIA:76]] Each month's premium is due by the <b>10th of the next month</b>. [[cite:NHIA:78]]</li>
+</ul>
+
+<h2>Without a job: local member</h2>
+<p>If you aren't an employee member, you become a local member when both of these are true: [[cite:NHIA:109]]</p>
+<ol>
+<li><b>Length of stay.</b> You have lived in Korea for <b>6 months or more</b>, or you have one of the reasons that show you are expected to keep living here. [[cite:NHIA-R:61-2]]</li>
+<li><b>Status.</b> You are an overseas Korean with a resident registration or residence report, or you have alien registration and one of the visa statuses listed in Annex 9 of the enforcement rule. [[cite:NHIA:109]] [[cite:NHIA-R:61-2]]</li>
+</ol>
+<p>The reasons that count as expecting to stay are: permanent residence, non-professional employment (E-9), marriage migrant status, and the study or general training statuses that the Minister designates by notice. [[cite:NHIA-R:61-2]]</p>
+<h3>When cover starts</h3>
+<ul>
+<li>If you joined because of the 6 months: on the day the 6 months are up. [[cite:NHIA-D:76-2]]</li>
+<li>If you joined because of one of the reasons above: on the day you entered Korea. [[cite:NHIA-D:76-2]]</li>
+<li>The Minister can set other start dates by notice for some statuses. [[cite:NHIA-D:76-2]]</li>
+</ul>
+<p>You send the local member application form (<span class="ko">지역가입자 자격취득신고서</span>) with your alien registration and the papers the Ministry lists for working out the premium. If the service can confirm these from government records, that takes the place of the papers. [[cite:NHIA-R:61-2]]</p>
+
+<h2>Paying as a local member</h2>
+<ul>
+<li><b>In advance.</b> Foreign local members pay each month's premium by the <b>25th of the month before</b>. There are separate rules for the first month and for people who join between the 26th and the end of a month. [[cite:NHIA:109]]</li>
+<li><b>Who this applies to.</b> The advance rule and the Ministry's separate premium rules for foreigners don't apply to marriage migrants (F-6), permanent residents (F-5) and statuses the Minister designates. They pay on the same terms as Korean residents. [[cite:NHIA-D:76-4]] [[cite:NHIA:109]]</li>
+<li><b>The amount.</b> For everyone else, the Minister of Health and Welfare can set how premiums are worked out by notice. [[cite:NHIA:109]]</li>
+</ul>
+<h3>If you fall behind</h3>
+<p>If a foreign local member who pays under these special rules is behind on premiums for <b>1 month</b> or more, the service stops paying for treatment from the day the premium was due until everything is paid. The exceptions that Korean members get in this situation don't apply. [[cite:NHIA:109]] [[cite:NHIA-D:76-5]]</p>
+<p>There is some relief for local members with a visa status listed in Annex 6-2 of the decree: [[cite:NHIA-D:76-6]]</p>
+<ul>
+<li>the service can keep paying if your total number of unpaid months is <b>under 3</b>; months you have since paid don't count;</li>
+<li>treatment you received while payments were stopped is still covered if you pay all the arrears by the payment deadline of the month in which <b>2 months</b> have passed since the service told you about it.</li>
+</ul>
+
+<h2>Family members: dependents</h2>
+<p>A family member with alien registration (or an overseas Korean's registration or residence report) can apply to the service to become an employee member's dependent (<span class="ko">피부양자</span>) when all three are true: [[cite:NHIA:109]]</p>
+<ol>
+<li>they are the member's spouse, parent or grandparent (the spouse's too), child or grandchild (the spouse's too) or that person's spouse, or brother or sister; [[cite:NHIA:5]]</li>
+<li>they meet the Ministry's tests for dependents, which include mainly living on the member's income and income and property below set limits; [[cite:NHIA:5]]</li>
+<li>they meet the same length-of-stay test as local members. This doesn't apply to the member's <b>spouse</b> and <b>children under 19</b>, including the spouse's children. [[cite:NHIA:109]]</li>
+</ol>
+<p>When cover starts: [[cite:NHIA-D:76-3]]</p>
+<ul>
+<li>a newborn child of the member (or of the member's spouse): from birth;</li>
+<li>if you apply within <b>90 days</b> of the family member's registration: from the day of registration, or, if the employee member only joined through a job after that registration, from the day they joined;</li>
+<li>if you apply after 90 days: from the day you apply. If the member joined through a job after the registration and you apply within 90 days of that, it starts on the day the member joined.</li>
+</ul>
+<p>If the family member qualifies except for the length of stay, cover starts on the day they meet it. [[cite:NHIA-D:76-3]] You apply with the dependent form (<span class="ko">피부양자 자격(취득·상실)신고서</span>) and a paper showing the relationship. [[cite:NHIA-R:61-3]]</p>
+
+<h2>Who can't join, and opting out</h2>
+<p>You can't be a member or dependent while you stay in Korea without a required extension of your stay, or after a deportation order has been issued to you. [[cite:NHIA:109]] [[cite:NHIA-D:76]]</p>
+<p>You can ask not to be covered if you already get medical cover equal to the national scheme's under a foreign country's law, a foreign insurance policy, or a contract with your employer. [[cite:NHIA:109]] For an employee member, the employer applies. A local member applies themselves. [[cite:NHIA-R:61-4]] The papers are proof of that cover plus a written statement that you don't want to join. [[cite:NHIA-R:61-4]]</p>
+<ul>
+<li>A foreign insurance policy counts only if you took it out <b>before</b> your alien registration or residence report. [[cite:NHIA-R:61-4]]</li>
+<li>Employer cover needs the contract and proof that the employer has paid your medical costs. [[cite:NHIA-R:61-4]]</li>
+<li>You are left out for a period the Ministry sets by notice, and can apply again when it ends. [[cite:NHIA-R:61-4]]</li>
+</ul>
+
+<h2>When cover ends</h2>
+<p>Besides the general reasons, such as death, becoming a dependent or receiving medical aid, a foreign member's cover ends: [[cite:NHIA-D:76-2]] [[cite:NHIA:10]]</p>
+<ul>
+<li>the day after your permitted period of stay ends;</li>
+<li>the day after a deportation order is issued;</li>
+<li>for an employee member, on the day the employer applies to opt you out (or, if it applies within 14 days of reporting you, from the day you joined);</li>
+<li>for a local member whose period of stay hasn't ended, once 1 month has passed after you leave Korea: from the day after you left.</li>
+</ul>
+<p>A dependent's cover also ends the day after their period of stay ends or a deportation order is issued. [[cite:NHIA-D:76-3]] When a local member loses cover, this must be reported to the service within <b>14 days</b>. [[cite:NHIA-R:61-2]]</p>
+"""
+
+
 PAGES = [
     dict(path="index.html", kind="home", title="Korea Fine Print: everyday Korean law in plain English",
          h1="Korea Fine Print", h1short="Home",
@@ -1305,12 +1396,17 @@ PAGES = [
          h1="Changing workplace in Korea on the Employment Permit System", h1short="Changing workplace on an E-9 visa",
          desc="Foreign workers in Korea's Employment Permit System can change workplace only for listed reasons. Apply within 1 month, get placed within 3 months, up to 3 changes in 3 years, and changes that weren't your fault don't count.",
          body=WORKPLACE, checked="2026-12-26", published="2026-12-26",
-         related=["guides/work-accident.html", "guides/unpaid-wages.html", "guides/workplace-harassment.html", "guides/dismissal-notice.html", "guides/employment-contract.html"]),
+         related=["guides/health-insurance.html", "guides/work-accident.html", "guides/unpaid-wages.html", "guides/workplace-harassment.html", "guides/dismissal-notice.html", "guides/employment-contract.html"]),
+    dict(path="guides/health-insurance.html", kind="guide", title="National health insurance for foreigners in Korea: joining, premiums and dependents | Korea Fine Print",
+         h1="Health insurance for foreigners in Korea: who joins, paying and dependents", h1short="Health insurance for foreigners",
+         desc="How Korea's national health insurance covers foreign residents: joining through your job or after 6 months as a local member, paying by the 25th of the month before, what happens if you fall behind, dependents, opting out and when cover ends.",
+         body=HEALTH, checked="2026-12-28", published="2026-12-28",
+         related=["guides/work-accident.html", "guides/changing-workplace.html", "guides/employment-contract.html", "guides/unpaid-wages.html"]),
     dict(path="guides/work-accident.html", kind="guide", title="Work accidents in Korea: industrial accident insurance and how to apply (산재) | Korea Fine Print",
          h1="Injured at work in Korea: industrial accident insurance and how to claim", h1short="Injured at work: industrial accident insurance",
          desc="Korea's industrial accident insurance pays for treatment and 70% of your average wage while you can't work. Who is covered, what counts, applying to COMWEL, the 7-day decision, protection from dismissal and the 90-day appeal.",
          body=ACCIDENT, checked="2026-12-27", published="2026-12-27",
-         related=["guides/workplace-harassment.html", "guides/dismissal-notice.html", "guides/changing-workplace.html", "guides/unpaid-wages.html", "guides/severance-pay.html"]),
+         related=["guides/health-insurance.html", "guides/workplace-harassment.html", "guides/dismissal-notice.html", "guides/changing-workplace.html", "guides/unpaid-wages.html", "guides/severance-pay.html"]),
     dict(path="guides/commercial-lease.html", kind="guide", title="Renting a shop or office in Korea: deposit, renewal, 5% cap and key money | Korea Fine Print",
          h1="Renting a shop or office in Korea", h1short="Renting a shop or office",
          desc="How the Commercial Building Lease Protection Act protects business tenants in Korea: deposit thresholds, fixed date, renewal for up to 10 years, the 5% cap, key money and getting the deposit back.",

@@ -42,6 +42,9 @@ LAWS = {
     "FWA": ("외국인근로자의 고용 등에 관한 법률", "Foreign Workers Act"),
     "FWA-D": ("외국인근로자의 고용 등에 관한 법률 시행령", "Foreign Workers Decree"),
     "FWA-R": ("외국인근로자의 고용 등에 관한 법률 시행규칙", "Foreign Workers Rule"),
+    "NHIA": ("국민건강보험법", "National Health Insurance Act"),
+    "NHIA-D": ("국민건강보험법 시행령", "National Health Insurance Decree"),
+    "NHIA-R": ("국민건강보험법 시행규칙", "National Health Insurance Rule"),
     "EEOA": ("남녀고용평등과 일ㆍ가정 양립 지원에 관한 법률", "Equal Employment Opportunity Act"),
 }
 
