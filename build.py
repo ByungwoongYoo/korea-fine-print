@@ -45,6 +45,9 @@ LAWS = {
     "NHIA": ("국민건강보험법", "National Health Insurance Act"),
     "NHIA-D": ("국민건강보험법 시행령", "National Health Insurance Decree"),
     "NHIA-R": ("국민건강보험법 시행규칙", "National Health Insurance Rule"),
+    "EIA": ("고용보험법", "Employment Insurance Act"),
+    "EIA-D": ("고용보험법 시행령", "Employment Insurance Decree"),
+    "EIA-R": ("고용보험법 시행규칙", "Employment Insurance Rule"),
     "EEOA": ("남녀고용평등과 일ㆍ가정 양립 지원에 관한 법률", "Equal Employment Opportunity Act"),
 }
 

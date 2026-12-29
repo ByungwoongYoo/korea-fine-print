@@ -7,7 +7,7 @@ HOME = """
 <section class="wrap hero">
   <div>
     <h1>Korea's everyday rules, read from <em>the law itself</em>.</h1>
-    <p>Deposits, shop leases, contracts, wages, unpaid pay, severance, annual leave, dismissal, workplace harassment, injuries at work, health insurance, changing jobs on an E-9 visa, refunds, doorstep sales, installment purchases and your personal data, explained in plain English for people living and working in Korea. Every rule links to the article it comes from, and every number is checked against the official text.</p>
+    <p>Deposits, shop leases, contracts, wages, unpaid pay, severance, annual leave, dismissal, workplace harassment, injuries at work, unemployment benefits, health insurance, changing jobs on an E-9 visa, refunds, doorstep sales, installment purchases and your personal data, explained in plain English for people living and working in Korea. Every rule links to the article it comes from, and every number is checked against the official text.</p>
   </div>
   <div class="doc" aria-hidden="true">
     <div class="l t"></div><div class="l"></div><div class="l" style="width:88%"></div>
@@ -33,6 +33,7 @@ HOME = """
     <a class="card" href="guides/unpaid-wages.html"><span class="kind">Work</span><h3>Unpaid wages: reporting and getting paid</h3><p>Pay is due monthly and within 14 days of leaving, 20% interest if late, and how to file a petition.</p></a>
     <a class="card" href="guides/workplace-harassment.html"><span class="kind">Work</span><h3>Workplace harassment</h3><p>What counts, reporting it, the employer's duty to investigate and protection from retaliation.</p></a>
     <a class="card" href="guides/work-accident.html"><span class="kind">Work</span><h3>Injured at work</h3><p>Industrial accident insurance: treatment, 70% of your wage while off, applying, and 90 days to appeal.</p></a>
+    <a class="card" href="guides/unemployment-benefits.html"><span class="kind">Work</span><h3>Unemployment benefits</h3><p>Which visas are covered, 180 insured days, 60% of your wage for 120 to 270 days, and how to apply.</p></a>
     <a class="card" href="guides/health-insurance.html"><span class="kind">Health</span><h3>Health insurance for foreigners</h3><p>Joining through your job or after 6 months, paying by the 25th, falling behind, and adding your family.</p></a>
     <a class="card" href="guides/changing-workplace.html"><span class="kind">Work</span><h3>Changing workplace on an E-9 visa</h3><p>The reasons the law allows, 1 month to apply, 3 months to be placed, and how many changes you get.</p></a>
     <a class="card" href="guides/commercial-lease.html"><span class="kind">Business</span><h3>Renting a shop or office</h3><p>Fixed date at the tax office, renewal for up to 10 years, the 5% cap and key money.</p></a>
@@ -1349,6 +1350,108 @@ HEALTH = """
 <p>A dependent's cover also ends the day after their period of stay ends or a deportation order is issued. [[cite:NHIA-D:76-3]] When a local member loses cover, this must be reported to the service within <b>14 days</b>. [[cite:NHIA-R:61-2]]</p>
 """
 
+UNEMPLOY = """
+<div class="answer"><h2>Short answer</h2><ul>
+<li>Unemployment benefit (<span class="ko">구직급여</span>, often called <span class="ko">실업급여</span>) is paid from employment insurance to insured workers who lose their job and are looking for work. To qualify you need at least <b>180 insured days</b> in the <b>18 months</b> before you left.</li>
+<li>Whether a foreigner is covered depends on the visa. F-5 permanent residents, F-6 marriage migrants and F-2 residents free to take any job are covered like Koreans. E-9 and H-2 workers, F-4 overseas Koreans and other work visas get unemployment benefit only if their employer applied to enroll them.</li>
+<li>Quitting for your own reasons usually means no benefit. The rules list exceptions, such as unpaid wages for 2 months, workplace harassment, a contract that ended or a business closing down.</li>
+<li>The daily amount is <b>60%</b> of your average daily wage, at least 80% of the minimum wage for your daily hours and at most <b>₩68,100</b>. It is paid for <b>120 to 270 days</b>, depending on how long you were insured and your age, and must be used within <b>12 months</b> of leaving.</li>
+</ul></div>
+
+<h2>Are you covered as a foreigner?</h2>
+<p>The Employment Insurance Act applies to workers hired under the Foreign Workers Act. [[cite:EIA:10-2]] That Act covers the Employment Permit System visas, such as non-professional employment (E-9) and visit employment (H-2). Other foreign workers are covered as far as the decree says, depending on their visa. [[cite:EIA:10-2]] For a foreigner with an employment contract, the decree sorts visas like this: [[cite:EIA-D:3-3]]</p>
+<table class="stack">
+<thead><tr><th>Visa</th><th>Unemployment benefit</th></tr></thead>
+<tbody>
+<tr><td data-l="Visa">Permanent resident (F-5), marriage migrant (F-6), and residents (F-2) whose status lets them take any job</td><td data-l="Unemployment benefit">Covered automatically, like a Korean worker</td></tr>
+<tr><td data-l="Visa">Intra-company transfer (D-7), corporate investment (D-8), trade management (D-9)</td><td data-l="Unemployment benefit">Covered automatically, unless your home country doesn't give Koreans the matching insurance</td></tr>
+<tr><td data-l="Visa">Employment Permit System workers (E-9, E‑10, H-2)</td><td data-l="Unemployment benefit">Only if enrolled on application</td></tr>
+<tr><td data-l="Visa">Overseas Korean (F-4), and work visas such as E-1 to E-7 and C-4</td><td data-l="Unemployment benefit">Only if enrolled on application</td></tr>
+</tbody></table>
+<p>For the "on application" groups, the <b>employer</b> files the foreigner employment insurance application with the Korea Workers' Compensation and Welfare Service (<span class="ko">근로복지공단</span>). You are insured from the day after it is filed. [[cite:EIA-R:2]] If your visa isn't in the table, the decree doesn't extend the Act to your job. [[cite:EIA-D:3-3]] Ask your employer whether you were enrolled, because time before enrollment doesn't count toward the 180 days.</p>
+<p>Some jobs are outside the Act for everyone. They include work of less than <b>60 hours a month</b> or <b>15 hours a week</b>, unless you have worked there for 3 months or more or you are a day laborer. [[cite:EIA:10]] [[cite:EIA-D:3]] If you are hired at 65 or older, you get no unemployment benefit. That doesn't apply if you were already insured before 65 and kept working for the same employer. [[cite:EIA:10]]</p>
+
+<h2>Who qualifies</h2>
+<p>You get unemployment benefit if all of these are true: [[cite:EIA:40]]</p>
+<ol>
+<li><b>180 insured days.</b> In the <b>18 months</b> before the day you left, you had at least 180 insured days. Insured days are the days you were paid for while insured. [[cite:EIA:41]] If illness, injury or a similar reason kept you unpaid for 30 days or more in a row, those days are added to the 18 months, up to 3 years in total. [[cite:EIA:40]]</li>
+<li><b>Out of work.</b> You are willing and able to work but haven't found a job. Running your own business counts as working. [[cite:EIA:40]]</li>
+<li><b>An acceptable reason for leaving.</b> You didn't leave for one of the reasons that rule you out (see the next section). [[cite:EIA:40]]</li>
+<li><b>Looking for work.</b> You are actively trying to get a new job. [[cite:EIA:40]]</li>
+</ol>
+<p>Day laborers have extra conditions. For example, in the period from the start of the previous month to the day they apply, they must have worked fewer than a third of the days. [[cite:EIA:40]]</p>
+
+<h2>Reasons for leaving that rule you out</h2>
+<p>You don't qualify if the Employment Center decides that you left for one of these reasons: [[cite:EIA:58]]</p>
+<ul>
+<li><b>Dismissed for serious misconduct.</b> For example, you were sentenced to imprisonment for a crime under the Criminal Act or a law related to your job. Other examples are serious damage to the business that meets the Ministry's criteria, or long absence without leave against your contract or the work rules.</li>
+<li><b>Left for your own reasons.</b> This includes leaving to change jobs or start a business. It also covers resigning at the employer's suggestion when you could have been dismissed for serious misconduct, and any other reason that isn't on the Ministry's list of justified reasons.</li>
+</ul>
+<h3>Justified reasons for leaving</h3>
+<p>Leaving on your own still qualifies if it was for a reason on the list in Annex 2 of the enforcement rule. [[cite:EIA-R:101]] The list includes:</p>
+<ul>
+<li>for <b>2 months or more</b> in the year before you left: worse working conditions than you were offered or had been getting, unpaid wages, pay below the minimum wage, overtime beyond the legal limit, or less than 70% of your average wage during a shutdown;</li>
+<li>unfair discrimination at work, sexual harassment, or workplace harassment under the Labor Standards Act;</li>
+<li>a business that is certain to close or go bankrupt, or a large planned cut in staff;</li>
+<li>being urged to resign, or taking voluntary redundancy, because of a merger, closure of part of the business, restructuring, new technology or worse business conditions;</li>
+<li>a commute that became <b>3 hours or more</b> there and back by ordinary public transport. This counts if the workplace moved, you were transferred, or you moved to live with your spouse or family you support;</li>
+<li>having to care for a parent or relative you live with for 30 days or more, when the employer wouldn't give leave;</li>
+<li>health problems that make the work too hard, when the employer couldn't move you to other work or give leave, shown by a doctor's note and the employer's view;</li>
+<li>pregnancy, childbirth, caring for a child aged 8 or under (or in year 2 of primary school or below), or military service, when the employer wouldn't give leave;</li>
+<li>reaching retirement age or the end of a fixed-term contract;</li>
+<li>other situations in which an ordinary worker would also have left.</li>
+</ul>
+
+<h2>How much you get</h2>
+<p>The daily benefit is <b>60%</b> of your base daily wage. [[cite:EIA:46]] For anyone who leaves a job before 1 January 2028, the base daily wage is your <b>average wage</b> at the time you left, as defined in the Labor Standards Act. [[cite:EIA:45]] If that is less than your ordinary wage, your ordinary wage is used instead. This doesn't apply to day laborers. [[cite:EIA:45]]</p>
+<ul>
+<li><b>Minimum.</b> The base can't be lower than the hourly minimum wage on the day you left, multiplied by your daily contractual hours. When the minimum is used, the benefit is <b>80%</b> of it. [[cite:EIA:45]] [[cite:EIA:46]] And the 60% figure is never paid if it is lower than that 80% minimum. [[cite:EIA:46]]</li>
+<li><b>Maximum.</b> A base above <b>₩113,500</b> a day is cut to ₩113,500. [[cite:EIA-D:68]] So the 60% figure is at most <b>₩68,100</b> a day.</li>
+</ul>
+<table class="stack">
+<thead><tr><th>8-hour working day, leaving in</th><th class="n">Minimum wage per hour</th><th class="n">Minimum daily benefit (80% × 8 h)</th></tr></thead>
+<tbody>
+<tr><td data-l="Leaving in">2026</td><td class="n" data-l="Minimum wage">₩10,320</td><td class="n" data-l="Minimum daily benefit">₩66,048</td></tr>
+<tr><td data-l="Leaving in">2027</td><td class="n" data-l="Minimum wage">₩10,700</td><td class="n" data-l="Minimum daily benefit">₩68,480</td></tr>
+</tbody></table>
+<p>Two examples for a full-time worker who left in 2026. An average daily wage of ₩100,000 gives 60% = ₩60,000. That is below the minimum, so you get ₩66,048. An average daily wage of ₩150,000 is first cut to ₩113,500, so you get ₩68,100.</p>
+<p class="fine">For an 8-hour worker who leaves in 2027, the minimum (₩68,480) is higher than the 60% maximum (₩68,100), so the minimum applies. That follows from the decree in force when this page was checked. The government can change the ₩113,500 figure by decree. [[cite:EIA-D:68]]</p>
+
+<h2>How long it is paid</h2>
+<p>The number of days depends on how long you were insured in the job you left and your age on the day you left (Annex 1 of the Act). [[cite:EIA:50]]</p>
+<table class="stack">
+<thead><tr><th>Insured for</th><th class="n">Under 50</th><th class="n">50 or older</th></tr></thead>
+<tbody>
+<tr><td data-l="Insured for">Less than 1 year</td><td class="n" data-l="Under 50">120 days</td><td class="n" data-l="50 or older">120 days</td></tr>
+<tr><td data-l="Insured for">1 to under 3 years</td><td class="n" data-l="Under 50">150 days</td><td class="n" data-l="50 or older">180 days</td></tr>
+<tr><td data-l="Insured for">3 to under 5 years</td><td class="n" data-l="Under 50">180 days</td><td class="n" data-l="50 or older">210 days</td></tr>
+<tr><td data-l="Insured for">5 to under 10 years</td><td class="n" data-l="Under 50">210 days</td><td class="n" data-l="50 or older">240 days</td></tr>
+<tr><td data-l="Insured for">10 years or more</td><td class="n" data-l="Under 50">240 days</td><td class="n" data-l="50 or older">270 days</td></tr>
+</tbody></table>
+<p>People with a disability as defined in the Act on the Employment Promotion of Persons with Disabilities are treated as 50 or older. [[cite:EIA:50]] If you had another insured job that ended no more than <b>3 years</b> before you joined the last one, its insured period is added. A period that already paid you unemployment benefit is not added. [[cite:EIA:50]]</p>
+<ul>
+<li><b>12-month limit.</b> Benefit is paid only within <b>12 months</b> from the day after you left. Days not used by then are lost, so apply soon. [[cite:EIA:48]] Pregnancy, childbirth, childcare and some other reasons that stop you working can extend the 12 months, up to 4 years, if you report them to the Employment Center within that time. [[cite:EIA:48]]</li>
+<li><b>7 waiting days.</b> The first <b>7 days</b> from the day you report your unemployment are not paid. Construction day laborers are paid from the day they report. [[cite:EIA:49]]</li>
+</ul>
+
+<h2>How to apply</h2>
+<ol>
+<li><b>Ask for a separation certificate.</b> You can ask your former employer for a separation certificate (<span class="ko">이직확인서</span>) showing your insured days and daily hours. The employer must issue it when asked. [[cite:EIA:42]]</li>
+<li><b>Report your unemployment.</b> Go to the Employment Center (<span class="ko">고용센터</span>) without delay after you leave. The report includes registering as a job seeker and applying for recognition that you qualify. [[cite:EIA:42]] The center decides and tells you the result. [[cite:EIA:43]] In disasters and other cases set by the Ministry, you can report through the government's online employment information system instead. [[cite:EIA:42]]</li>
+<li><b>Attend on your unemployment recognition days.</b> The center sets a day every <b>1 to 4 weeks</b>, counted from your report. On that day you go in and report what you did to find work. You are paid for the days since the last recognition day that the center accepts as unemployed. [[cite:EIA:44]] If you couldn't go because of an illness or injury lasting less than 7 days in a row, a job interview the center arranged, training it told you to attend, or a natural disaster or other unavoidable reason, you can send a certificate giving the reason instead. [[cite:EIA:44]]</li>
+<li><b>Report any work.</b> If you work during a period you are claiming for, you must tell the center. [[cite:EIA:47]]</li>
+</ol>
+
+<h2>False claims</h2>
+<p>If you get or try to get benefit by lying or another dishonest means, payment stops from that day. A new job that later gives you a new entitlement isn't affected. [[cite:EIA:61]] If the dishonesty was only not reporting work, or a false report, for one recognition period, only that period goes unpaid. A second offense stops payment completely. [[cite:EIA:61]] You can be ordered to repay the benefit and charged up to <b>2 times</b> the amount on top, or up to <b>5 times</b> if you acted together with your employer. [[cite:EIA:62]]</p>
+
+<h2>If you disagree with a decision</h2>
+<p>You can ask an examiner for a review (<span class="ko">심사 청구</span>) within <b>90 days</b> of learning of the decision. If you disagree with the result, you can ask the Employment Insurance Review Committee for a re-review (<span class="ko">재심사 청구</span>) within <b>90 days</b> of learning of the review decision. [[cite:EIA:87]] This also covers decisions on whether you were insured at all. [[cite:EIA:87]]</p>
+
+<h2>Changes already passed</h2>
+<p>An amendment of 17 March 2026 (Act No. 21473) changes two of the rules above. From <b>1 January 2027</b>, whether a job is covered depends on pay rather than hours, with the threshold to be set by decree. [[cite:EIA:10]] People insured before then who no longer meet the new test keep their cover until they first leave a job. From <b>1 January 2028</b>, the base daily wage is worked out from the pay reported for insurance in your last year, not your average wage, for people who leave from that date. [[cite:EIA:45]] This page describes the rules in force on the date it was checked.</p>
+"""
+
 
 PAGES = [
     dict(path="index.html", kind="home", title="Korea Fine Print: everyday Korean law in plain English",
@@ -1376,7 +1479,7 @@ PAGES = [
          h1="Being dismissed in Korea: notice, the written letter and your rights", h1short="Being dismissed: notice and your rights",
          desc="Korean employers must give 30 days' notice of dismissal or 30 days' ordinary wages, and state the reason and date in writing. Exceptions, and 3 months to challenge it.",
          body=DISMISSAL, checked="2026-12-15", published="2026-12-15",
-         related=["guides/severance-pay.html", "guides/unpaid-wages.html", "guides/workplace-harassment.html", "guides/work-accident.html", "guides/changing-workplace.html", "tools/severance-calculator.html", "guides/employment-contract.html"]),
+         related=["guides/unemployment-benefits.html", "guides/severance-pay.html", "guides/unpaid-wages.html", "guides/workplace-harassment.html", "guides/work-accident.html", "guides/changing-workplace.html", "tools/severance-calculator.html", "guides/employment-contract.html"]),
     dict(path="guides/employment-contract.html", kind="guide", title="Employment contracts in Korea: what your employer must put in writing | Korea Fine Print",
          h1="Your employment contract in Korea: what must be in writing", h1short="Your employment contract",
          desc="Korean employers must give you pay, hours, paid days off and annual leave in writing. Extra written terms for fixed-term and part-time work, and clauses the law bans.",
@@ -1396,12 +1499,17 @@ PAGES = [
          h1="Changing workplace in Korea on the Employment Permit System", h1short="Changing workplace on an E-9 visa",
          desc="Foreign workers in Korea's Employment Permit System can change workplace only for listed reasons. Apply within 1 month, get placed within 3 months, up to 3 changes in 3 years, and changes that weren't your fault don't count.",
          body=WORKPLACE, checked="2026-12-26", published="2026-12-26",
-         related=["guides/health-insurance.html", "guides/work-accident.html", "guides/unpaid-wages.html", "guides/workplace-harassment.html", "guides/dismissal-notice.html", "guides/employment-contract.html"]),
+         related=["guides/unemployment-benefits.html", "guides/health-insurance.html", "guides/work-accident.html", "guides/unpaid-wages.html", "guides/workplace-harassment.html", "guides/dismissal-notice.html", "guides/employment-contract.html"]),
     dict(path="guides/health-insurance.html", kind="guide", title="National health insurance for foreigners in Korea: joining, premiums and dependents | Korea Fine Print",
          h1="Health insurance for foreigners in Korea: who joins, paying and dependents", h1short="Health insurance for foreigners",
          desc="How Korea's national health insurance covers foreign residents: joining through your job or after 6 months as a local member, paying by the 25th of the month before, what happens if you fall behind, dependents, opting out and when cover ends.",
          body=HEALTH, checked="2026-12-28", published="2026-12-28",
-         related=["guides/work-accident.html", "guides/changing-workplace.html", "guides/employment-contract.html", "guides/unpaid-wages.html"]),
+         related=["guides/unemployment-benefits.html", "guides/work-accident.html", "guides/changing-workplace.html", "guides/employment-contract.html", "guides/unpaid-wages.html"]),
+    dict(path="guides/unemployment-benefits.html", kind="guide", title="Unemployment benefits in Korea for foreigners: who qualifies, how much, how long | Korea Fine Print",
+         h1="Unemployment benefits in Korea: who qualifies, how much and how long", h1short="Unemployment benefits",
+         desc="Korea's unemployment benefit (실업급여) pays 60% of your average wage for 120 to 270 days. Which visas are covered, the 180-day rule, quitting with a justified reason, the minimum and maximum, applying at the Employment Center and appeals.",
+         body=UNEMPLOY, checked="2026-12-29", published="2026-12-29",
+         related=["guides/dismissal-notice.html", "guides/unpaid-wages.html", "guides/workplace-harassment.html", "guides/changing-workplace.html", "guides/health-insurance.html", "guides/severance-pay.html"]),
     dict(path="guides/work-accident.html", kind="guide", title="Work accidents in Korea: industrial accident insurance and how to apply (산재) | Korea Fine Print",
          h1="Injured at work in Korea: industrial accident insurance and how to claim", h1short="Injured at work: industrial accident insurance",
          desc="Korea's industrial accident insurance pays for treatment and 70% of your average wage while you can't work. Who is covered, what counts, applying to COMWEL, the 7-day decision, protection from dismissal and the 90-day appeal.",
