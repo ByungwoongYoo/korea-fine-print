@@ -1355,11 +1355,11 @@ UNEMPLOY = """
 <li>Unemployment benefit (<span class="ko">구직급여</span>, often called <span class="ko">실업급여</span>) is paid from employment insurance to insured workers who lose their job and are looking for work. To qualify you need at least <b>180 insured days</b> in the <b>18 months</b> before you left.</li>
 <li>Whether a foreigner is covered depends on the visa. F-5 permanent residents, F-6 marriage migrants and F-2 residents free to take any job are covered like Koreans. E-9 and H-2 workers, F-4 overseas Koreans and other work visas get unemployment benefit only if their employer applied to enroll them.</li>
 <li>Quitting for your own reasons usually means no benefit. The rules list exceptions, such as unpaid wages for 2 months, workplace harassment, a contract that ended or a business closing down.</li>
-<li>The daily amount is <b>60%</b> of your average daily wage, at least 80% of the minimum wage for your daily hours and at most <b>₩68,100</b>. It is paid for <b>120 to 270 days</b>, depending on how long you were insured and your age, and must be used within <b>12 months</b> of leaving.</li>
+<li>The daily amount is <b>60%</b> of your average daily wage, at least 80% of the minimum wage for your daily hours. The most is about <b>₩70,568</b> a day if you leave in 2027 (₩68,100 if you left before 2027). It is paid for <b>120 to 270 days</b>, depending on how long you were insured and your age, and must be used within <b>12 months</b> of leaving.</li>
 </ul></div>
 
 <h2>Are you covered as a foreigner?</h2>
-<p>The Employment Insurance Act applies to workers hired under the Foreign Workers Act. [[cite:EIA:10-2]] That Act covers the Employment Permit System visas, such as non-professional employment (E-9) and visit employment (H-2). Other foreign workers are covered as far as the decree says, depending on their visa. [[cite:EIA:10-2]] For a foreigner with an employment contract, the decree sorts visas like this: [[cite:EIA-D:3-3]]</p>
+<p>The Employment Insurance Act applies to workers hired under the Foreign Workers Act. [[cite:EIA:10-2]] That Act covers the Employment Permit System visas, such as non-professional employment (E-9) and visit employment (H-2). Other foreign workers are covered as far as the decree says, depending on their visa. [[cite:EIA:10-2]] For a foreigner with an employment contract, the decree sorts visas like this: [[cite:EIA-D:3-4]]</p>
 <table class="stack">
 <thead><tr><th>Visa</th><th>Unemployment benefit</th></tr></thead>
 <tbody>
@@ -1368,8 +1368,8 @@ UNEMPLOY = """
 <tr><td data-l="Visa">Employment Permit System workers (E-9, E‑10, H-2)</td><td data-l="Unemployment benefit">Only if enrolled on application</td></tr>
 <tr><td data-l="Visa">Overseas Korean (F-4), and work visas such as E-1 to E-7 and C-4</td><td data-l="Unemployment benefit">Only if enrolled on application</td></tr>
 </tbody></table>
-<p>For the "on application" groups, the <b>employer</b> files the foreigner employment insurance application with the Korea Workers' Compensation and Welfare Service (<span class="ko">근로복지공단</span>). You are insured from the day after it is filed. [[cite:EIA-R:2]] If your visa isn't in the table, the decree doesn't extend the Act to your job. [[cite:EIA-D:3-3]] Ask your employer whether you were enrolled, because time before enrollment doesn't count toward the 180 days.</p>
-<p>Some jobs are outside the Act for everyone. They include work of less than <b>60 hours a month</b> or <b>15 hours a week</b>, unless you have worked there for 3 months or more or you are a day laborer. [[cite:EIA:10]] [[cite:EIA-D:3]] If you are hired at 65 or older, you get no unemployment benefit. That doesn't apply if you were already insured before 65 and kept working for the same employer. [[cite:EIA:10]]</p>
+<p>For the "on application" groups, the <b>employer</b> files the foreigner employment insurance application with the Korea Workers' Compensation and Welfare Service (<span class="ko">근로복지공단</span>). You are insured from the day after it is filed. [[cite:EIA-R:2]] If your visa isn't in the table, the decree doesn't extend the Act to your job. [[cite:EIA-D:3-4]] Ask your employer whether you were enrolled, because time before enrollment doesn't count toward the 180 days.</p>
+<p>Some jobs are outside the Act for everyone. From <b>1 January 2027</b>, that includes a job that pays you less than <b>₩800,000 a month</b>. [[cite:EIA:10]] [[cite:EIA-D:3]] The Act still applies if you are a day laborer or have worked there for <b>3 months</b> or more. [[cite:EIA:10]] If you have two or more jobs at once and their pay for the same period adds up to ₩800,000 or more, you can apply to combine them. [[cite:EIA:10]] You file the application with proof of the total by the end of the third month after the month it covers. [[cite:EIA-D:3-3]] Once you are insured in a job, pay that later drops below the threshold doesn't end your cover there. [[cite:EIA:10]] Until 31 December 2026 the test was hours: work of less than 60 hours a month or 15 hours a week. People insured before 2027 who don't meet the new pay test keep their cover until they first leave a job. If you are hired at 65 or older, you get no unemployment benefit. That doesn't apply if you were already insured before 65 and kept working for the same employer. [[cite:EIA:10]]</p>
 
 <h2>Who qualifies</h2>
 <p>You get unemployment benefit if all of these are true: [[cite:EIA:40]]</p>
@@ -1406,7 +1406,7 @@ UNEMPLOY = """
 <p>The daily benefit is <b>60%</b> of your base daily wage. [[cite:EIA:46]] For anyone who leaves a job before 1 January 2028, the base daily wage is your <b>average wage</b> at the time you left, as defined in the Labor Standards Act. [[cite:EIA:45]] If that is less than your ordinary wage, your ordinary wage is used instead. This doesn't apply to day laborers. [[cite:EIA:45]]</p>
 <ul>
 <li><b>Minimum.</b> The base can't be lower than the hourly minimum wage on the day you left, multiplied by your daily contractual hours. When the minimum is used, the benefit is <b>80%</b> of it. [[cite:EIA:45]] [[cite:EIA:46]] And the 60% figure is never paid if it is lower than that 80% minimum. [[cite:EIA:46]]</li>
-<li><b>Maximum.</b> A base above <b>₩113,500</b> a day is cut to ₩113,500. [[cite:EIA-D:68]] So the 60% figure is at most <b>₩68,100</b> a day.</li>
+<li><b>Maximum.</b> If you leave on or after 1 January 2027, the base is capped at the hourly minimum wage on the day you left × 8 hours × <b>1.374</b>. [[cite:EIA:45]] [[cite:EIA-D:68]] With the 2027 minimum wage of ₩10,700, that is about ₩117,614, so the 60% figure is at most about <b>₩70,568</b> a day. If you left before 2027, the old cap of <b>₩113,500</b> still applies, so the most is <b>₩68,100</b> a day. [[cite:EIA-D:68]]</li>
 </ul>
 <table class="stack">
 <thead><tr><th>8-hour working day, leaving in</th><th class="n">Minimum wage per hour</th><th class="n">Minimum daily benefit (80% × 8 h)</th></tr></thead>
@@ -1415,7 +1415,8 @@ UNEMPLOY = """
 <tr><td data-l="Leaving in">2027</td><td class="n" data-l="Minimum wage">₩10,700</td><td class="n" data-l="Minimum daily benefit">₩68,480</td></tr>
 </tbody></table>
 <p>Two examples for a full-time worker who left in 2026. An average daily wage of ₩100,000 gives 60% = ₩60,000. That is below the minimum, so you get ₩66,048. An average daily wage of ₩150,000 is first cut to ₩113,500, so you get ₩68,100.</p>
-<p class="fine">For an 8-hour worker who leaves in 2027, the minimum (₩68,480) is higher than the 60% maximum (₩68,100), so the minimum applies. That follows from the decree in force when this page was checked. The government can change the ₩113,500 figure by decree. [[cite:EIA-D:68]]</p>
+<p>Two examples for a full-time worker who leaves in 2027. An average daily wage of ₩100,000 gives 60% = ₩60,000. That is below the minimum, so you get ₩68,480. An average daily wage of ₩150,000 is first cut to about ₩117,614, so you get about ₩70,568.</p>
+<p class="fine">The cap moves with the minimum wage, and the Ministry must consider changing the 1.374 multiplier if prices, the economy or wages call for it. [[cite:EIA-D:68]] The figures above are rounded to the nearest won. The decree doesn't say how the Employment Center rounds.</p>
 
 <h2>How long it is paid</h2>
 <p>The number of days depends on how long you were insured in the job you left and your age on the day you left (Annex 1 of the Act). [[cite:EIA:50]]</p>
@@ -1449,7 +1450,7 @@ UNEMPLOY = """
 <p>You can ask an examiner for a review (<span class="ko">심사 청구</span>) within <b>90 days</b> of learning of the decision. If you disagree with the result, you can ask the Employment Insurance Review Committee for a re-review (<span class="ko">재심사 청구</span>) within <b>90 days</b> of learning of the review decision. [[cite:EIA:87]] This also covers decisions on whether you were insured at all. [[cite:EIA:87]]</p>
 
 <h2>Changes already passed</h2>
-<p>An amendment of 17 March 2026 (Act No. 21473) changes two of the rules above. From <b>1 January 2027</b>, whether a job is covered depends on pay rather than hours, with the threshold to be set by decree. [[cite:EIA:10]] People insured before then who no longer meet the new test keep their cover until they first leave a job. From <b>1 January 2028</b>, the base daily wage is worked out from the pay reported for insurance in your last year, not your average wage, for people who leave from that date. [[cite:EIA:45]] This page describes the rules in force on the date it was checked.</p>
+<p>An amendment of 17 March 2026 (Act No. 21473) changes how the base daily wage is worked out. Its other change, the pay test for coverage from <b>1 January 2027</b>, is described above. [[cite:EIA:10]] From <b>1 January 2028</b>, the base daily wage is worked out from the pay reported for insurance in your last year, not your average wage, for people who leave from that date. [[cite:EIA:45]] This page describes the rules in force on the date it was checked.</p>
 """
 
 
@@ -1508,7 +1509,7 @@ PAGES = [
     dict(path="guides/unemployment-benefits.html", kind="guide", title="Unemployment benefits in Korea for foreigners: who qualifies, how much, how long | Korea Fine Print",
          h1="Unemployment benefits in Korea: who qualifies, how much and how long", h1short="Unemployment benefits",
          desc="Korea's unemployment benefit (실업급여) pays 60% of your average wage for 120 to 270 days. Which visas are covered, the 180-day rule, quitting with a justified reason, the minimum and maximum, applying at the Employment Center and appeals.",
-         body=UNEMPLOY, checked="2026-12-29", published="2026-12-29",
+         body=UNEMPLOY, checked="2026-12-31", published="2026-12-29",
          related=["guides/dismissal-notice.html", "guides/unpaid-wages.html", "guides/workplace-harassment.html", "guides/changing-workplace.html", "guides/health-insurance.html", "guides/severance-pay.html"]),
     dict(path="guides/work-accident.html", kind="guide", title="Work accidents in Korea: industrial accident insurance and how to apply (산재) | Korea Fine Print",
          h1="Injured at work in Korea: industrial accident insurance and how to claim", h1short="Injured at work: industrial accident insurance",
