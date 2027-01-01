@@ -35,6 +35,7 @@ HOME = """
     <a class="card" href="guides/work-accident.html"><span class="kind">Work</span><h3>Injured at work</h3><p>Industrial accident insurance: treatment, 70% of your wage while off, applying, and 90 days to appeal.</p></a>
     <a class="card" href="guides/unemployment-benefits.html"><span class="kind">Work</span><h3>Unemployment benefits</h3><p>Which visas are covered, 180 insured days, 60% of your wage for 120 to 270 days, and how to apply.</p></a>
     <a class="card" href="guides/health-insurance.html"><span class="kind">Health</span><h3>Health insurance for foreigners</h3><p>Joining through your job or after 6 months, paying by the 25th, falling behind, and adding your family.</p></a>
+    <a class="card" href="guides/departure-insurance.html"><span class="kind">Work</span><h3>Departure guarantee insurance (severance on an E‑9 visa)</h3><p>Your employer pays in monthly, you claim after a year when you leave, and the employer pays any shortfall.</p></a>
     <a class="card" href="guides/changing-workplace.html"><span class="kind">Work</span><h3>Changing workplace on an E-9 visa</h3><p>The reasons the law allows, 1 month to apply, 3 months to be placed, and how many changes you get.</p></a>
     <a class="card" href="guides/commercial-lease.html"><span class="kind">Business</span><h3>Renting a shop or office</h3><p>Fixed date at the tax office, renewal for up to 10 years, the 5% cap and key money.</p></a>
     <a class="card" href="guides/online-refunds.html"><span class="kind">Shopping</span><h3>Returning things you bought online</h3><p>The 7-day rule, the exceptions, who pays shipping and when the refund is due.</p></a>
@@ -1454,6 +1455,62 @@ UNEMPLOY = """
 """
 
 
+DEPART = """
+<div class="answer"><h2>Short answer</h2><ul>
+<li>If you work in Korea under the Employment Permit System (for example on an E‑9 visa), your employer pays your severance pay into <b>departure guarantee insurance</b> (<span class="ko">출국만기보험</span>) every month, on top of your wages.</li>
+<li>After at least <b>1 year</b> of work, you can claim the lump sum when you leave Korea, change visa status or in similar cases. It must be paid within <b>14 days</b> of your departure, or of your claim if you claim later.</li>
+<li>If the insurance pays less than the severance pay the law gives you, your employer must pay you the <b>difference</b>.</li>
+<li>Claim within <b>3 years</b>. After that the money goes to a government agency.</li>
+</ul></div>
+
+<h2>What the insurance is</h2>
+<p>An employer of foreign workers under the Act on the Employment of Foreign Workers must take out an insurance policy or trust for severance when workers leave Korea, with the worker as the insured person or beneficiary. The premium is paid every month. [[cite:FWA:13]] An employer with this insurance counts as having set up the severance pay system that the severance law requires. [[cite:FWA:13]] [[cite:ERBSA:8]]</p>
+<p>The employer must join within <b>15 days</b> of the day your employment contract takes effect. The monthly amount is set in a ministry notice and is paid <b>separately from your wages</b>. [[cite:FWA-D:21]] The HRD Korea page on this insurance gives the amount as 8.3% of your monthly ordinary wage (<a href="https://www.hrdkorea.or.kr/1/3/2/2/2" target="_blank" rel="noopener">hrdkorea.or.kr, in Korean</a>).</p>
+<p>The insurer must show you the contract terms before it is signed, tell you once it is signed, and tell you every year how much has been paid in and how much you can expect to get. [[cite:FWA-D:21]]</p>
+
+<h2>Which employers must have it</h2>
+<p>The duty applies to an employer that is covered by the severance law and employs a foreign worker with at least <b>1 year</b> of work period left. [[cite:FWA-D:21]] The severance law covers every business with workers, except one employing only relatives who live together, and work inside a household. [[cite:ERBSA:3]]</p>
+<p>Construction businesses hiring under the Act's special scheme for H‑2 visa holders are left out. [[cite:FWA-D:21]] [[cite:FWA:12]] Workers there are covered by the ordinary severance rules instead: see <a href="severance-pay.html">severance pay</a>.</p>
+<p>An employer that doesn't take out the insurance can be fined up to ₩5 million. [[cite:FWA:30]] One that falls behind on the monthly payments 3 or more times faces an administrative fine of up to ₩5 million. [[cite:FWA:32]]</p>
+
+<h2>When you can claim it</h2>
+<ul>
+<li>You must have worked for the employer for <b>1 year or more</b> in a row.</li>
+<li>You can claim the amount saved as a lump sum when you leave Korea (a short trip abroad doesn't count), when your visa status changes, in the event of death, or in similar cases.</li>
+<li>If you worked <b>less than 1 year</b>, the lump sum goes back to your employer.</li>
+</ul>
+<p>[[cite:FWA-D:21]]</p>
+<p>You can't sell your right to the money or use it as security. The one exception is up to half of it, when you are between jobs because you are changing workplace and need 4 weeks or more of treatment for illness or injury, or when you change workplace for a reason that wasn't your fault or because of an injury. [[cite:FWA-D:21]] [[cite:FWA:25]]</p>
+
+<h2>How and when it is paid</h2>
+<p>The insurer must pay within <b>14 days</b> of your leaving Korea. If you claim because of a change of visa status or a death, or you claim after you have left, it must pay within 14 days of the claim. [[cite:FWA:13]]</p>
+<p>Government guidance describes the steps like this:</p>
+<ol>
+<li><b>Report your departure.</b> Send a planned departure report (<span class="ko">출국예정신고서</span>) to the Employment Center (<span class="ko">고용센터</span>) about 1 month before you leave, with a copy of your plane ticket, your passport and your alien registration card. You can do this in person, by fax or online on the EPS website.</li>
+<li><b>Claim from the insurer.</b> Send the claim form with the departure confirmation you get from the Employment Center to the insurer by post, fax or in person. The insurer is Samsung Fire &amp; Marine Insurance; its call center is 1600‑0266 in Korea or +82‑2‑2261‑8400 from abroad.</li>
+<li><b>Get the money</b> at the airport on the day you leave, or by transfer to a bank account after you leave.</li>
+</ol>
+<p>Sources: <a href="https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&amp;csmSeq=2042&amp;ccfNo=4&amp;cciNo=2&amp;cnpClsNo=1" target="_blank" rel="noopener">Easy Law, leaving Korea (easylaw.go.kr, in Korean)</a> and <a href="https://www.hrdkorea.or.kr/1/3/2/2/2" target="_blank" rel="noopener">HRD Korea, departure guarantee insurance (in Korean)</a>. Check the current steps with the Employment Center or the insurer before you fly.</p>
+
+<h2>If it is less than your severance pay</h2>
+<p>When your job ends or your visa status changes and the lump sum is smaller than the severance pay the law requires (at least 30 days' average wage for each year of work), your employer must pay you the difference. [[cite:FWA-D:21]] [[cite:ERBSA:8]]</p>
+<p>You or your employer can ask the insurer to confirm the lump sum amount, and it must confirm it in writing without delay. [[cite:FWA-D:21]] The <a href="../tools/severance-calculator.html">severance calculator</a> gives an estimate of what the law requires, to compare.</p>
+<p>Severance pay is due within 14 days of the day you leave the job, unless you both agree to a later date for special reasons. [[cite:ERBSA:9]] If your employer doesn't pay the difference, see <a href="unpaid-wages.html">unpaid wages</a>.</p>
+
+<h2>The 3-year deadline</h2>
+<p>Your right to the money ends if you don't claim it within <b>3 years</b> of the day it became payable. The insurer then moves the unclaimed money to HRD Korea (<span class="ko">한국산업인력공단</span>) within 1 month. [[cite:FWA:13]] That money must be used first of all for the insured workers. [[cite:FWA:13-2]]</p>
+<p>Severance pay itself also lapses after 3 years. [[cite:ERBSA:10]]</p>
+
+<h2>The other three insurances</h2>
+<p>The same law has three more policies for workers under the Employment Permit System.</p>
+<ul>
+<li><b>Return cost insurance</b> (<span class="ko">귀국비용보험</span>). <b>You</b> must join within 3 months of your contract taking effect, paying in one go or in up to 3 parts. [[cite:FWA:15]] [[cite:FWA-D:22]] You can claim it when you leave at the end of your stay, leave early for personal reasons, or leave after having left your workplace. The insurer checks with immigration that you have left before paying. [[cite:FWA-D:22]] The amount is set by country: Easy Law lists ₩400,000 to ₩600,000 (<a href="https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&amp;csmSeq=2042&amp;ccfNo=3&amp;cciNo=1&amp;cnpClsNo=3" target="_blank" rel="noopener">easylaw.go.kr, in Korean</a>). Not joining can bring an administrative fine of up to ₩5 million. [[cite:FWA:32]]</li>
+<li><b>Wage guarantee insurance</b> (<span class="ko">보증보험</span>). Your <b>employer</b> must join within 15 days if the business has fewer than 300 regular workers or isn't covered by the Wage Claim Guarantee Act. The policy must guarantee at least an amount set in a ministry notice, and if your wages go unpaid you can claim from the insurer. [[cite:FWA:23]] [[cite:FWA-D:27]]</li>
+<li><b>Accident insurance</b> (<span class="ko">상해보험</span>). <b>You</b> must join within 15 days. It pays an amount set in a ministry notice in case of death, illness or similar events, and you or your family claim it from the insurer. [[cite:FWA:23]] [[cite:FWA-D:28]] Injuries at work are covered separately: see <a href="work-accident.html">injured at work</a>.</li>
+</ul>
+<p>Not joining the wage guarantee or accident insurance can be fined up to ₩5 million. [[cite:FWA:30]]</p>
+"""
+
 PAGES = [
     dict(path="index.html", kind="home", title="Korea Fine Print: everyday Korean law in plain English",
          h1="Korea Fine Print", h1short="Home",
@@ -1470,7 +1527,7 @@ PAGES = [
     dict(path="guides/severance-pay.html", kind="guide", title="Severance pay in Korea (toejikgeum): who gets it and how much | Korea Fine Print",
          h1="Severance pay in Korea: who gets it and how much", h1short="Severance pay when you leave",
          desc="Korean severance pay: 1 year and 15 hours a week to qualify, 30 days' average wage per year, paid within 14 days into an IRP account. With a calculator.",
-         body=SEVERANCE, related=["tools/severance-calculator.html", "guides/unpaid-wages.html", "guides/dismissal-notice.html", "guides/annual-leave.html", "guides/minimum-wage.html"]),
+         body=SEVERANCE, related=["tools/severance-calculator.html", "guides/departure-insurance.html", "guides/unpaid-wages.html", "guides/dismissal-notice.html", "guides/annual-leave.html", "guides/minimum-wage.html"]),
     dict(path="guides/annual-leave.html", kind="guide", title="Paid annual leave in Korea: how many days, and when they lapse | Korea Fine Print",
          h1="Paid annual leave in Korea", h1short="Paid annual leave",
          desc="Korea's Labor Standards Act gives 15 days of paid annual leave after a year at 80% attendance, 1 day a month in your first year, up to 25 days. When unused leave lapses.",
@@ -1500,7 +1557,12 @@ PAGES = [
          h1="Changing workplace in Korea on the Employment Permit System", h1short="Changing workplace on an E-9 visa",
          desc="Foreign workers in Korea's Employment Permit System can change workplace only for listed reasons. Apply within 1 month, get placed within 3 months, up to 3 changes in 3 years, and changes that weren't your fault don't count.",
          body=WORKPLACE, checked="2026-12-26", published="2026-12-26",
-         related=["guides/unemployment-benefits.html", "guides/health-insurance.html", "guides/work-accident.html", "guides/unpaid-wages.html", "guides/workplace-harassment.html", "guides/dismissal-notice.html", "guides/employment-contract.html"]),
+         related=["guides/departure-insurance.html", "guides/unemployment-benefits.html", "guides/health-insurance.html", "guides/work-accident.html", "guides/unpaid-wages.html", "guides/workplace-harassment.html", "guides/dismissal-notice.html", "guides/employment-contract.html"]),
+    dict(path="guides/departure-insurance.html", kind="guide", title="Departure guarantee insurance in Korea (출국만기보험): severance for E-9 workers | Korea Fine Print",
+         h1="Departure guarantee insurance: getting your severance when you leave Korea", h1short="Departure guarantee insurance",
+         desc="Employers of E-9 workers in Korea pay severance into departure guarantee insurance monthly. Claim it after 1 year when you leave, paid within 14 days, the employer pays any shortfall, and 3 years to claim.",
+         body=DEPART, checked="2027-01-01", published="2027-01-01",
+         related=["guides/severance-pay.html", "tools/severance-calculator.html", "guides/changing-workplace.html", "guides/unpaid-wages.html", "guides/unemployment-benefits.html", "guides/health-insurance.html"]),
     dict(path="guides/health-insurance.html", kind="guide", title="National health insurance for foreigners in Korea: joining, premiums and dependents | Korea Fine Print",
          h1="Health insurance for foreigners in Korea: who joins, paying and dependents", h1short="Health insurance for foreigners",
          desc="How Korea's national health insurance covers foreign residents: joining through your job or after 6 months as a local member, paying by the 25th of the month before, what happens if you fall behind, dependents, opting out and when cover ends.",
