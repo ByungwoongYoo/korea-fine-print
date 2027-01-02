@@ -23,6 +23,8 @@ LAWS = {
     "MWA-D": ("최저임금법 시행령", "Minimum Wage Decree"),
     "ECA": ("전자상거래 등에서의 소비자보호에 관한 법률", "Act on Consumer Protection in Electronic Commerce"),
     "IA": ("출입국관리법", "Immigration Act"),
+    "IA-D": ("출입국관리법 시행령", "Immigration Decree"),
+    "IA-R": ("출입국관리법 시행규칙", "Immigration Rule"),
     "CA": ("민법", "Civil Act"),
     "WCGA": ("임금채권보장법", "Wage Claim Guarantee Act"),
     "WCGA-D": ("임금채권보장법 시행령", "Wage Claim Guarantee Decree"),

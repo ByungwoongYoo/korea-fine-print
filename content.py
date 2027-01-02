@@ -24,6 +24,7 @@ HOME = """
 <section class="wrap band" id="guides" style="padding-top:48px">
   <h2>Guides</h2>
   <div class="cards">
+    <a class="card" href="guides/alien-registration.html"><span class="kind">Living</span><h3>Alien registration and reporting a move</h3><p>Register within 90 days, report a new address within 15 days, and what happens to your card when you leave.</p></a>
     <a class="card" href="guides/rental-deposit.html"><span class="kind">Housing</span><h3>Getting your rental deposit back</h3><p>Move-in report, fixed date, the 2-year term, renewals and what to do when a landlord won't pay.</p></a>
     <a class="card" href="guides/minimum-wage.html"><span class="kind">Work</span><h3>Minimum wage in 2026 and 2027</h3><p>₩10,320 an hour now, ₩10,700 from 1 January 2027, and what counts toward it.</p></a>
     <a class="card" href="guides/severance-pay.html"><span class="kind">Work</span><h3>Severance pay when you leave a job</h3><p>Who qualifies, how it is worked out, and the 14-day deadline.</p></a>
@@ -1511,6 +1512,95 @@ DEPART = """
 <p>Not joining the wage guarantee or accident insurance can be fined up to ₩5 million. [[cite:FWA:30]]</p>
 """
 
+REGISTER = """
+<div class="answer"><h2>Short answer</h2><ul>
+<li>If you will stay in Korea for more than <b>90 days</b>, you must apply for <b>alien registration</b> (<span class="ko">외국인등록</span>) within 90 days of the day you entered, at the immigration office for the area where you live.</li>
+<li>If you are 17 or older, you give your fingerprints and a photo of your face when you register, and you carry your passport or registration card at all times.</li>
+<li>When you <b>move</b>, report your new address within <b>15 days</b> of moving in, at the local government office or the immigration office for your new address.</li>
+<li>When your <b>name, passport</b> or certain other details change, report it to the immigration office within <b>15 days</b>.</li>
+<li>Not registering can lead to up to 1 year in prison or a fine of up to ₩10,000,000. A late address report can lead to a fine of up to ₩1,000,000.</li>
+</ul></div>
+
+<h2>Who must register</h2>
+<p>A foreigner who wants to stay in Korea for more than 90 days from the day they entered must register within those 90 days. [[cite:IA:31]] These people don't have to register, though they may choose to: [[cite:IA:31]]</p>
+<ul>
+<li>staff of foreign embassies, consulates and international organizations in Korea, and their families;</li>
+<li>people with privileges similar to diplomats or consuls under an agreement with the Korean government, and their families;</li>
+<li>people invited by the Korean government and similar people set by the Ministry of Justice's rule, such as people doing important diplomatic, industrial or defense work and their families. [[cite:IA-R:45]]</li>
+</ul>
+<p>Two other cases register at a set moment instead of within 90 days of entry: [[cite:IA:31]]</p>
+<ul>
+<li>A foreigner who needs to be given a status of stay, for example a child born in Korea (who must get one within 90 days of birth), registers when the status is given, if they will stay more than 90 days from that day. [[cite:IA:23]]</li>
+<li>Someone who changes to a new status of stay registers when the change is approved, if their stay will pass 90 days from entry.</li>
+</ul>
+
+<h2>How to register</h2>
+<ol>
+<li><b>Book a visit.</b> Korea's immigration service says to book a visit on <a href="https://www.hikorea.go.kr" target="_blank" rel="noopener">Hi Korea (hikorea.go.kr)</a> and then apply at the immigration office (<span class="ko">출입국·외국인관서</span>) for your area.</li>
+<li><b>Bring the papers.</b> You file a registration application with your passport and the other documents the Ministry's rule sets. [[cite:IA-D:40]] The immigration service lists your passport, proof of where you live, one passport photo (3.5 cm × 4.5 cm) and the extra documents for your status of stay.</li>
+<li><b>Give your fingerprints and face photo.</b> If you are 17 or older, you give the fingerprints of all fingers on both hands and a photo of your face on the office's device when you register. [[cite:IA:38]] [[cite:IA-R:50]] If you refuse, the office can refuse you later permissions, such as an extension of your stay. [[cite:IA:38]]</li>
+<li><b>Get your number and card.</b> The office gives you a 13-digit alien registration number (<span class="ko">외국인등록번호</span>), one number per person that is never given to anyone else. [[cite:IA:31]] [[cite:IA-D:40-3]] It also issues your registration card (<span class="ko">외국인등록증</span>). [[cite:IA:33]]</li>
+</ol>
+<p>The immigration service's page: <a href="https://www.immigration.go.kr/bbs/moj/93/559234/artclView.do" target="_blank" rel="noopener">alien registration card (immigration.go.kr, in Korean)</a>. For questions it gives the Immigration Contact Center, <b>1345</b>.</p>
+<p>What is recorded: your name, sex, date of birth and nationality; your passport number, issue date and expiry; your workplace and job; your home address abroad and your address in Korea; and your status and period of stay. [[cite:IA:32]] The rule adds your date and port of entry, your visa, family members living with you, whether you are at a Korean school, your business registration number, and for some statuses your job and yearly income. [[cite:IA-R:47]]</p>
+
+<h2>Your card, and children under 17</h2>
+<ul>
+<li><b>Carry it.</b> If you are 17 or older, you must always carry your passport, registration card or mobile registration card, and show it when an immigration officer or another official with authority asks in the course of their duties. [[cite:IA:27]] Breaking this can lead to a fine of up to ₩1,000,000. [[cite:IA:98]]</li>
+<li><b>Under 17.</b> The office doesn't have to issue a card to a child under 17. [[cite:IA:33]] It puts a sticker with the registration number in the child's passport instead. [[cite:IA-D:41]] When the child turns 17, they must apply for a card within <b>90 days</b>, with the passport and one photo. [[cite:IA:33]] [[cite:IA-D:41]] They also give fingerprints and a face photo within 90 days of turning 17. [[cite:IA-R:50]]</li>
+<li><b>Mobile card.</b> Once you have a card, you can also get a mobile registration card on your phone, which has the same legal effect. [[cite:IA:33]] It goes on one phone only and lasts until your permitted stay ends. [[cite:IA-R:48-2]]</li>
+<li><b>Permanent residents (F‑5).</b> A permanent resident's card lasts <b>10 years</b>, and you must get a new one before it expires. [[cite:IA:33]] Not doing so can lead to an administrative fine of up to ₩2,000,000. [[cite:IA:100]]</li>
+<li><b>No one may hold it as security.</b> No one may take your passport or registration card as a guarantee for a job contract or a debt, or force you to hand it over for that. [[cite:IA:33-3]] The penalty is up to 3 years in prison or a fine of up to ₩30,000,000. [[cite:IA:94]]</li>
+</ul>
+<p>If you lose the card or it is damaged, you can apply for a new one with one photo. [[cite:IA-D:42]]</p>
+
+<h2>When you move: the 15-day address report</h2>
+<p>When you move, you must report the new address (<span class="ko">체류지 변경신고</span>) within <b>15 days</b> of the day you moved in. [[cite:IA:36]]</p>
+<ul>
+<li><b>Where.</b> At the city, county or district office (<span class="ko">시·군·구청</span>) or the community service center (<span class="ko">읍·면·동 주민센터</span>) for the new address, or at the immigration office for that area. [[cite:IA:36]] The report can also be made online through the information network the Minister of Justice designates. [[cite:IA-D:45]]</li>
+<li><b>What to bring.</b> The report form, your registration card, and proof of the move: a lease, a sale contract or another document the Ministry accepts. [[cite:IA:36]] [[cite:IA-D:45]] [[cite:IA-R:49-3]]</li>
+<li><b>The card is updated.</b> The office writes the new address on your card and gives it back. [[cite:IA:36]] If you have a mobile card and report through the government's online civil service window, the new address can be recorded on the mobile card instead. [[cite:IA:36]]</li>
+<li><b>It also counts as your move-in report.</b> For a foreigner, alien registration and this address report take the place of the resident registration and move-in report (<span class="ko">전입신고</span>) that Koreans file. [[cite:IA:88-2]] That matters for protecting a rental deposit; see <a href="../guides/rental-deposit.html">getting your rental deposit back</a>.</li>
+<li><b>Late or missing report.</b> Not reporting can lead to a fine of up to ₩1,000,000. [[cite:IA:98]]</li>
+</ul>
+
+<h2>Other changes you must report within 15 days</h2>
+<p>You report these changes to the immigration office for your area within <b>15 days</b>, with the report form, your card and your passport: [[cite:IA:35]] [[cite:IA-D:44]]</p>
+<ul>
+<li>your name, sex, date of birth or nationality;</li>
+<li>your passport number, issue date or expiry, for example when you get a new passport;</li>
+<li>on a D‑1, D‑2 (student) or D‑4 to D‑9 status: a change or addition of the school, institution or company you belong to, including a change of its name;</li>
+<li>whether you are enrolled at a Korean primary, middle or high school;</li>
+<li>on a D‑10 (job seeking) status: starting a training course, or a change of training institution;</li>
+<li>on an H‑2 (visit and employment) status: starting work with your first employer, or changing employer, including a change of its name;</li>
+<li>for some residence statuses and D‑7 to D‑9: a change of job or yearly income. [[cite:IA-R:49-2]]</li>
+</ul>
+<p>A change of name, sex, date of birth or nationality gets you a new card. [[cite:IA-D:44]] A change of sex or date of birth also gets you a new registration number. [[cite:IA-D:40-3]] Not reporting a change can lead to an administrative fine of up to ₩1,000,000. [[cite:IA:100]]</p>
+<p class="fine">Changing your workplace or status of stay isn't a report; it needs permission first. For Employment Permit System workers, see <a href="../guides/changing-workplace.html">changing workplace on an E‑9 visa</a>.</p>
+
+<h2>Leaving Korea and handing in the card</h2>
+<p>When you leave Korea, you hand your card to the immigration officer. [[cite:IA:37]] You keep it if you leave for a short time and come back within the allowed period, in one of these ways: [[cite:IA:37]]</p>
+<ul>
+<li>with a re-entry permit, coming back within its period;</li>
+<li>with a multiple-entry visa, or as a national of a country exempt from re-entry permits, coming back within your permitted stay;</li>
+<li>with a refugee travel document, coming back within its validity.</li>
+</ul>
+<p>If you don't come back within that period, your registration can be cancelled. [[cite:IA:37-2]] If you register again later, you get the same number as before. [[cite:IA-D:47]] A foreigner who becomes a Korean national hands in the card within 30 days of completing resident registration. [[cite:IA-D:46]] Not handing in the card as required can lead to an administrative fine of up to ₩1,000,000. [[cite:IA:100]]</p>
+
+<h2>Penalties at a glance</h2>
+<table class="stack">
+<thead><tr><th>What you didn't do</th><th>Maximum penalty</th></tr></thead>
+<tbody>
+<tr><td data-l="What you didn't do">Register within 90 days [[cite:IA:95]]</td><td data-l="Maximum penalty">1 year in prison or a ₩10,000,000 fine</td></tr>
+<tr><td data-l="What you didn't do">Report a new address within 15 days [[cite:IA:98]]</td><td data-l="Maximum penalty">₩1,000,000 fine</td></tr>
+<tr><td data-l="What you didn't do">Carry or show your passport or card [[cite:IA:98]]</td><td data-l="Maximum penalty">₩1,000,000 fine</td></tr>
+<tr><td data-l="What you didn't do">Report other changes, or hand in the card [[cite:IA:100]]</td><td data-l="Maximum penalty">₩1,000,000 administrative fine</td></tr>
+<tr><td data-l="What you didn't do">Renew a permanent resident card in time [[cite:IA:100]]</td><td data-l="Maximum penalty">₩2,000,000 administrative fine</td></tr>
+<tr><td data-l="What you didn't do">Apply for a card within 90 days of turning 17 [[cite:IA:100]]</td><td data-l="Maximum penalty">₩500,000 administrative fine</td></tr>
+</tbody></table>
+<p>The "fine" rows are criminal fines under the Act's penalty articles; the "administrative fine" rows are <span class="ko">과태료</span>, imposed by the immigration office. [[cite:IA:100]] The actual amounts of administrative fines are set in a table attached to the decree. [[cite:IA-D:102]] The Minister of Justice can waive an administrative fine, taking account of your age and circumstances, the reason for the breach, its result and your ability to pay. [[cite:IA:100]] Giving false information in any application or report can lead to an administrative fine of up to ₩500,000. [[cite:IA:100]]</p>
+"""
+
 PAGES = [
     dict(path="index.html", kind="home", title="Korea Fine Print: everyday Korean law in plain English",
          h1="Korea Fine Print", h1short="Home",
@@ -1519,7 +1609,7 @@ PAGES = [
     dict(path="guides/rental-deposit.html", kind="guide", title="Getting your rental deposit back in Korea (jeonse and wolse) | Korea Fine Print",
          h1="Getting your rental deposit back in Korea", h1short="Getting your rental deposit back",
          desc="How tenants in Korea, foreigners included, protect a jeonse or wolse deposit: move-in report, fixed date, 2-year term, renewal, 5% cap, lease registration order and small-deposit priority.",
-         body=DEPOSIT, related=["guides/commercial-lease.html", "guides/severance-pay.html", "guides/minimum-wage.html", "guides/online-refunds.html"]),
+         body=DEPOSIT, related=["guides/alien-registration.html", "guides/commercial-lease.html", "guides/severance-pay.html", "guides/minimum-wage.html", "guides/online-refunds.html"]),
     dict(path="guides/minimum-wage.html", kind="guide", title="Korea minimum wage 2026 and 2027: hourly and monthly | Korea Fine Print",
          h1="Minimum wage in Korea: 2026 and 2027", h1short="Minimum wage in 2026 and 2027",
          desc="Korea's minimum wage is ₩10,320 an hour in 2026 and ₩10,700 from 1 January 2027. Monthly amounts, what counts toward it, probation and who it covers.",
@@ -1554,10 +1644,15 @@ PAGES = [
          body=HARASS, checked="2026-12-25", published="2026-12-25",
          related=["guides/work-accident.html", "guides/dismissal-notice.html", "guides/unpaid-wages.html", "guides/changing-workplace.html", "guides/employment-contract.html"]),
     dict(path="guides/changing-workplace.html", kind="guide", title="Changing workplace on an E-9 visa in Korea: reasons, deadlines and limits | Korea Fine Print",
-         h1="Changing workplace in Korea on the Employment Permit System", h1short="Changing workplace on an E-9 visa",
+         h1="Changing workplace in Korea on the Employment Permit System", h1short="Changing workplace on an E‑9 visa",
          desc="Foreign workers in Korea's Employment Permit System can change workplace only for listed reasons. Apply within 1 month, get placed within 3 months, up to 3 changes in 3 years, and changes that weren't your fault don't count.",
          body=WORKPLACE, checked="2026-12-26", published="2026-12-26",
-         related=["guides/departure-insurance.html", "guides/unemployment-benefits.html", "guides/health-insurance.html", "guides/work-accident.html", "guides/unpaid-wages.html", "guides/workplace-harassment.html", "guides/dismissal-notice.html", "guides/employment-contract.html"]),
+         related=["guides/alien-registration.html", "guides/departure-insurance.html", "guides/unemployment-benefits.html", "guides/health-insurance.html", "guides/work-accident.html", "guides/unpaid-wages.html", "guides/workplace-harassment.html", "guides/dismissal-notice.html", "guides/employment-contract.html"]),
+    dict(path="guides/alien-registration.html", kind="guide", title="Alien registration in Korea: the 90-day rule, moving and reporting changes | Korea Fine Print",
+         h1="Alien registration in Korea: registering, moving and reporting changes", h1short="Alien registration and reporting a move",
+         desc="Foreigners staying in Korea over 90 days must register within 90 days of entry. Fingerprints, the registration card, the 15-day address report when you move, other changes to report, handing in the card and the penalties.",
+         body=REGISTER, checked="2027-01-02", published="2027-01-02",
+         related=["guides/rental-deposit.html", "guides/changing-workplace.html", "guides/health-insurance.html", "guides/departure-insurance.html", "guides/unemployment-benefits.html", "guides/employment-contract.html"]),
     dict(path="guides/departure-insurance.html", kind="guide", title="Departure guarantee insurance in Korea (출국만기보험): severance for E-9 workers | Korea Fine Print",
          h1="Departure guarantee insurance: getting your severance when you leave Korea", h1short="Departure guarantee insurance",
          desc="Employers of E-9 workers in Korea pay severance into departure guarantee insurance monthly. Claim it after 1 year when you leave, paid within 14 days, the employer pays any shortfall, and 3 years to claim.",
@@ -1567,7 +1662,7 @@ PAGES = [
          h1="Health insurance for foreigners in Korea: who joins, paying and dependents", h1short="Health insurance for foreigners",
          desc="How Korea's national health insurance covers foreign residents: joining through your job or after 6 months as a local member, paying by the 25th of the month before, what happens if you fall behind, dependents, opting out and when cover ends.",
          body=HEALTH, checked="2026-12-28", published="2026-12-28",
-         related=["guides/unemployment-benefits.html", "guides/work-accident.html", "guides/changing-workplace.html", "guides/employment-contract.html", "guides/unpaid-wages.html"]),
+         related=["guides/alien-registration.html", "guides/unemployment-benefits.html", "guides/work-accident.html", "guides/changing-workplace.html", "guides/employment-contract.html", "guides/unpaid-wages.html"]),
     dict(path="guides/unemployment-benefits.html", kind="guide", title="Unemployment benefits in Korea for foreigners: who qualifies, how much, how long | Korea Fine Print",
          h1="Unemployment benefits in Korea: who qualifies, how much and how long", h1short="Unemployment benefits",
          desc="Korea's unemployment benefit (실업급여) pays 60% of your average wage for 120 to 270 days. Which visas are covered, the 180-day rule, quitting with a justified reason, the minimum and maximum, applying at the Employment Center and appeals.",
